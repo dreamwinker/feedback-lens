@@ -10,6 +10,8 @@ from fastapi.templating import Jinja2Templates
 from pydantic import TypeAdapter
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
+from feedback_lens.agent.plan import OfflinePlanner
+from feedback_lens.agent.routes import routes
 from feedback_lens.analytics.compare import Scope, catalog, compare, evidence
 from feedback_lens.ingest.parse import FIELDS
 from feedback_lens.ingest.service import StalePreview, confirm, prepare
@@ -19,12 +21,13 @@ WEB = Path(__file__).parent / "web"
 templates = Jinja2Templates(directory=WEB)
 
 
-def create_app(engine=None):
+def create_app(engine=None, planner=None):
     db = engine or database()
     app = FastAPI(docs_url=None, redoc_url=None)
     app.add_middleware(
         TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"]
     )
+    app.include_router(routes(db, planner or OfflinePlanner()))
     app.mount("/static", StaticFiles(directory=WEB / "static"), name="static")
 
     @app.exception_handler(RequestValidationError)

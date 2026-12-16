@@ -265,12 +265,22 @@ def evidence(conn, scope, version="", issue="", page=1):
     if issue:
         query = query.where(s.main_issue == issue)
     total = conn.scalar(select(func.count()).select_from(query.subquery()))
+    label_version = conn.scalar(
+        select(snapshots.c.label_version).where(snapshots.c.id == scope.snapshot_id)
+    )
     rows = conn.execute(
         query.order_by(s.posted_at.desc(), s.id.desc()).offset((page - 1) * 10).limit(10)
     )
     return {
         "total": total,
         "page": page,
+        "evidence_filter_id": digest([scope.model_dump(), label_version, version, issue])[:20],
+        "filter": {
+            "snapshot_id": scope.snapshot_id,
+            "label_version": label_version,
+            "version": version,
+            "issue": issue,
+        },
         "rows": [dict(row) for row in rows.mappings()],
         "query_id": digest(scope.model_dump())[:12],
     }

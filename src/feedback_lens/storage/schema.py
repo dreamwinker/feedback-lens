@@ -1,6 +1,7 @@
 """使用 SQLAlchemy Core。每个快照只属于一个应用和渠道。"""
 
 from sqlalchemy import (
+    JSON,
     CheckConstraint,
     Column,
     DateTime,
@@ -74,3 +75,31 @@ assignments = Table(
     Column("tags", Text, nullable=False),
 )
 Index("ix_scope", batches.c.app, batches.c.channel, batches.c.id)
+
+sessions = Table(
+    "sessions",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("last_run_id", String(32)),
+    Column("plan", JSON),
+)
+runs = Table(
+    "runs",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("session_id", ForeignKey("sessions.id"), nullable=False, index=True),
+    Column("parent_id", String(32)),
+    Column("created_utc", DateTime, nullable=False),
+    Column("status", String(24), nullable=False),
+    Column("question", Text, nullable=False),
+    Column("result", JSON),
+)
+tool_calls = Table(
+    "tool_calls",
+    metadata,
+    Column("run_id", ForeignKey("runs.id"), primary_key=True),
+    Column("step", Integer, primary_key=True),
+    Column("name", String(40), nullable=False),
+    Column("elapsed_ms", Integer, nullable=False),
+    Column("summary", JSON, nullable=False),
+)

@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 5 items
+
+tests/test_agent.py::test_conversation PASSED                            [ 20%]
+tests/test_agent.py::test_midnight_adapter PASSED                        [ 40%]
+tests/test_agent.py::test_evidence_filter_id PASSED                      [ 60%]
+tests/test_agent.py::test_unsafe_or_missing_conditions PASSED            [ 80%]
+tests/test_agent.py::test_manual_confirmation_and_failed_model PASSED    [100%]
+
+============================== 5 passed in 3.04s ==============================
