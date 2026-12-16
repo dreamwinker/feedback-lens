@@ -14,7 +14,15 @@ from feedback_lens.analytics.compare import catalog, compare, evidence
 from feedback_lens.ingest.parse import redact
 from feedback_lens.storage.schema import runs, sessions, tool_calls
 
-from .plan import Clarify, MissingScope, Proposal, QueryPlan, explicit_action, issue_in, resolve
+from .plan import (
+    Clarify,
+    MissingScope,
+    Proposal,
+    QueryPlan,
+    evidence_filters,
+    explicit_action,
+    resolve,
+)
 
 BUDGET = 8
 
@@ -37,29 +45,56 @@ def explain_delta(metrics):
     return f"{s['issue']}贡献 {s['change']:+g} 个百分点，其余合计 {s['rest']:+g} 个百分点。"
 
 
-def cause_answer(conn, turn, previous, parent_id, proposal, result):
-    if not previous:
-        raise Clarify("请先确认版本和窗口，查询评论后再核验原因。")
-    plan, _ = resolve(turn, previous, catalog(conn), proposal)
-    if plan != previous:
-        raise Clarify("对比范围有变化，请先按新范围查数，再核验原因。")
-    parent = conn.scalar(select(runs.c.result).where(runs.c.id == parent_id)) or {}
-    if parent.get("status") != "completed" or parent.get("plan") != plan.model_dump(mode="json"):
-        raise Clarify("上一轮缺少可核对的结果，请先重新查询。")
-    result.update(status="completed", plan=parent["plan"])
-    answer = "评论仅能说明关联，无法确认播放器改版造成了变化。请核对播放失败日志、网络与设备分布。"
+def quote_summary(data):
+    return {
+        "total": data["total"],
+        "filter": data["filter"],
+        "evidence_filter_id": data["evidence_filter_id"],
+        "revision_ids": [row["id"] for row in data["rows"]],
+    }
+
+
+def cause_answer(conn, call, plan, parent_id, parent, version, issue, result):
     quotes = parent.get("evidence")
-    if quotes and quotes["rows"]:
-        result["reference"] = {
-            "run_id": parent_id,
-            "evidence_filter_id": quotes["evidence_filter_id"],
-            "revision_ids": [r["id"] for r in quotes["rows"][:3]],
-        }
-        answer = f"上一轮筛选命中 {quotes['total']} 条低分原文。" + answer
-    result["answer"] = answer
+    if (
+        parent.get("status") != "completed"
+        or parent.get("plan") != plan.model_dump(mode="json")
+        or not quotes
+        or not quotes.get("rows")
+        or quotes["filter"].get("version") != version
+        or quotes["filter"].get("issue") != issue
+    ):
+        raise Clarify("范围、版本或主题与上轮原文不一致，请先按所需条件查询原文。")
+
+    # 在当前只读连接中重查同一页，核对标签版本、筛选编号和每条修订。
+    scope = plan.to_scope()
+
+    def verify():
+        current = evidence(conn, scope, version, issue)
+        if jsonable_encoder(current) != quotes:
+            raise Clarify("原文或标签已变化，请重新查询后再核验原因。")
+        return current
+
+    verified = call("verify_evidence", verify, quote_summary)
+    reference = {
+        "run_id": parent_id,
+        "evidence_filter_id": verified["evidence_filter_id"],
+        "revision_ids": [r["id"] for r in verified["rows"][:3]],
+    }
+    logs = "播放失败日志" if issue == "播放卡顿" else "相关操作日志"
+    result.update(
+        status="completed",
+        plan=parent["plan"],
+        scope=scope.model_dump(mode="json"),
+        reference=reference,
+        answer=(
+            f"上一轮「{issue or '全部主问题'}」命中 {verified['total']} 条低分原文。"
+            f"评论仅能说明关联，无法确认因果。请核对{logs}、版本变更和设备分布。"
+        ),
+    )
 
 
-def run_tools(conn, turn, previous, planner, result, trace, active, parent_id):
+def run_tools(conn, turn, previous, saved, planner, result, trace, active, parent_id):
     def check_active():
         if not active():
             raise Clarify("该轮查询已取消。")
@@ -100,16 +135,19 @@ def run_tools(conn, turn, previous, planner, result, trace, active, parent_id):
     result["action"] = action
     if guard in ("cause", "evidence", "explain") and action != guard:
         raise Clarify("操作与问题不一致，请明确要查看原文、主问题贡献还是核验原因。")
-    if action == "clarify" or (not guard and planner.name == "offline-rules"):
+    if guard == "clarify" and action != "clarify":
+        result.update(action="clarify", correction="未指定操作，请确认查询意图")
+    if guard == "clarify" or action == "clarify" or (not guard and planner.name == "offline-rules"):
         raise Clarify("请说明要比较低分率、拆解主问题，还是查看低分原文。")
-    if action == "cause":
-        cause_answer(conn, turn, previous, parent_id, proposal, result)
-        return
-
-    pending = None
-    if parent_id and not previous and not turn.confirmed:
+    parent = {}
+    if parent_id and (action == "cause" or not previous or not saved):
         parent = conn.scalar(select(runs.c.result).where(runs.c.id == parent_id)) or {}
-        pending = parent.get("pending")
+    if action == "cause" and not previous:
+        raise Clarify("请先确认版本和窗口，查询评论后再核验原因。")
+    # 兼容返修前已保存的、上一轮恰为原文查询的对话。
+    if previous and not saved and parent.get("plan") == previous.model_dump(mode="json"):
+        saved = parent.get("evidence", {}).get("filter")
+    pending = parent.get("pending") if not previous else None
     choices = catalog(conn)
     result["choices"] = choices
     plan, version = call(
@@ -119,7 +157,14 @@ def run_tools(conn, turn, previous, planner, result, trace, active, parent_id):
     )
     result.pop("choices")
     scope = plan.to_scope()
-    issue = issue_in(q) if action == "evidence" else ""
+    if action in ("evidence", "cause"):
+        label = next(s["label"] for s in choices if s["id"] == plan.snapshot_id)
+        version, issue = evidence_filters(q, plan, version, saved, label)
+        if action == "cause":
+            if plan != previous:
+                raise Clarify("比较范围已变化，请先在新范围内查询原文。")
+            cause_answer(conn, call, plan, parent_id, parent, version, issue, result)
+            return
     metrics = call(
         "query_metrics",
         lambda: compare(conn, scope),
@@ -143,12 +188,7 @@ def run_tools(conn, turn, previous, planner, result, trace, active, parent_id):
         quotes = call(
             "find_evidence",
             lambda: evidence(conn, scope, version, issue),
-            lambda data: {
-                "total": data["total"],
-                "filter": data["filter"],
-                "evidence_filter_id": data["evidence_filter_id"],
-                "revision_ids": [row["id"] for row in data["rows"]],
-            },
+            quote_summary,
         )
         result["evidence"] = quotes
         result["answer"] = (
@@ -201,7 +241,10 @@ def execute(db, sid, turn, planner, rid=None):
             )
         )
 
-    previous = QueryPlan.model_validate(row.plan) if row.plan else None
+    # 只在会话里保存已确认的子筛选。公开的 QueryPlan 仍描述两版统计分母。
+    state = dict(row.plan or {})
+    saved_filter = state.pop("evidence_filter", None)
+    previous = QueryPlan.model_validate(state) if state else None
     result = {"model": planner.name, "model_requests": 0, "budget": BUDGET}
     trace = []
     templates = []
@@ -222,7 +265,9 @@ def execute(db, sid, turn, planner, rid=None):
                 c.execute(text("SET TRANSACTION READ ONLY"))
                 c.execute(text("SET LOCAL statement_timeout = '5s'"))
             event.listen(c, "before_cursor_execute", audit)
-            run_tools(c, turn, previous, planner, result, trace, active, row.last_run_id)
+            run_tools(
+                c, turn, previous, saved_filter, planner, result, trace, active, row.last_run_id
+            )
     except Clarify as exc:
         if isinstance(exc, MissingScope):
             result["pending"] = exc.pending
@@ -258,5 +303,10 @@ def execute(db, sid, turn, planner, rid=None):
                     [{"run_id": rid, "step": i, **step} for i, step in enumerate(trace, 1)],
                 )
             if result["status"] in ("completed", "insufficient_data") and result.get("plan"):
-                c.execute(update(sessions).where(sessions.c.id == sid).values(plan=result["plan"]))
+                state = dict(result["plan"])
+                if "evidence" in result:
+                    state["evidence_filter"] = result["evidence"]["filter"]
+                elif saved_filter and saved_filter["snapshot_id"] == state["snapshot_id"]:
+                    state["evidence_filter"] = saved_filter
+                c.execute(update(sessions).where(sessions.c.id == sid).values(plan=state))
         return get_run(c, rid)

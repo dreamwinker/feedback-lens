@@ -33,7 +33,7 @@ class LocalPlanner:
         schema = Proposal.model_json_schema()
         schema["required"] = ["action", "platform"]
         # 当前话语没有平台词时，模型只允许继承。真正的范围仍由服务端核验。
-        if not re.search("平台|安卓|苹果|Android|iOS|全量|全部", question, re.IGNORECASE):
+        if not re.search("平台|安卓|苹果|Android|iOS|恢复全量", question, re.IGNORECASE):
             schema["properties"]["platform"]["enum"] = ["keep"]
         body = {
             "model": self.name,

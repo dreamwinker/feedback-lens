@@ -94,6 +94,9 @@ def explicit_action(question):
         return "evidence"
     if re.search("集中|贡献|拆解|主问题|哪些问题|分布", question):
         return "explain"
+    if TOPIC.search(question) or re.search(r"呢[?？。\s]*$", question):
+        # 短追问没有指明是查原文、比较还是核验原因。
+        return "clarify"
     if re.search(
         "差评|低分|比较|对比|确认|只看|平台|切换|主样本|两版|所有|全部|改成|换成|安卓|苹果|android|ios",
         question,
@@ -150,7 +153,7 @@ def platform_in(q, options, default):
         if re.search("排除|不要|去掉|除了", q):
             raise Clarify("请明确指定要保留的平台。")
         return found[0]
-    if re.search("全平台|全部平台|所有平台|不限平台|恢复全量|看全部", q):
+    if re.search("全平台|全部平台|所有平台|不限平台|恢复全量", q):
         return ""
     if re.search(r"android|ios|鸿蒙|harmony|windows|平台|web端|小程序", normalized):
         raise Clarify(
@@ -188,7 +191,18 @@ def resolve(turn, previous, catalog, proposal, pending=None):
     elif re.search("渠道|应用|快照", q) and not manual:
         raise Clarify("请在筛选条确认应用、渠道和快照。")
     if len(candidates) != 1:
-        raise Clarify("请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。")
+        options = sorted({p for s in catalog for p in s["platforms"]})
+        prior = pending or {}
+        platform = platform_in(q, options, prior.get("platform", ""))
+        if len(versions) not in (0, 2):
+            raise Clarify("请选择快照并确认两个版本。")
+        raise MissingScope(
+            "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+            None,
+            versions or prior.get("versions", ()),
+            dates or prior.get("window"),
+            platform,
+        )
     s = candidates[0]
     if previous and previous.snapshot_id != s["id"]:
         previous = None
@@ -213,8 +227,8 @@ def resolve(turn, previous, catalog, proposal, pending=None):
         pair = tuple(s["versions"]) if s["ordered"] and ("两版" in q or "两个版本" in q) else ()
         window = None
         platform = ""
-        if pending and pending["snapshot_id"] == s["id"]:
-            pair = pair or tuple(pending["versions"])
+        if pending and pending["snapshot_id"] in (None, s["id"]):
+            pair = tuple(pending["versions"]) or pair
             if pending["window"]:
                 window = tuple(date.fromisoformat(v) for v in pending["window"])
             platform = pending["platform"]
@@ -229,7 +243,7 @@ def resolve(turn, previous, catalog, proposal, pending=None):
     if len(versions) == 2:
         pair = tuple(versions)
     elif len(versions) > 2 or (
-        len(versions) == 1 and (action != "evidence" or versions[0] not in pair)
+        len(versions) == 1 and (action not in ("evidence", "cause") or versions[0] not in pair)
     ):
         raise Clarify("请明确基准版本和对比版本。单版查询可指定低分原文。")
     window = dates or window
@@ -262,24 +276,63 @@ def resolve(turn, previous, catalog, proposal, pending=None):
     return plan, versions[0] if len(versions) == 1 else ""
 
 
-def issue_in(q):
-    aliases = {
-        "卡顿": "播放卡顿",
-        "缓冲": "播放卡顿",
-        "登录": "登录",
-        "下载": "离线下载",
-        "退款": "课程退款",
-        "通知": "通知",
-        "未分类": "未分类",
-    }
-    issues = {topic for key, topic in aliases.items() if key in q}
-    if len(issues) > 1:
-        raise Clarify("请一次选择一个主问题。")
+# 只接受已有标签与可明确映射的别称。先匹配长词，避免“离线下载”只消耗“下载”。
+TOPICS = {
+    "播放卡顿": r"(?:播放|视频)?(?:一直)?(?:卡顿|缓冲)|播放器",
+    "登录": r"登录|登陆",
+    "离线下载": r"(?:离线)?下载",
+    "课程退款": r"(?:课程)?退款",
+    "通知": r"(?:消息)?通知",
+    "未分类": r"未分类",
+}
+TOPIC = re.compile("|".join(TOPICS.values()))
+BOTH = re.compile("两版|两个版本|全部版本|所有版本")
+ALL_TOPICS = re.compile(r"(?:所有|全部|全量)(?:主问题|主题|问题)?|不限主题")
+SCOPE_WORDS = re.compile(
+    r"全平台|全部平台|所有平台|不限平台|主样本|同周|自然周|平台|安卓|苹果|android|ios"
+    r"|(?<![\d.])\d+(?:\.\d+)+(?![\d.])|版本|(?<=\d)版",
+    re.IGNORECASE,
+)
+REQUEST_WORDS = re.compile(
+    r"请问|请|帮我|给我|让我|几条|一些|一下|只看|查看|看看|改看|换到|切换到?|看|查|找出|提供"
+    r"|相关|关于|用户|低分|差评|具体评论|评论|原话|原文|证据|举例|主问题|主题|问题"
+    r"|为什么|原因|因果|归因|导致|造成|引起|就是|是不是|是否|是|吗|么|改版|流程|更新|升级|调整|变更|新版"
+    r"|的|了|和|至|到|从|[\s，,。？?、！!：:]"
+)
+
+
+def issue_in(q, channel):
+    """None 继承，空串明确取消主题过滤，非空串指定主题。无法解释则中止。"""
+    rest = FULL_DATE.sub("", q)
+    rest = re.sub(r"(?<![a-z0-9_])" + re.escape(channel) + r"(?![a-z0-9_])", "", rest, flags=re.IGNORECASE)
+    rest = BOTH.sub("", rest)
+    rest = SCOPE_WORDS.sub("", rest)
+    issues = {name for name, pattern in TOPICS.items() if re.search(pattern, rest)}
+    all_topics = ALL_TOPICS.search(rest)
+    if len(issues) > 1 or (issues and all_topics):
+        raise Clarify("请一次选择一个主问题，或明确查看全部主题。")
+    rest = TOPIC.sub("", ALL_TOPICS.sub("", rest))
+    if REQUEST_WORDS.sub("", rest):
+        raise Clarify("无法确认主问题，请从贡献表选择一个主题，或明确查看全部主题。")
     if issues:
         return issues.pop()
-    if re.search(
-        r"(?:的|关于)[\u4e00-\u9fa5]{1,8}(?:原文|原话)|闪退|崩溃|白屏",
-        q.replace("的低分", "").replace("的差评", ""),
-    ):
-        raise Clarify("无法确认主问题，请从贡献表选择。")
-    return ""
+    return "" if all_topics else None
+
+
+def evidence_filters(q, plan, single, saved, label):
+    """原文子筛选独立于两版指标，切换快照时不能沿用旧标签。"""
+    if saved and saved["snapshot_id"] != plan.snapshot_id:
+        raise Clarify("切换快照后请先确认比较范围，再选择原文条件。")
+    if saved and saved["label_version"] != label:
+        raise Clarify("标签版本已变化，请重新确认范围和主题。")
+    previous = saved or {}
+    issue = issue_in(q, plan.filters.channel)
+    if issue is None:
+        issue = previous.get("issue", "")
+    both = BOTH.search(q) or len(re.findall(r"\d+(?:\.\d+)+", q)) == 2
+    if both and single:
+        raise Clarify("请确认查看单版还是两版原文。")
+    version = "" if both else single or previous.get("version", "")
+    if version and version not in plan.versions:
+        raise Clarify("请重新选择原文版本。")
+    return version, issue
