@@ -66,3 +66,34 @@ def test_other_time_hints(engine, demo, expr):
         reply = client.post(url, json={"question": f"比较{expr}的差评"}).json()
         assert reply["status"] == "needs_input" and "plan" not in reply
         assert not any(t["name"] == "query_metrics" for t in reply["tools"])
+
+def test_pending_survives_invalid_turn(engine, demo):
+    with TestClient(create_app(engine, OfflinePlanner())) as client:
+        sid = client.post("/sessions").json()["session_id"]
+        url = f"/sessions/{sid}/runs"
+        for question in ["只看 Android", "比较 2026-12 的差评"]:
+            assert client.post(url, json={"question": question}).json()["status"] == "needs_input"
+        reply = client.post(url, json={"question": MAIN}).json()
+        assert reply["plan"]["filters"]["platform"] == "Android"
+
+
+def test_explicit_week_replaces_empty_window(engine, demo):
+    with TestClient(create_app(engine, OfflinePlanner())) as client:
+        sid = client.post("/sessions").json()["session_id"]
+        url = f"/sessions/{sid}/runs"
+        client.post(url, json={"question": MAIN})
+        client.post(url, json={"question": "比较 2026-12-01 至 2026-12-07 的差评"})
+        reply = client.post(url, json={"question": MAIN}).json()
+        assert reply["plan"]["start"] == "2026-11-02"
+
+
+def test_clearing_version_keeps_topic_and_platform(engine, demo):
+    with TestClient(create_app(engine, OfflinePlanner())) as client:
+        sid = client.post("/sessions").json()["session_id"]
+        url = f"/sessions/{sid}/runs"
+        for question in [MAIN, "只看 Android", PLAY, "给我两版的原文"]:
+            reply = client.post(url, json={"question": question}).json()
+        assert reply["scope"]["platform"] == "Android"
+        assert reply["evidence"]["filter"]["version"] == ""
+        assert reply["evidence"]["filter"]["issue"] == "播放卡顿"
+        assert reply["evidence"]["total"] == 18

@@ -144,6 +144,21 @@ def run(page, out):
     get("#send").click()
     expect(get("#answer")).to_contain_text("不可计算", timeout=45000)
     get("#resetChat").click()
+    get("#platform").select_option("")
+    ask("只看 Android")
+    expect(get("#bindScope")).to_be_visible()
+    expect(get("#platform")).to_have_value("Android")
+    get("#start").fill("2026-11-02")
+    get("#end").fill("2026-11-08")
+    get("#bindScope").click()
+    expect(get("#answer")).to_contain_text("+8.69", timeout=45000)
+    ask("只看 3.2 的退款原文")
+    expect(get("#answer")).to_contain_text("0 条")
+    expect(get("#total")).to_have_text("· 0 条")
+    expect(get("#quoteTopic")).to_have_value("课程退款")
+    expect(get("#records article")).to_have_count(0)
+    page.screenshot(path=out / "empty-topic.png")
+    get("#resetChat").click()
     get("#filters button").click()
     expect(get("#report")).to_be_visible()
     page.set_viewport_size({"width": 390, "height": 844})
@@ -174,6 +189,8 @@ def run(page, out):
             "inherit-evidence",
             "unknown-version",
             "empty-window",
+            "pending-platform",
+            "empty-topic",
         ],
         errors=errors,
     )
