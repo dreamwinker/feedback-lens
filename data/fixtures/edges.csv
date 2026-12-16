@@ -1,0 +1,12 @@
+app,channel,external_id,version,posted_at,platform,rating,language,text
+learn,edge,a,3.1,2026-11-02,Android,1,zh,联系我 13800000000 和 demo@example.org
+learn,edge,a,3.1,2026-11-02,Android,1,zh,联系我 13800000000 和 demo@example.org
+learn,edge,b,3.1,2026-11-02,Android,1,zh,联系我 13800000000 和 demo@example.org
+learn,edge,,3.2,2026-11-02,iOS,2,zh,没有编号
+learn,edge,c,,2026-11-02,iOS,1,zh,不知道版本
+learn,edge,d,3.2,2026-11-02,,,zh,没打分
+learn,edge,e,3.2,2026-11-02,iOS,6,zh,星级越界
+learn,edge,f,3.2,2026-11-02,iOS,2,zh,
+learn,edge,g,3.2,2026-11-31,iOS,2,zh,日期异常
+learn,edge,h,3.2,2026-11-02,iOS,2,zh,内容一
+learn,edge,h,3.2,2026-11-02,iOS,2,zh,内容二

@@ -1,0 +1,16 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+tests/test_ingest.py::test_reproducible PASSED                           [ 16%]
+tests/test_ingest.py::test_replay PASSED                                 [ 33%]
+tests/test_ingest.py::test_edges PASSED                                  [ 50%]
+tests/test_ingest.py::test_revision_and_stale_preview PASSED             [ 66%]
+tests/test_ingest.py::test_mapped_and_separate_sources PASSED            [ 83%]
+tests/test_ingest.py::test_rollback PASSED                               [100%]
+
+============================== 6 passed in 1.15s ==============================
