@@ -50,7 +50,12 @@ function displayTurn(run) {
   if (run.evidence) {
     const f = run.evidence.filter;
     $("quoteVersion").value = f.version;
-    $("quoteTopic").value = f.issue;
+    // 零命中的主题可能不在贡献表中。直接赋给 select 会变为空串，导致查询全部。
+    const topic = $("quoteTopic");
+    if (f.issue && !Array.from(topic.options).some(option => option.value === f.issue)) {
+      topic.add(new Option(f.issue, f.issue));
+    }
+    topic.value = f.issue;
   }
   loadQuotes();
 }
