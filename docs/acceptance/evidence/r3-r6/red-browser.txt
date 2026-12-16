@@ -1,0 +1,72 @@
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 222, in <module>
+    main()
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 211, in main
+    run(browser.new_page(viewport={"width": 1440, "height": 1000}), args.out)
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 126, in run
+    expect(get("#bindScope")).to_be_visible()
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 15028, in to_be_visible
+    self._sync(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\assertions.py", line 869, in to_be_visible
+    await self._expect_impl(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\assertions.py", line 122, in _expect_impl
+    _record_soft_or_raise(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be visible
+Actual value: hidden 
+Call log:
+  - Expect "to_be_visible" locator("#bindScope") with timeout 5000ms
+  - waiting for locator("#bindScope")
+    14 × locator resolved to <button hidden="" id="bindScope">确认上方筛选并查询</button>
+       - unexpected value "hidden"
+
+Aria snapshot:
+- banner:
+  - navigation:
+    - strong: Feedback Lens
+    - text: 版本对比 ● 仅本机
+    - button "↑ 导入 CSV"
+- main:
+  - heading "版本对比" [level=1]
+  - text: 主样本 · demo 收录截止 2026-12-16 21:25:49 · fixed-v1 应用 / 渠道 / 快照
+  - combobox "应用 / 渠道 / 快照":
+    - 'option "learn / edge / #4"'
+    - 'option "learn / mix / #3"'
+    - 'option "learn / volume / #2"'
+    - 'option "learn / demo / #1" [selected]'
+  - text: 基准版本
+  - combobox "基准版本":
+    - option "3.1" [selected]
+    - option "3.2"
+  - text: → 对比版本
+  - combobox "对比版本":
+    - option "3.1"
+    - option "3.2" [selected]
+  - text: 开始日期
+  - textbox "开始日期" [required]: 2026-11-02
+  - text: 结束日期（含）
+  - textbox "结束日期（含）" [required]: 2026-11-08
+  - text: 平台
+  - combobox "平台":
+    - option "全部平台"
+    - option "Android" [selected]
+    - option "iOS"
+  - button "更新对比"
+  - region "对话查数":
+    - text: 对话查数
+    - textbox "对话查数" [required]:
+      - /placeholder: 新版差评是不是更多了？
+    - button "发送"
+    - button "版本差评"
+    - button "主问题贡献"
+    - button "只看 Android"
+    - button "3.2 卡顿原文"
+    - button "核验原因"
+    - text: 离线规则
+    - button "新对话"
+    - text: "只看 3.2 的卡顿原文 →就是播放器改版造成的吗 →只看 3.2 的卡顿原文 →是退款流程改版造成的吗 上一轮筛选命中 15 条低分原文。评论仅能说明关联，无法确认播放器改版造成了变化。请核对播放失败日志、网络与设备分布。 依据修订 #331、#78、#225"
+    - group: 查看 QueryPlan 与工具参数

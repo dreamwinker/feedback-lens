@@ -106,6 +106,37 @@ def run(page, out):
     get('[data-q="就是播放器改版造成的吗"]').click()
     expect(get("#answer")).to_contain_text("无法确认", timeout=45000)
     expect(get("#report")).to_be_hidden()
+    expect(get("#trace")).to_contain_text("依据修订")
+
+    def ask(question):
+        get("#question").fill(question)
+        with page.expect_response(lambda r: r.url.endswith("/runs"), timeout=45000):
+            get("#send").click()
+        expect(get("#send")).to_be_enabled()
+
+    for question, name in [
+        ("是退款流程改版造成的吗", "cross-topic"),
+        ("比较 2026-12 的差评", "partial-date"),
+    ]:
+        ask("只看 3.2 的卡顿原文")
+        expect(get("#report")).to_be_visible()
+        expect(get("#total")).to_have_text("· 15 条")
+        ask(question)
+        page.screenshot(path=out / (name + ".png"))
+        expect(get("#bindScope")).to_be_visible()
+        expect(get("#report")).to_be_hidden()
+        expect(get("#trace")).not_to_contain_text("依据修订")
+        expect(get("#trace")).not_to_contain_text("query_metrics")
+        expect(get("#plan")).not_to_contain_text("revision_ids")
+        expect(get("#answer")).not_to_contain_text("+8")
+        expect(get("#answer")).not_to_contain_text("播放器")
+        if name == "partial-date":
+            expect(get("#answer")).to_contain_text("日期")
+    ask("改看 iOS 的原文")
+    expect(get("#total")).to_have_text("· 15 条")
+    expect(get("#quoteVersion")).to_have_value("3.2")
+    expect(get("#quoteTopic")).to_have_value("播放卡顿")
+    expect(get("#records article").first).to_contain_text("iOS")
     get("#question").fill("比较 3.1 和 9.9 的差评")
     get("#send").click()
     expect(get("#answer")).to_contain_text("可选版本", timeout=45000)
@@ -138,6 +169,9 @@ def run(page, out):
             "change-platform",
             "scoped-quotes",
             "cause",
+            "cross-topic",
+            "partial-date",
+            "inherit-evidence",
             "unknown-version",
             "empty-window",
         ],
