@@ -1,4 +1,5 @@
 """只将仓库中的合成样例写入本地库。"""
+
 import json
 
 from feedback_lens.ingest.service import confirm, prepare

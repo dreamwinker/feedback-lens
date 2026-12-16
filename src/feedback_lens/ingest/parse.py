@@ -109,8 +109,8 @@ def parse(content: bytes, mapping=None):
     if not header or len(set(header)) != len(header):
         raise ValueError("缺少表头或存在重复列")
     columns = {k: mapping.get(k, k) for k in FIELDS}
-    if any(columns[k] not in header for k in REQUIRED):
-        raise ValueError("缺少必填列，请检查字段映射")
+    if any(columns[k] not in header for k in REQUIRED | mapping.keys()):
+        raise ValueError("必填列或指定的源列不存在，请检查字段映射")
     used = [v for v in columns.values() if v in header]
     if len(set(used)) != len(used):
         raise ValueError("同一列不能重复映射")

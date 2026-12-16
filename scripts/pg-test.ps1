@@ -34,4 +34,3 @@ try {
     if (Test-Path "$run\db\postmaster.pid") { & "$bin\pg_ctl.exe" -D "$run\db" -m fast -w stop }
     if (Test-Path "$run\pw") { Remove-Item -LiteralPath "$run\pw" }
 }
-

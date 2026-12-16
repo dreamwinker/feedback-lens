@@ -1,0 +1,144 @@
+"""本机独立临时库，真实 HTTP 和无头 Chrome，不修改日常演示快照。"""
+
+import argparse
+import json
+import tempfile
+import threading
+import time
+from pathlib import Path
+
+import uvicorn
+from playwright.sync_api import expect, sync_playwright
+
+from feedback_lens.api import create_app
+from feedback_lens.ingest.service import confirm
+from feedback_lens.storage.db import DATA, ROOT, database
+from feedback_lens.storage.schema import metadata
+
+
+def run(page, out):
+    errors = []
+    page.on("pageerror", lambda err: errors.append(str(err)))
+    page.on(
+        "request",
+        lambda r: (
+            errors.append("non-local request")
+            if not r.url.startswith("http://127.0.0.1:8766/")
+            else None
+        ),
+    )
+    page.set_default_timeout(6000)
+    page.goto("http://127.0.0.1:8766/")
+    get = page.locator
+    expect(get("#delta")).to_have_text("+8")
+    expect(get("#total")).to_have_text("· 74 条")
+    expect(get("#topics tr").first).to_contain_text("+7")
+    page.screenshot(path=out / "overview.png")
+    # 点击渲染出来的第二根柱，验证事件及关联原文。
+    box = get("#chart").bounding_box()
+    page.mouse.click(box["x"] + 85, box["y"] + box["height"] * 0.6)
+    expect(get("#total")).to_have_text("· 54 条")
+    get("#next").click()
+    expect(get("#page")).to_have_text("2 / 6")
+    get("#platform").select_option("Android")
+    expect(get("#report")).to_be_hidden()
+    get("#filters button").click()
+    expect(get("#report")).to_be_visible()
+    get("#topics button").get_by_text("播放卡顿").click()
+    get("#quoteVersion").select_option("3.2")
+    expect(get("#records article").first).to_be_visible()
+    expect(get("#records article").first).to_contain_text("Android")
+    expect(get("#total")).to_have_text("· 15 条")
+    result = {"android": get("#counts").inner_text(), "playback": get("#total").inner_text()}
+    page.screenshot(path=out / "android.png")
+    get("#snap").select_option("2")
+    expect(get("#delta")).to_have_text("0")
+    expect(get("#total")).to_contain_text("30 条")
+    page.screenshot(path=out / "volume.png")
+    get("#snap").select_option("3")
+    expect(get("#warning")).to_contain_text("平台构成差异")
+    get("summary").first.click()
+    page.screenshot(path=out / "mix.png")
+    get("#open").click()
+    get("#file").set_input_files(DATA / "edges.csv")
+    get("#importForm button").first.click()
+    expect(get("#preview")).to_contain_text("冲突 2")
+    page.screenshot(path=out / "preview.png")
+    expect(get("#preview")).to_contain_text("新增 4")
+    get("#confirm").click()
+    page.wait_for_url("**/?snapshot=4")
+    expect(get("#delta")).to_have_text("不可计算")
+    expect(get("#exclusions")).to_contain_text("未知版本 1 条")
+    expect(get("#total")).to_have_text("· 2 条")
+    expect(get("#records")).to_contain_text("[手机]")
+    page.screenshot(path=out / "zero.png")
+    get("#open").click()
+    get("#file").set_input_files(DATA / "reviews.csv")
+    get("#importForm button").first.click()
+    expect(get("#preview")).to_contain_text("重复 500")
+    get("#confirm").click()
+    page.wait_for_url("**/?snapshot=1")
+    expect(get("#delta")).to_have_text("+8")
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.wait_for_timeout(350)
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "mobile overflow"
+    page.screenshot(path=out / "mobile.png")
+    assert not errors, errors
+    result.update(
+        verified=[
+            "chart-click",
+            "page-2",
+            "android",
+            "volume",
+            "mix",
+            "edge-preview",
+            "new-confirm",
+            "zero-denominator",
+            "replay",
+            "mobile-width",
+        ],
+        errors=errors,
+    )
+    (out / "browser.json").write_text(
+        json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print(json.dumps(result, ensure_ascii=False))
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", type=Path, default=ROOT / "work/browser")
+    args = parser.parse_args()
+    args.out.mkdir(exist_ok=True, parents=True)
+    with tempfile.TemporaryDirectory(dir=args.out) as folder:
+        db = database(f"sqlite:///{folder}/browser.db")
+        metadata.create_all(db)
+        for filename in ["reviews.csv", "volume.csv", "mix.csv"]:
+            confirm(db, (DATA / filename).read_bytes())
+        server = uvicorn.Server(
+            uvicorn.Config(create_app(db), host="127.0.0.1", port=8766, log_level="warning")
+        )
+        thread = threading.Thread(target=server.run, daemon=True)
+        thread.start()
+        try:
+            for _ in range(100):
+                if not thread.is_alive():
+                    raise RuntimeError("演示服务启动失败")
+                if server.started:
+                    break
+                time.sleep(0.1)
+            assert server.started
+            with sync_playwright() as p:
+                browser = p.chromium.launch(channel="chrome", headless=True)
+                run(browser.new_page(viewport={"width": 1440, "height": 1000}), args.out)
+                browser.close()
+        finally:
+            server.should_exit = True
+            thread.join(timeout=10)
+            assert not thread.is_alive()
+            db.dispose()
+    print("browser test passed, server stopped and temp db removed")
+
+
+if __name__ == "__main__":
+    main()

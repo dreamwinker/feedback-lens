@@ -1,0 +1,31 @@
+postgres (PostgreSQL) 16.2
+No new upgrade operations detected.
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 16 items
+
+tests/test_api.py::test_import_api PASSED                                [  6%]
+tests/test_api.py::test_validation PASSED                                [ 12%]
+tests/test_api.py::test_revised_evidence_uses_historical_labels PASSED   [ 18%]
+tests/test_compare.py::test_fixed_and_secondary_tags PASSED              [ 25%]
+tests/test_compare.py::test_android_evidence PASSED                      [ 31%]
+tests/test_compare.py::test_half_open_and_zero PASSED                    [ 37%]
+tests/test_compare.py::test_missing_label_stops_output PASSED            [ 43%]
+tests/test_compare.py::test_counterexamples[volume-0] PASSED             [ 50%]
+tests/test_compare.py::test_counterexamples[mix-9] PASSED                [ 56%]
+tests/test_ingest.py::test_reproducible PASSED                           [ 62%]
+tests/test_ingest.py::test_replay PASSED                                 [ 68%]
+tests/test_ingest.py::test_edges PASSED                                  [ 75%]
+tests/test_ingest.py::test_revision_and_stale_preview PASSED             [ 81%]
+tests/test_ingest.py::test_mapped_and_separate_sources PASSED            [ 87%]
+tests/test_ingest.py::test_rollback PASSED                               [ 93%]
+tests/test_trace.py::test_all_quotes_match_independent_csv PASSED        [100%]
+
+============================= 16 passed in 7.49s ==============================
+waiting for server to shut down.... done
+server stopped
