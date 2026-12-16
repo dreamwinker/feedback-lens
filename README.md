@@ -107,6 +107,12 @@ $env:LENS_PG_IMAGE='postgres:16.4-alpine'
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\compose-test.ps1
 ```
 
+## A2 返修复验
+
+[返修报告与 Windows 命令](docs/acceptance/A2-R3-R6-2026-12-16.md) · [初学者调用链和面试练习](docs/learning/A2-R3-R6.md)
+
+点「新对话」，依次输入“只看 Android”“确认主样本同周两版”“只看 3.2 的卡顿原文”“改看 iOS 的原文”。两个平台各 15 条，原文记录和筛选编号应当不同。再问“是退款流程改版造成的吗”或“比较 2026-12 的差评”，应看到澄清，旧报表和引用不再显示。A2 等待独立复验。
+
 ## 证据边界
 
 合成固定标签可以验证统计、查询和原文一致性，不能证明真实分类准确率、播放器故障原因或业务收益。A2 的 8 轮同题演示用于开发回归，过程含程序纠正，详见报告。离线图表使用 Apache ECharts 5.6.0，发行包中的 LICENSE 和 NOTICE 随静态文件保存。
