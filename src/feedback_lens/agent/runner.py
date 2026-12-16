@@ -61,7 +61,7 @@ def cause_answer(conn, call, plan, parent_id, parent, version, issue, result):
         or parent.get("plan") != plan.model_dump(mode="json")
         or not quotes
         or not quotes.get("rows")
-        or quotes["filter"].get("version") != version
+        or quotes.get("filter", {}).get("version") != version
         or quotes["filter"].get("issue") != issue
     ):
         raise Clarify("范围、版本或主题与上轮原文不一致，请先按所需条件查询原文。")
@@ -94,7 +94,14 @@ def cause_answer(conn, call, plan, parent_id, parent, version, issue, result):
     )
 
 
-def run_tools(conn, turn, previous, saved, planner, result, trace, active, parent_id):
+def run_tools(conn, turn, session, planner, result, trace, active):
+    # 只在会话里保存已确认的子筛选。公开的 QueryPlan 仍描述两版统计分母。
+    state = dict(session.plan or {})
+    saved = state.pop("evidence_filter", None)
+    pending = state.pop("pending", None)
+    previous = QueryPlan.model_validate(state) if state else None
+    parent_id = session.last_run_id
+
     def check_active():
         if not active():
             raise Clarify("该轮查询已取消。")
@@ -147,7 +154,8 @@ def run_tools(conn, turn, previous, saved, planner, result, trace, active, paren
     # 兼容返修前已保存的、上一轮恰为原文查询的对话。
     if previous and not saved and parent.get("plan") == previous.model_dump(mode="json"):
         saved = parent.get("evidence", {}).get("filter")
-    pending = parent.get("pending") if not previous else None
+    if not previous and not pending:
+        pending = parent.get("pending")
     choices = catalog(conn)
     result["choices"] = choices
     plan, version = call(
@@ -241,10 +249,6 @@ def execute(db, sid, turn, planner, rid=None):
             )
         )
 
-    # 只在会话里保存已确认的子筛选。公开的 QueryPlan 仍描述两版统计分母。
-    state = dict(row.plan or {})
-    saved_filter = state.pop("evidence_filter", None)
-    previous = QueryPlan.model_validate(state) if state else None
     result = {"model": planner.name, "model_requests": 0, "budget": BUDGET}
     trace = []
     templates = []
@@ -265,9 +269,7 @@ def execute(db, sid, turn, planner, rid=None):
                 c.execute(text("SET TRANSACTION READ ONLY"))
                 c.execute(text("SET LOCAL statement_timeout = '5s'"))
             event.listen(c, "before_cursor_execute", audit)
-            run_tools(
-                c, turn, previous, saved_filter, planner, result, trace, active, row.last_run_id
-            )
+            run_tools(c, turn, row, planner, result, trace, active)
     except Clarify as exc:
         if isinstance(exc, MissingScope):
             result["pending"] = exc.pending
@@ -282,6 +284,8 @@ def execute(db, sid, turn, planner, rid=None):
             **result["scope"],
             "end_exclusive": result["plan"]["end_exclusive"],
         }
+        if "reference" in result:
+            result["sql_parameters"]["evidence"] = trace[-1]["summary"]["filter"]
         if "evidence" in result:
             result["sql_parameters"]["evidence"] = result["evidence"]["filter"]
     result = jsonable_encoder(result)
@@ -302,7 +306,16 @@ def execute(db, sid, turn, planner, rid=None):
                     insert(tool_calls),
                     [{"run_id": rid, "step": i, **step} for i, step in enumerate(trace, 1)],
                 )
-            if result["status"] in ("completed", "insufficient_data") and result.get("plan"):
+            # 中间一次无效提问不能覆盖待确认条件。完整计划写入后 pending 自动清除。
+            prior = row.plan or {}
+            if result.get("pending") and not prior.get("snapshot_id"):
+                c.execute(
+                    update(sessions)
+                    .where(sessions.c.id == sid)
+                    .values(plan={"pending": result["pending"]})
+                )
+            elif result["status"] in ("completed", "insufficient_data") and result.get("plan"):
+                saved_filter = prior.get("evidence_filter")
                 state = dict(result["plan"])
                 if "evidence" in result:
                     state["evidence_filter"] = result["evidence"]["filter"]

@@ -67,6 +67,7 @@ def test_other_time_hints(engine, demo, expr):
         assert reply["status"] == "needs_input" and "plan" not in reply
         assert not any(t["name"] == "query_metrics" for t in reply["tools"])
 
+
 def test_pending_survives_invalid_turn(engine, demo):
     with TestClient(create_app(engine, OfflinePlanner())) as client:
         sid = client.post("/sessions").json()["session_id"]

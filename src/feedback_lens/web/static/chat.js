@@ -34,8 +34,11 @@ function displayTurn(run) {
   $("inspect").hidden = !run.tools?.length && !run.reference;
   $("plan").textContent = JSON.stringify({
     run_id:run.run_id, proposal:run.proposal, action:run.action,
-    plan:run.plan, tools:run.tools, reference:run.reference, status:run.status
+    pending:run.pending, plan:run.plan, tools:run.tools, reference:run.reference, status:run.status
   },null,2);
+  if (run.pending?.platform && current?.platforms.includes(run.pending.platform)) {
+    $("platform").value = run.pending.platform;
+  }
   if (!run.metrics) return;
   $("snap").value = run.scope.snapshot_id;
   selectSnapshot(false);
@@ -59,6 +62,7 @@ async function askQuestion(question, confirmed) {
   $("conversation").hidden = false;
   $("inspect").hidden = $("bindScope").hidden = true;
   $("trace").textContent = "";
+  $("plan").textContent = "";
   $("answer").textContent = "正在核对范围与工具参数…";
   $("question").value = "";
   const past = $("past");
@@ -88,10 +92,7 @@ $("resetChat").onclick = () => {
   status("已开始新对话，请提问或手动更新对比。");
 };
 $("filters").addEventListener("input", () => {
-  if (lastTurn?.status === "needs_input") {
-    sessionId = "";
-    return;
-  }
+  if (lastTurn?.status === "needs_input") return;
   resetConversation();
 });
 $("filters").addEventListener("submit",resetConversation);

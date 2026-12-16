@@ -232,12 +232,13 @@ def resolve(turn, previous, catalog, proposal, pending=None):
             if pending["window"]:
                 window = tuple(date.fromisoformat(v) for v in pending["window"])
             platform = pending["platform"]
-        if (
-            ("同周" in q or "自然周" in q)
-            and s["start"].weekday() == 0
-            and (s["end"] - s["start"]).days == 6
-        ):
-            window = (s["start"], s["end"] + timedelta(days=1))
+    if "同周" in q or "自然周" in q:
+        if s["start"].weekday() != 0 or (s["end"] - s["start"]).days != 6:
+            raise Clarify("当前快照不对应唯一自然周，请明确起止日期。")
+        week = (s["start"], s["end"] + timedelta(days=1))
+        if (manual and window != week) or (dates and dates != week):
+            raise Clarify("日期和快照自然周不一致，请确认起止日期。")
+        window = week
     if set(versions) - set(s["versions"]):
         raise Clarify("该快照没有此版本，可选版本为 " + "、".join(s["versions"]))
     if len(versions) == 2:
@@ -304,7 +305,9 @@ REQUEST_WORDS = re.compile(
 def issue_in(q, channel):
     """None 继承，空串明确取消主题过滤，非空串指定主题。无法解释则中止。"""
     rest = FULL_DATE.sub("", q)
-    rest = re.sub(r"(?<![a-z0-9_])" + re.escape(channel) + r"(?![a-z0-9_])", "", rest, flags=re.IGNORECASE)
+    rest = re.sub(
+        r"(?<![a-z0-9_])" + re.escape(channel) + r"(?![a-z0-9_])", "", rest, flags=re.IGNORECASE
+    )
     rest = BOTH.sub("", rest)
     rest = SCOPE_WORDS.sub("", rest)
     issues = {name for name, pattern in TOPICS.items() if re.search(pattern, rest)}

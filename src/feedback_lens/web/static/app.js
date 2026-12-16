@@ -41,6 +41,7 @@ function invalidate() {
   generation++;
   quoteRequest++;
   $("report").hidden = true;
+  $("records").replaceChildren();
   status("筛选已修改，请更新对比。");
 }
 function selectSnapshot(auto = true) {
