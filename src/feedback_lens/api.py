@@ -10,7 +10,7 @@ from fastapi.templating import Jinja2Templates
 from pydantic import TypeAdapter
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from feedback_lens.agent.plan import OfflinePlanner
+from feedback_lens.agent.model import configured_planner
 from feedback_lens.agent.routes import routes
 from feedback_lens.analytics.compare import Scope, catalog, compare, evidence
 from feedback_lens.ingest.parse import FIELDS
@@ -27,7 +27,8 @@ def create_app(engine=None, planner=None):
     app.add_middleware(
         TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"]
     )
-    app.include_router(routes(db, planner or OfflinePlanner()))
+    planner = planner or configured_planner()
+    app.include_router(routes(db, planner))
     app.mount("/static", StaticFiles(directory=WEB / "static"), name="static")
 
     @app.exception_handler(RequestValidationError)
@@ -51,7 +52,11 @@ def create_app(engine=None, planner=None):
         return templates.TemplateResponse(
             request=request,
             name="index.html",
-            context={"catalog": jsonable_encoder(data), "fields": FIELDS},
+            context={
+                "catalog": jsonable_encoder(data),
+                "fields": FIELDS,
+                "model_name": "离线规则" if planner.name == "offline-rules" else planner.name,
+            },
         )
 
     @app.post("/compare")

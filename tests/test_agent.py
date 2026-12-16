@@ -55,8 +55,11 @@ def test_conversation(engine, demo):
     assert client.get("/runs/" + quotes["run_id"] + "/events").json() == quotes["tools"]
     cause = ask("就是播放器改版造成的吗")
     assert "无法确认" in cause["answer"] and "播放失败日志" in cause["answer"]
+    assert cause["reference"]["run_id"] == quotes["run_id"]
+    assert cause["reference"]["revision_ids"] == [r["id"] for r in quotes["evidence"]["rows"][:3]]
     ios = ask("切换 iOS")
     assert "evidence" not in ios and ios["metrics"]["groups"][0]["rated"] == 97
+    assert "reference" not in ask("就是播放器改版造成的吗")
     assert "metrics" not in ask("对比 3.1 和 9.9")
     empty = ask("比较 2026-12-01 至 2026-12-07 的差评")
     assert empty["status"] == "insufficient_data" and empty["metrics"]["delta"] is None
@@ -166,3 +169,85 @@ def test_manual_confirmation_and_failed_model(engine, demo):
     failed = ask(CONFIRM)
     assert failed["status"] == "failed" and "metrics" not in failed
     assert client.post("/compare", json=result["scope"]).json()["groups"][1]["rated"] == 145
+
+
+def test_cancel_during_inference(engine, demo):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Event
+
+    started = Event()
+    release = Event()
+
+    class WaitingPlanner:
+        name = "slow-test-double"
+
+        def propose(self, question):
+            started.set()
+            assert release.wait(8)
+            return {"action": "compare"}
+
+    client = TestClient(create_app(engine, WaitingPlanner()))
+    sid = client.post("/sessions").json()["session_id"]
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        work = pool.submit(client.post, f"/sessions/{sid}/runs", json={"question": CONFIRM})
+        try:
+            assert started.wait(5)
+            latest = client.get(f"/sessions/{sid}/latest").json()
+            assert latest["status"] == "running"
+            assert (
+                client.post("/runs/" + latest["run_id"] + "/cancel").json()["status"] == "cancelled"
+            )
+        finally:
+            release.set()
+        result = work.result(timeout=8).json()
+        assert result["status"] == "cancelled" and not result["tools"] and "metrics" not in result
+
+
+def test_model_cannot_expand_platform_or_replace_scope(engine, demo):
+    class Wrong:
+        name = "test-double"
+
+        def propose(self, question):
+            if "原文" in question:
+                return {"action": "evidence", "platform": "all"}
+            return {"action": "cause"}
+
+    _, ask = setup_chat(engine, Wrong())
+    first = ask(CONFIRM)
+    assert first["action"] == "compare" and first["proposal"]["action"] == "cause"
+    assert ask("只看安卓")["scope"]["platform"] == "Android"
+    reply = ask("只看 3.2 的卡顿原文")
+    assert reply["status"] == "needs_input" and "evidence" not in reply
+    assert ask("比较低分率")["scope"]["platform"] == "Android"
+    assert ask("比较 2026-11-02 至 11-08 的低分")["status"] == "needs_input"
+
+
+def test_ambiguous_history_needs_snapshot(engine, demo):
+    confirm(
+        engine,
+        b"app,channel,external_id,version,posted_at,rating,text\nlearn,demo,other,3.1,2026-11-02,2,test",
+    )
+    _, ask = setup_chat(engine)
+    assert ask(CONFIRM)["status"] == "needs_input"
+    chosen = {
+        "snapshot_id": demo,
+        "base": "3.1",
+        "target": "3.2",
+        "start": "2026-11-02",
+        "end": "2026-11-08",
+    }
+    assert ask("确认当前筛选", confirmed=chosen)["metrics"]["delta"] == 8
+    assert ask("比较 3.2 和 3.1", confirmed=chosen)["status"] == "needs_input"
+    assert ask("只看 Android", confirmed=chosen)["status"] == "needs_input"
+    assert ask("差评中卡顿占比")["status"] == "needs_input"
+
+
+def test_partial_slots_never_execute_until_complete(engine, demo):
+    _, ask = setup_chat(engine)
+    first = ask("看主样本的 Android 差评")
+    assert first["status"] == "needs_input" and first["pending"]["platform"] == "Android"
+    second = ask("3.1 和 3.2")
+    assert second["status"] == "needs_input" and not second.get("metrics")
+    assert second["pending"]["versions"] == ["3.1", "3.2"]
+    final = ask("2026-11-02 至 2026-11-08")
+    assert final["metrics"]["delta"] == 8.69 and final["plan"]["snapshot_id"] == demo

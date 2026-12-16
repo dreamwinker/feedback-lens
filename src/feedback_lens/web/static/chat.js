@@ -1,0 +1,115 @@
+"use strict";
+// 只有显式确认才把筛选条传给对话。初始页面的示例不代表用户已选定范围。
+let sessionId = "", lastTurn = null, busy = false;
+function manualScope() {
+  const selected = { snapshot_id: Number($("snap").value) };
+  for (const key of ["base", "target", "start", "end", "platform"]) selected[key] = $(key).value;
+  return selected;
+}
+function resetConversation() {
+  sessionId = "";
+  lastTurn = null;
+  $("conversation").hidden = true;
+  $("past").replaceChildren();
+  $("question").value = "";
+}
+function setWaiting(waiting) {
+  busy = waiting;
+  for (const el of document.querySelectorAll("#shortcuts button,#send,#bindScope,#filters input,#filters select,#filters button")) el.disabled = waiting;
+  $("platform").disabled = waiting || !current?.platforms.length;
+  $("cancelRun").hidden = !waiting;
+  $("cancelRun").disabled = false;
+}
+function displayTurn(run) {
+  lastTurn = run;
+  $("answer").textContent = run.answer || "已取消本轮查询。";
+  $("bindScope").hidden = run.status !== "needs_input";
+  const lines = (run.tools || []).map(t => t.name+" "+t.elapsed_ms+" ms");
+  if (run.model_requests) lines.unshift("模型 "+run.model_ms+" ms");
+  if (run.correction) lines.push(run.correction);
+  $("trace").textContent = lines.join("　·　");
+  if (run.reference) {
+    $("trace").textContent += "　依据修订 " + run.reference.revision_ids.map(id=>"#"+id).join("、");
+  }
+  $("inspect").hidden = !run.tools?.length && !run.reference;
+  $("plan").textContent = JSON.stringify({
+    run_id:run.run_id, proposal:run.proposal, action:run.action,
+    plan:run.plan, tools:run.tools, reference:run.reference, status:run.status
+  },null,2);
+  if (!run.metrics) return;
+  $("snap").value = run.scope.snapshot_id;
+  selectSnapshot(false);
+  scope = run.scope;
+  for (const key of ["base","target","start","end","platform"]) $(key).value = scope[key];
+  status();
+  $("report").hidden = false;
+  draw(run.metrics);
+  if (run.evidence) {
+    const f = run.evidence.filter;
+    $("quoteVersion").value = f.version;
+    $("quoteTopic").value = f.issue;
+  }
+  loadQuotes();
+}
+async function askQuestion(question, confirmed) {
+  if (busy || !question.trim()) return;
+  setWaiting(true);
+  invalidate();
+  status();
+  $("conversation").hidden = false;
+  $("inspect").hidden = $("bindScope").hidden = true;
+  $("trace").textContent = "";
+  $("answer").textContent = "正在核对范围与工具参数…";
+  $("question").value = "";
+  const past = $("past");
+  past.append(node("div",question));
+  while (past.children.length > 4) past.firstChild.remove();
+  try {
+    if (!sessionId) sessionId = (await post("/sessions")).session_id;
+    const run = await post("/sessions/"+sessionId+"/runs",JSON.stringify({question,confirmed}),{"Content-Type":"application/json"});
+    displayTurn(run);
+  } catch (error) {
+    $("answer").textContent = error.message;
+  } finally {
+    setWaiting(false);
+  }
+}
+$("ask").onsubmit = event => {
+  event.preventDefault();
+  askQuestion($("question").value);
+};
+$("shortcuts").onclick = event => {
+  if (event.target.dataset.q) askQuestion(event.target.dataset.q);
+};
+$("bindScope").onclick = () => askQuestion("确认当前筛选",manualScope());
+$("resetChat").onclick = () => {
+  resetConversation();
+  invalidate();
+  status("已开始新对话，请提问或手动更新对比。");
+};
+$("filters").addEventListener("input", () => {
+  if (lastTurn?.status === "needs_input") {
+    sessionId = "";
+    return;
+  }
+  resetConversation();
+});
+$("filters").addEventListener("submit",resetConversation);
+$("cancelRun").onclick = async () => {
+  if (!sessionId) return;
+  $("cancelRun").disabled = true;
+  try {
+    const res = await fetch("/sessions/"+sessionId+"/latest");
+    if (!res.ok) return;
+    const run = await res.json();
+    if (run.status === "running") {
+      await post("/runs/"+run.run_id+"/cancel");
+      $("answer").textContent = "已取消，等待当前调用结束。";
+    }
+  } catch (error) {
+    if (busy) $("answer").textContent = error.message;
+  } finally {
+    $("cancelRun").disabled = false;
+  }
+};
+if (!catalog.length) $("chat").hidden = true;

@@ -43,7 +43,7 @@ function invalidate() {
   $("report").hidden = true;
   status("筛选已修改，请更新对比。");
 }
-function selectSnapshot() {
+function selectSnapshot(auto = true) {
   invalidate();
   current = catalog.find((s) => s.id === Number($("snap").value));
   const s = current;
@@ -59,7 +59,7 @@ function selectSnapshot() {
   $("end").value = s.end;
   if (s.versions.length < 2) return status("此快照不足两个已知版本，无法对比。");
   if (!s.ordered) return status("缺少发布顺序，请手动选择基准与对比版本。");
-  update();
+  if (auto) update();
 }
 async function update() {
   invalidate();
@@ -226,7 +226,7 @@ async function loadQuotes(number = 1, scroll = false) {
     $("page").textContent = page + " / " + Math.max(1, Math.ceil(data.total / 10));
     $("prev").disabled = page <= 1;
     $("next").disabled = page * 10 >= data.total;
-    $("query").textContent = "查询 " + data.query_id + "　·　快照 #" + scope.snapshot_id;
+    $("query").textContent = "快照 #" + scope.snapshot_id + " · 原文筛选 " + data.evidence_filter_id;
     for (const r of data.rows) {
       const record = node("article", "", "record"),
         meta = node("div", "");

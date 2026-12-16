@@ -57,7 +57,7 @@ def run(page, out):
     page.screenshot(path=out / "volume.png")
     get("#snap").select_option("3")
     expect(get("#warning")).to_contain_text("平台构成差异")
-    get("summary").first.click()
+    get(".summary summary").click()
     page.screenshot(path=out / "mix.png")
     get("#open").click()
     previous = page.url
@@ -88,6 +88,33 @@ def run(page, out):
     get("#confirm").click()
     page.wait_for_url("**/?snapshot=1")
     expect(get("#delta")).to_have_text("+8")
+    get('[data-q="新版差评是不是更多了"]').click()
+    expect(get("#bindScope")).to_be_visible(timeout=45000)
+    expect(get("#report")).to_be_hidden()
+    page.screenshot(path=out / "clarify.png")
+    get("#bindScope").click()
+    expect(get("#answer")).to_contain_text("+8 个百分点", timeout=45000)
+    get('[data-q="只看 Android"]').click()
+    expect(get("#answer")).to_contain_text("+8.69", timeout=45000)
+    get('[data-q="只看 3.2 的卡顿原文"]').click()
+    expect(get("#answer")).to_contain_text("15 条", timeout=45000)
+    expect(get("#total")).to_have_text("· 15 条")
+    expect(get("#records article").first).to_contain_text("Android")
+    expect(get("#quoteVersion")).to_have_value("3.2")
+    expect(get("#trace")).to_contain_text("find_evidence")
+    page.screenshot(path=out / "dialogue.png")
+    get('[data-q="就是播放器改版造成的吗"]').click()
+    expect(get("#answer")).to_contain_text("无法确认", timeout=45000)
+    expect(get("#report")).to_be_hidden()
+    get("#question").fill("比较 3.1 和 9.9 的差评")
+    get("#send").click()
+    expect(get("#answer")).to_contain_text("可选版本", timeout=45000)
+    get("#question").fill("比较 2026-12-01 至 2026-12-07 的低分率")
+    get("#send").click()
+    expect(get("#answer")).to_contain_text("不可计算", timeout=45000)
+    get("#resetChat").click()
+    get("#filters button").click()
+    expect(get("#report")).to_be_visible()
     page.set_viewport_size({"width": 390, "height": 844})
     page.wait_for_timeout(350)
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "mobile overflow"
@@ -106,6 +133,13 @@ def run(page, out):
             "zero-denominator",
             "replay",
             "mobile-width",
+            "clarify",
+            "bind",
+            "change-platform",
+            "scoped-quotes",
+            "cause",
+            "unknown-version",
+            "empty-window",
         ],
         errors=errors,
     )

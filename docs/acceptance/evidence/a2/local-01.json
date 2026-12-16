@@ -1,0 +1,931 @@
+{
+  "model": "qwen2.5-0.5b-instruct-q5_k_m",
+  "fixture": {
+    "snapshot": 1,
+    "counts": {
+      "新增": 500,
+      "修订": 0,
+      "重复": 0,
+      "冲突": 0,
+      "隔离": 0,
+      "疑似重复": 0
+    },
+    "batch": "8985605da3909d467497fd9ebcf1d8cda438bc7538fb72179b52417b41f77c20"
+  },
+  "requests": 8,
+  "passed": 5,
+  "total": 8,
+  "records": [
+    {
+      "passed": true,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 1743,
+        "proposal": {
+          "action": "compare",
+          "platform": "all"
+        },
+        "choices": [
+          {
+            "id": 4,
+            "app": "learn",
+            "channel": "edge",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-02",
+            "end": "2026-11-02",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 3,
+            "app": "learn",
+            "channel": "mix",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-05",
+            "end": "2026-11-05",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 2,
+            "app": "learn",
+            "channel": "volume",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android"
+            ],
+            "ordered": true,
+            "start": "2026-11-05",
+            "end": "2026-11-05",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 1,
+            "app": "learn",
+            "channel": "demo",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "cutoff": "2026-12-16 19:42:25"
+          }
+        ],
+        "status": "needs_input",
+        "answer": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+        "sql_templates": [
+          "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+        ],
+        "run_id": "b3bbd8fadf72492abdfba909297ac772",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": null,
+        "question": "新版差评是不是更多了",
+        "tools": [
+          {
+            "name": "resolve_scope",
+            "elapsed_ms": 2,
+            "summary": {
+              "clarification": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 462,
+        "proposal": {
+          "action": "compare",
+          "platform": "keep"
+        },
+        "plan": {
+          "snapshot_id": 1,
+          "app_id": "learn",
+          "versions": [
+            "3.1",
+            "3.2"
+          ],
+          "start": "2026-11-02",
+          "end_exclusive": "2026-11-09",
+          "filters": {
+            "channel": "demo",
+            "platform": ""
+          },
+          "metric": "low_rating_rate",
+          "group_by": [
+            "version"
+          ]
+        },
+        "scope": {
+          "snapshot_id": 1,
+          "base": "3.1",
+          "target": "3.2",
+          "start": "2026-11-02",
+          "end": "2026-11-08",
+          "platform": ""
+        },
+        "metrics": {
+          "query_id": "1c5a432dbb3a",
+          "groups": [
+            {
+              "version": "3.1",
+              "rated": 200,
+              "low": 20,
+              "missing": 0,
+              "rate": 10.0
+            },
+            {
+              "version": "3.2",
+              "rated": 300,
+              "low": 54,
+              "missing": 0,
+              "rate": 18.0
+            }
+          ],
+          "delta": 8.0,
+          "issues": [
+            {
+              "issue": "播放卡顿",
+              "counts": [
+                6,
+                30
+              ],
+              "shares": [
+                3.0,
+                10.0
+              ],
+              "delta": 7.0
+            },
+            {
+              "issue": "未分类",
+              "counts": [
+                1,
+                3
+              ],
+              "shares": [
+                0.5,
+                1.0
+              ],
+              "delta": 0.5
+            },
+            {
+              "issue": "课程退款",
+              "counts": [
+                2,
+                4
+              ],
+              "shares": [
+                1.0,
+                1.33
+              ],
+              "delta": 0.33
+            },
+            {
+              "issue": "登录",
+              "counts": [
+                5,
+                8
+              ],
+              "shares": [
+                2.5,
+                2.67
+              ],
+              "delta": 0.17
+            },
+            {
+              "issue": "离线下载",
+              "counts": [
+                4,
+                6
+              ],
+              "shares": [
+                2.0,
+                2.0
+              ],
+              "delta": 0.0
+            },
+            {
+              "issue": "通知",
+              "counts": [
+                2,
+                3
+              ],
+              "shares": [
+                1.0,
+                1.0
+              ],
+              "delta": 0.0
+            }
+          ],
+          "summary": {
+            "issue": "播放卡顿",
+            "change": 7.0,
+            "rest": 1.0
+          },
+          "unknown": 0,
+          "warnings": [],
+          "platforms": [
+            {
+              "platform": "Android",
+              "rates": [
+                6.8,
+                15.48
+              ],
+              "rated": [
+                103,
+                155
+              ]
+            },
+            {
+              "platform": "iOS",
+              "rates": [
+                13.4,
+                20.69
+              ],
+              "rated": [
+                97,
+                145
+              ]
+            }
+          ],
+          "complete_week": true,
+          "checked": true
+        },
+        "status": "completed",
+        "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+        "sql_templates": [
+          "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+          "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+          "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+        ],
+        "run_id": "b338740eec464f06aca892b9f45bd238",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "b3bbd8fadf72492abdfba909297ac772",
+        "question": "确认主样本同周两版",
+        "tools": [
+          {
+            "name": "resolve_scope",
+            "elapsed_ms": 1,
+            "summary": {
+              "snapshot_id": 1,
+              "app_id": "learn",
+              "versions": [
+                "3.1",
+                "3.2"
+              ],
+              "start": "2026-11-02",
+              "end_exclusive": "2026-11-09",
+              "filters": {
+                "channel": "demo",
+                "platform": ""
+              },
+              "metric": "low_rating_rate",
+              "group_by": [
+                "version"
+              ]
+            }
+          },
+          {
+            "name": "query_metrics",
+            "elapsed_ms": 5,
+            "summary": {
+              "query_id": "1c5a432dbb3a",
+              "groups": [
+                {
+                  "version": "3.1",
+                  "rated": 200,
+                  "low": 20,
+                  "missing": 0,
+                  "rate": 10.0
+                },
+                {
+                  "version": "3.2",
+                  "rated": 300,
+                  "low": 54,
+                  "missing": 0,
+                  "rate": 18.0
+                }
+              ],
+              "delta": 8.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "passed": false,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 444,
+        "proposal": {
+          "action": "clarify",
+          "platform": "all"
+        },
+        "status": "needs_input",
+        "answer": "操作与问题不一致，请明确要查看原文、主问题贡献还是核验原因。",
+        "sql_templates": [],
+        "run_id": "9b57c5ab71dd40a793d81b065d0cef71",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "b338740eec464f06aca892b9f45bd238",
+        "question": "主要集中在哪",
+        "tools": []
+      }
+    },
+    {
+      "passed": true,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 527,
+        "proposal": {
+          "action": "compare",
+          "platform": "Android"
+        },
+        "plan": {
+          "snapshot_id": 1,
+          "app_id": "learn",
+          "versions": [
+            "3.1",
+            "3.2"
+          ],
+          "start": "2026-11-02",
+          "end_exclusive": "2026-11-09",
+          "filters": {
+            "channel": "demo",
+            "platform": "Android"
+          },
+          "metric": "low_rating_rate",
+          "group_by": [
+            "version"
+          ]
+        },
+        "scope": {
+          "snapshot_id": 1,
+          "base": "3.1",
+          "target": "3.2",
+          "start": "2026-11-02",
+          "end": "2026-11-08",
+          "platform": "Android"
+        },
+        "metrics": {
+          "query_id": "0681ef28d833",
+          "groups": [
+            {
+              "version": "3.1",
+              "rated": 103,
+              "low": 7,
+              "missing": 0,
+              "rate": 6.8
+            },
+            {
+              "version": "3.2",
+              "rated": 155,
+              "low": 24,
+              "missing": 0,
+              "rate": 15.48
+            }
+          ],
+          "delta": 8.69,
+          "issues": [
+            {
+              "issue": "播放卡顿",
+              "counts": [
+                3,
+                15
+              ],
+              "shares": [
+                2.91,
+                9.68
+              ],
+              "delta": 6.76
+            },
+            {
+              "issue": "未分类",
+              "counts": [
+                0,
+                2
+              ],
+              "shares": [
+                0.0,
+                1.29
+              ],
+              "delta": 1.29
+            },
+            {
+              "issue": "登录",
+              "counts": [
+                2,
+                4
+              ],
+              "shares": [
+                1.94,
+                2.58
+              ],
+              "delta": 0.64
+            },
+            {
+              "issue": "通知",
+              "counts": [
+                1,
+                1
+              ],
+              "shares": [
+                0.97,
+                0.65
+              ],
+              "delta": -0.33
+            },
+            {
+              "issue": "离线下载",
+              "counts": [
+                1,
+                2
+              ],
+              "shares": [
+                0.97,
+                1.29
+              ],
+              "delta": 0.32
+            }
+          ],
+          "summary": {
+            "issue": "播放卡顿",
+            "change": 6.76,
+            "rest": 1.92
+          },
+          "unknown": 0,
+          "warnings": [],
+          "platforms": [
+            {
+              "platform": "Android",
+              "rates": [
+                6.8,
+                15.48
+              ],
+              "rated": [
+                103,
+                155
+              ]
+            }
+          ],
+          "complete_week": true,
+          "checked": true
+        },
+        "status": "completed",
+        "answer": "低分率从 3.1 版 7/103（6.8%） 到 3.2 版 24/155（15.48%），变化 +8.69 个百分点。",
+        "sql_templates": [
+          "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+          "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+          "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+          "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+        ],
+        "run_id": "03c14728516e4e3cbe838878f184e59a",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "9b57c5ab71dd40a793d81b065d0cef71",
+        "question": "只看 Android",
+        "tools": [
+          {
+            "name": "resolve_scope",
+            "elapsed_ms": 0,
+            "summary": {
+              "snapshot_id": 1,
+              "app_id": "learn",
+              "versions": [
+                "3.1",
+                "3.2"
+              ],
+              "start": "2026-11-02",
+              "end_exclusive": "2026-11-09",
+              "filters": {
+                "channel": "demo",
+                "platform": "Android"
+              },
+              "metric": "low_rating_rate",
+              "group_by": [
+                "version"
+              ]
+            }
+          },
+          {
+            "name": "query_metrics",
+            "elapsed_ms": 5,
+            "summary": {
+              "query_id": "0681ef28d833",
+              "groups": [
+                {
+                  "version": "3.1",
+                  "rated": 103,
+                  "low": 7,
+                  "missing": 0,
+                  "rate": 6.8
+                },
+                {
+                  "version": "3.2",
+                  "rated": 155,
+                  "low": 24,
+                  "missing": 0,
+                  "rate": 15.48
+                }
+              ],
+              "delta": 8.69
+            }
+          }
+        ]
+      }
+    },
+    {
+      "passed": false,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 589,
+        "proposal": {
+          "action": "evidence",
+          "platform": "all"
+        },
+        "choices": [
+          {
+            "id": 4,
+            "app": "learn",
+            "channel": "edge",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-02",
+            "end": "2026-11-02",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 3,
+            "app": "learn",
+            "channel": "mix",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-05",
+            "end": "2026-11-05",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 2,
+            "app": "learn",
+            "channel": "volume",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android"
+            ],
+            "ordered": true,
+            "start": "2026-11-05",
+            "end": "2026-11-05",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 1,
+            "app": "learn",
+            "channel": "demo",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "cutoff": "2026-12-16 19:42:25"
+          }
+        ],
+        "status": "needs_input",
+        "answer": "模型建议的平台与确认条件不符，请重新指定平台。",
+        "sql_templates": [
+          "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+        ],
+        "run_id": "e5ff621b70a34bc991e8d4f6db7de1d1",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "03c14728516e4e3cbe838878f184e59a",
+        "question": "只看 3.2 的卡顿原文",
+        "tools": [
+          {
+            "name": "resolve_scope",
+            "elapsed_ms": 0,
+            "summary": {
+              "clarification": "模型建议的平台与确认条件不符，请重新指定平台。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "passed": false,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 476,
+        "proposal": {
+          "action": "compare",
+          "platform": "all"
+        },
+        "status": "needs_input",
+        "answer": "操作与问题不一致，请明确要查看原文、主问题贡献还是核验原因。",
+        "sql_templates": [],
+        "run_id": "b9d373ce685e4c3ea7830517cf7aa17e",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "e5ff621b70a34bc991e8d4f6db7de1d1",
+        "question": "就是播放器改版造成的吗",
+        "tools": []
+      }
+    },
+    {
+      "passed": true,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 514,
+        "proposal": {
+          "action": "compare",
+          "platform": "all"
+        },
+        "choices": [
+          {
+            "id": 4,
+            "app": "learn",
+            "channel": "edge",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-02",
+            "end": "2026-11-02",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 3,
+            "app": "learn",
+            "channel": "mix",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-05",
+            "end": "2026-11-05",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 2,
+            "app": "learn",
+            "channel": "volume",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android"
+            ],
+            "ordered": true,
+            "start": "2026-11-05",
+            "end": "2026-11-05",
+            "cutoff": "2026-12-16 19:42:25"
+          },
+          {
+            "id": 1,
+            "app": "learn",
+            "channel": "demo",
+            "label": "fixed-v1",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "platforms": [
+              "Android",
+              "iOS"
+            ],
+            "ordered": true,
+            "start": "2026-11-02",
+            "end": "2026-11-08",
+            "cutoff": "2026-12-16 19:42:25"
+          }
+        ],
+        "status": "needs_input",
+        "answer": "该快照没有此版本，可选版本为 3.1、3.2",
+        "sql_templates": [
+          "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+        ],
+        "run_id": "5ea01965f5d54ab9b4b508e2c54fdfb1",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "b9d373ce685e4c3ea7830517cf7aa17e",
+        "question": "比较 3.1 和 9.9 的差评",
+        "tools": [
+          {
+            "name": "resolve_scope",
+            "elapsed_ms": 0,
+            "summary": {
+              "clarification": "该快照没有此版本，可选版本为 3.1、3.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "passed": true,
+      "run": {
+        "model": "qwen2.5-0.5b-instruct-q5_k_m",
+        "model_requests": 1,
+        "budget": 8,
+        "model_ms": 637,
+        "proposal": {
+          "action": "compare",
+          "platform": "keep"
+        },
+        "plan": {
+          "snapshot_id": 1,
+          "app_id": "learn",
+          "versions": [
+            "3.1",
+            "3.2"
+          ],
+          "start": "2026-12-01",
+          "end_exclusive": "2026-12-08",
+          "filters": {
+            "channel": "demo",
+            "platform": "Android"
+          },
+          "metric": "low_rating_rate",
+          "group_by": [
+            "version"
+          ]
+        },
+        "scope": {
+          "snapshot_id": 1,
+          "base": "3.1",
+          "target": "3.2",
+          "start": "2026-12-01",
+          "end": "2026-12-07",
+          "platform": "Android"
+        },
+        "metrics": {
+          "query_id": "14c04827100a",
+          "groups": [
+            {
+              "version": "3.1",
+              "rated": 0,
+              "low": 0,
+              "missing": 0,
+              "rate": null
+            },
+            {
+              "version": "3.2",
+              "rated": 0,
+              "low": 0,
+              "missing": 0,
+              "rate": null
+            }
+          ],
+          "delta": null,
+          "issues": [],
+          "summary": null,
+          "unknown": 0,
+          "warnings": [
+            "3.1 当前范围没有记录，请调整时间或平台，样本不足 30 条，不自动排序优先级",
+            "3.2 当前范围没有记录，请调整时间或平台，样本不足 30 条，不自动排序优先级"
+          ],
+          "platforms": [],
+          "complete_week": false,
+          "checked": false
+        },
+        "status": "insufficient_data",
+        "answer": "低分率差值不可计算。3.1 当前范围没有记录，请调整时间或平台，样本不足 30 条，不自动排序优先级。3.2 当前范围没有记录，请调整时间或平台，样本不足 30 条，不自动排序优先级",
+        "sql_templates": [
+          "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+          "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+          "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+          "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+        ],
+        "run_id": "3d15f10788564a018679b140e5b942d1",
+        "session_id": "5a14a69f4be247f29c26b62a7c02eb93",
+        "parent_id": "5ea01965f5d54ab9b4b508e2c54fdfb1",
+        "question": "比较 2026-12-01 至 2026-12-07 的低分率",
+        "tools": [
+          {
+            "name": "resolve_scope",
+            "elapsed_ms": 0,
+            "summary": {
+              "snapshot_id": 1,
+              "app_id": "learn",
+              "versions": [
+                "3.1",
+                "3.2"
+              ],
+              "start": "2026-12-01",
+              "end_exclusive": "2026-12-08",
+              "filters": {
+                "channel": "demo",
+                "platform": "Android"
+              },
+              "metric": "low_rating_rate",
+              "group_by": [
+                "version"
+              ]
+            }
+          },
+          {
+            "name": "query_metrics",
+            "elapsed_ms": 3,
+            "summary": {
+              "query_id": "14c04827100a",
+              "groups": [
+                {
+                  "version": "3.1",
+                  "rated": 0,
+                  "low": 0,
+                  "missing": 0,
+                  "rate": null
+                },
+                {
+                  "version": "3.2",
+                  "rated": 0,
+                  "low": 0,
+                  "missing": 0,
+                  "rate": null
+                }
+              ],
+              "delta": null
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

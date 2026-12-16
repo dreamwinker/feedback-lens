@@ -1,7 +1,7 @@
 from uuid import uuid4
 
 from fastapi import APIRouter, HTTPException
-from sqlalchemy import insert, update
+from sqlalchemy import insert, select, update
 
 from feedback_lens.storage.schema import runs, sessions
 
@@ -22,6 +22,14 @@ def routes(db, planner):
     @router.post("/sessions/{sid}/runs")
     def ask(sid: str, turn: Turn):
         return execute(db, sid, turn, planner)
+
+    @router.get("/sessions/{sid}/latest")
+    def latest(sid: str):
+        with db.connect() as conn:
+            rid = conn.scalar(select(sessions.c.last_run_id).where(sessions.c.id == sid))
+            if not rid:
+                raise HTTPException(404, "会话暂无查询")
+            return get_run(conn, rid)
 
     @router.get("/runs/{rid}")
     def read_run(rid: str):

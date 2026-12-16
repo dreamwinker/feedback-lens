@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="/static/style.css">
 <script src="/static/echarts.min.js" defer></script>
 <script src="/static/app.js" defer></script>
+<script src="/static/chat.js" defer></script>
+<link rel="stylesheet" href="/static/chat.css">
 </head>
 <body>
 <header><nav>
@@ -25,6 +27,30 @@
     <label>平台<select id="platform"></select></label>
     <button>更新对比</button>
   </form>
+  <section id="chat" class="panel" aria-label="对话查数">
+    <form id="ask">
+      <label for="question">对话查数</label>
+      <input id="question" placeholder="新版差评是不是更多了？" maxlength="500" autocomplete="off" required>
+      <button id="send">发送</button>
+      <button type="button" id="cancelRun" hidden class="outline">取消</button>
+    </form>
+    <div id="shortcuts">
+      <button data-q="新版差评是不是更多了">版本差评</button>
+      <button data-q="主要集中在哪">主问题贡献</button>
+      <button data-q="只看 Android">只看 Android</button>
+      <button data-q="只看 3.2 的卡顿原文">3.2 卡顿原文</button>
+      <button data-q="就是播放器改版造成的吗">核验原因</button>
+      <span class="fill"></span><small id="mode">{{model_name}}</small>
+      <button id="resetChat">新对话</button>
+    </div>
+    <div id="conversation" aria-live="polite" hidden>
+      <div id="past"></div>
+      <div id="answer"></div>
+      <button id="bindScope" hidden>确认上方筛选并查询</button>
+      <span id="trace"></span>
+      <details id="inspect" hidden><summary>查看 QueryPlan 与工具参数</summary><pre id="plan"></pre></details>
+    </div>
+  </section>
   <div id="status" role="status" hidden></div>
   <div id="report" hidden>
     <div class="scope"><span id="scope"></span><span id="exclusions"></span></div>
