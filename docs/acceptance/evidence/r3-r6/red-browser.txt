@@ -17,7 +17,7 @@ Traceback (most recent call last):
   File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
     raise error
 AssertionError: Locator expected to be visible
-Actual value: hidden 
+Actual value: hidden
 Call log:
   - Expect "to_be_visible" locator("#bindScope") with timeout 5000ms
   - waiting for locator("#bindScope")

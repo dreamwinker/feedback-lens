@@ -4,13 +4,13 @@ _____________________ test_pending_survives_invalid_turn ______________________
 tests\test_dialogue_repair.py:77: in test_pending_survives_invalid_turn
     assert reply["plan"]["filters"]["platform"] == "Android"
 E   AssertionError: assert '' == 'Android'
-E     
+E
 E     - Android
 __________________ test_explicit_week_replaces_empty_window ___________________
 tests\test_dialogue_repair.py:87: in test_explicit_week_replaces_empty_window
     assert reply["plan"]["start"] == "2026-11-02"
 E   AssertionError: assert '2026-12-01' == '2026-11-02'
-E     
+E
 E     - 2026-11-02
 E     ?       ^  ^
 E     + 2026-12-01

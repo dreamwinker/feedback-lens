@@ -17,7 +17,7 @@ Traceback (most recent call last):
   File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
     raise error
 AssertionError: Locator expected to have text '· 0 条'
-Actual value: · 24 条 
+Actual value: · 24 条
 Call log:
   - Expect "to_have_text" locator("#total") with timeout 5000ms
   - waiting for locator("#total")

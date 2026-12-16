@@ -1,0 +1,398 @@
+{
+  "turns": [
+    {
+      "question": "只看 Android",
+      "status": "needs_input",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": {
+        "snapshot_id": null,
+        "versions": [],
+        "window": null,
+        "platform": "Android"
+      },
+      "proposal": {
+        "action": "compare",
+        "platform": "Android"
+      },
+      "correction": null,
+      "plan": null,
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 2,
+          "summary": {
+            "clarification": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。"
+          }
+        }
+      ],
+      "answer": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+      "reference": null
+    },
+    {
+      "question": "确认主样本同周两版",
+      "status": "completed",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": null,
+      "proposal": {
+        "action": "explain",
+        "platform": "keep"
+      },
+      "correction": "按用户明确的查数或筛选要求使用版本对比",
+      "plan": {
+        "snapshot_id": 1,
+        "app_id": "learn",
+        "versions": [
+          "3.1",
+          "3.2"
+        ],
+        "start": "2026-11-02",
+        "end_exclusive": "2026-11-09",
+        "filters": {
+          "channel": "demo",
+          "platform": "Android"
+        },
+        "metric": "low_rating_rate",
+        "group_by": [
+          "version"
+        ]
+      },
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 1,
+          "summary": {
+            "snapshot_id": 1,
+            "app_id": "learn",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "start": "2026-11-02",
+            "end_exclusive": "2026-11-09",
+            "filters": {
+              "channel": "demo",
+              "platform": "Android"
+            },
+            "metric": "low_rating_rate",
+            "group_by": [
+              "version"
+            ]
+          }
+        },
+        {
+          "name": "query_metrics",
+          "elapsed_ms": 9,
+          "summary": {
+            "query_id": "0681ef28d833",
+            "groups": [
+              {
+                "version": "3.1",
+                "rated": 103,
+                "low": 7,
+                "missing": 0,
+                "rate": 6.8
+              },
+              {
+                "version": "3.2",
+                "rated": 155,
+                "low": 24,
+                "missing": 0,
+                "rate": 15.48
+              }
+            ],
+            "delta": 8.69
+          }
+        }
+      ],
+      "answer": "低分率从 3.1 版 7/103（6.8%） 到 3.2 版 24/155（15.48%），变化 +8.69 个百分点。",
+      "reference": null
+    },
+    {
+      "question": "只看 3.2 的卡顿原文",
+      "status": "completed",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": null,
+      "proposal": {
+        "action": "evidence",
+        "platform": "keep"
+      },
+      "correction": null,
+      "plan": {
+        "snapshot_id": 1,
+        "app_id": "learn",
+        "versions": [
+          "3.1",
+          "3.2"
+        ],
+        "start": "2026-11-02",
+        "end_exclusive": "2026-11-09",
+        "filters": {
+          "channel": "demo",
+          "platform": "Android"
+        },
+        "metric": "low_rating_rate",
+        "group_by": [
+          "version"
+        ]
+      },
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 0,
+          "summary": {
+            "snapshot_id": 1,
+            "app_id": "learn",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "start": "2026-11-02",
+            "end_exclusive": "2026-11-09",
+            "filters": {
+              "channel": "demo",
+              "platform": "Android"
+            },
+            "metric": "low_rating_rate",
+            "group_by": [
+              "version"
+            ]
+          }
+        },
+        {
+          "name": "query_metrics",
+          "elapsed_ms": 4,
+          "summary": {
+            "query_id": "0681ef28d833",
+            "groups": [
+              {
+                "version": "3.1",
+                "rated": 103,
+                "low": 7,
+                "missing": 0,
+                "rate": 6.8
+              },
+              {
+                "version": "3.2",
+                "rated": 155,
+                "low": 24,
+                "missing": 0,
+                "rate": 15.48
+              }
+            ],
+            "delta": 8.69
+          }
+        },
+        {
+          "name": "find_evidence",
+          "elapsed_ms": 7,
+          "summary": {
+            "total": 15,
+            "filter": {
+              "snapshot_id": 1,
+              "label_version": "fixed-v1",
+              "version": "3.2",
+              "issue": "播放卡顿"
+            },
+            "evidence_filter_id": "2d4abdd4d56c73dd5de6",
+            "revision_ids": [
+              331,
+              78,
+              225,
+              201,
+              455,
+              410,
+              272,
+              153,
+              493,
+              13
+            ]
+          }
+        }
+      ],
+      "answer": "Android · 3.2 · 播放卡顿，共 15 条低分原文。",
+      "reference": null
+    },
+    {
+      "question": "改看 iOS 的原文",
+      "status": "completed",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": null,
+      "proposal": {
+        "action": "evidence",
+        "platform": "keep"
+      },
+      "correction": null,
+      "plan": {
+        "snapshot_id": 1,
+        "app_id": "learn",
+        "versions": [
+          "3.1",
+          "3.2"
+        ],
+        "start": "2026-11-02",
+        "end_exclusive": "2026-11-09",
+        "filters": {
+          "channel": "demo",
+          "platform": "iOS"
+        },
+        "metric": "low_rating_rate",
+        "group_by": [
+          "version"
+        ]
+      },
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 0,
+          "summary": {
+            "snapshot_id": 1,
+            "app_id": "learn",
+            "versions": [
+              "3.1",
+              "3.2"
+            ],
+            "start": "2026-11-02",
+            "end_exclusive": "2026-11-09",
+            "filters": {
+              "channel": "demo",
+              "platform": "iOS"
+            },
+            "metric": "low_rating_rate",
+            "group_by": [
+              "version"
+            ]
+          }
+        },
+        {
+          "name": "query_metrics",
+          "elapsed_ms": 3,
+          "summary": {
+            "query_id": "c78cf6007168",
+            "groups": [
+              {
+                "version": "3.1",
+                "rated": 97,
+                "low": 13,
+                "missing": 0,
+                "rate": 13.4
+              },
+              {
+                "version": "3.2",
+                "rated": 145,
+                "low": 30,
+                "missing": 0,
+                "rate": 20.69
+              }
+            ],
+            "delta": 7.29
+          }
+        },
+        {
+          "name": "find_evidence",
+          "elapsed_ms": 4,
+          "summary": {
+            "total": 15,
+            "filter": {
+              "snapshot_id": 1,
+              "label_version": "fixed-v1",
+              "version": "3.2",
+              "issue": "播放卡顿"
+            },
+            "evidence_filter_id": "00d45eb64d4fc6d226fe",
+            "revision_ids": [
+              297,
+              466,
+              446,
+              348,
+              91,
+              484,
+              447,
+              294,
+              68,
+              385
+            ]
+          }
+        }
+      ],
+      "answer": "iOS · 3.2 · 播放卡顿，共 15 条低分原文。",
+      "reference": null
+    },
+    {
+      "question": "是退款流程改版造成的吗",
+      "status": "needs_input",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": null,
+      "proposal": {
+        "action": "cause",
+        "platform": "keep"
+      },
+      "correction": null,
+      "plan": null,
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 0,
+          "summary": {
+            "clarification": "范围、版本或主题与上轮原文不一致，请先按所需条件查询原文。"
+          }
+        }
+      ],
+      "answer": "范围、版本或主题与上轮原文不一致，请先按所需条件查询原文。",
+      "reference": null
+    },
+    {
+      "question": "比较 2026-12 的差评",
+      "status": "needs_input",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": null,
+      "proposal": {
+        "action": "compare",
+        "platform": "keep"
+      },
+      "correction": null,
+      "plan": null,
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 0,
+          "summary": {
+            "clarification": "请明确起止日期，例如 2026-11-02 至 2026-11-08。"
+          }
+        }
+      ],
+      "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+      "reference": null
+    },
+    {
+      "question": "只看 3.2 支付失败原文",
+      "status": "needs_input",
+      "model": "qwen2.5-0.5b-instruct-q5_k_m",
+      "model_requests": 1,
+      "pending": null,
+      "proposal": {
+        "action": "evidence",
+        "platform": "keep"
+      },
+      "correction": null,
+      "plan": null,
+      "tools": [
+        {
+          "name": "resolve_scope",
+          "elapsed_ms": 0,
+          "summary": {
+            "clarification": "无法确认主问题，请从贡献表选择一个主题，或明确查看全部主题。"
+          }
+        }
+      ],
+      "answer": "无法确认主问题，请从贡献表选择一个主题，或明确查看全部主题。",
+      "reference": null
+    }
+  ],
+  "http": 200
+}

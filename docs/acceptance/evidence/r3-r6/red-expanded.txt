@@ -116,56 +116,56 @@ ____________________ test_cause_revalidates_parent[label] _____________________
 tests\test_dialogue_repair.py:41: in test_cause_revalidates_parent
     assert reply["status"] == "needs_input" and "reference" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 ____________________ test_cause_revalidates_parent[filter] ____________________
 tests\test_dialogue_repair.py:41: in test_cause_revalidates_parent
     assert reply["status"] == "needs_input" and "reference" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 _____________________ test_cause_revalidates_parent[row] ______________________
 tests\test_dialogue_repair.py:41: in test_cause_revalidates_parent
     assert reply["status"] == "needs_input" and "reference" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 ___________________ test_cause_revalidates_parent[revision] ___________________
 tests\test_dialogue_repair.py:41: in test_cause_revalidates_parent
     assert reply["status"] == "needs_input" and "reference" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 ____________________ test_cause_revalidates_parent[query] _____________________
 tests\test_dialogue_repair.py:41: in test_cause_revalidates_parent
     assert reply["status"] == "needs_input" and "reference" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 _____________________ test_other_time_hints[\u4e0b\u5468] _____________________
 tests\test_dialogue_repair.py:67: in test_other_time_hints
     assert reply["status"] == "needs_input" and "plan" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 ____________________ test_other_time_hints[\u8fd17\u5929] _____________________
 tests\test_dialogue_repair.py:67: in test_other_time_hints
     assert reply["status"] == "needs_input" and "plan" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 ______________________ test_other_time_hints[2026\u5e74] ______________________
 tests\test_dialogue_repair.py:67: in test_other_time_hints
     assert reply["status"] == "needs_input" and "plan" not in reply
 E   AssertionError: assert ('completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed)
 =========================== short test summary info ===========================
