@@ -282,7 +282,8 @@ $("importForm").onsubmit = async (event) => {
             .join("　"),
       ),
     );
-    if (p.replay) box.append(node("p", "已导入，确认将打开原快照 #" + p.replay));
+    box.append(node("p", p.message));
+    $("confirm").textContent = ["replay", "unchanged"].includes(p.status) ? "打开已有快照" : "确认导入";
     for (const s of p.samples)
       box.append(
         node(

@@ -1,10 +1,11 @@
 import pytest
 from fastapi.testclient import TestClient
-from sqlalchemy import select, func
+from sqlalchemy import func, select
+
 from feedback_lens.api import create_app
-from feedback_lens.storage.db import DATA
-from feedback_lens.storage.schema import reviews, items, snapshots, batches
 from feedback_lens.ingest.service import confirm
+from feedback_lens.storage.db import DATA
+from feedback_lens.storage.schema import batches, items, reviews, snapshots
 
 
 @pytest.fixture
@@ -14,7 +15,13 @@ def client(engine):
 
 
 def body(sid):
-    return dict(snapshot_id=sid, base="3.1", target="3.2", start="2026-11-02", end="2026-11-08")
+    return {
+        "snapshot_id": sid,
+        "base": "3.1",
+        "target": "3.2",
+        "start": "2026-11-02",
+        "end": "2026-11-08",
+    }
 
 
 @pytest.mark.parametrize("endpoint", ["/compare", "/evidence"])
@@ -22,25 +29,25 @@ def test_unknown_before_time_and_platform(client, demo, endpoint):
     r = client.post(
         endpoint,
         json=body(demo)
-        | dict(target="9.9", platform="不存在", end="2026-12-07", start="2026-12-01"),
+        | {"target": "9.9", "platform": "不存在", "end": "2026-12-07", "start": "2026-12-01"},
     )
     assert r.status_code == 400 and "3.1" in r.json()["detail"] and "3.2" in r.json()["detail"]
-    assert client.post(endpoint, json=body(demo) | dict(target="9.9")).status_code == 400
+    assert client.post(endpoint, json=body(demo) | {"target": "9.9"}).status_code == 400
 
 
 def test_whitespace(client, demo):
-    s = body(demo) | dict(target=" 3.2 ")
+    s = body(demo) | {"target": " 3.2 "}
     assert client.post("/compare", json=s).json()["delta"] == 8
     assert client.post("/evidence", json=s, params={"version": " 3.2 "}).json()["total"] == 54
 
 
 @pytest.mark.parametrize("target", [" 3.1 ", "   "])
 def test_normalize_then_validate(client, demo, target):
-    assert client.post("/compare", json=body(demo) | dict(target=target)).status_code == 422
+    assert client.post("/compare", json=body(demo) | {"target": target}).status_code == 422
 
 
 def test_empty_window(client, demo):
-    s = body(demo) | dict(start="2026-12-01", end="2026-12-07")
+    s = body(demo) | {"start": "2026-12-01", "end": "2026-12-07"}
     data = client.post("/compare", json=s).json()
     assert data["delta"] is None and "调整时间" in str(data["warnings"])
     assert client.post("/evidence", json=s).json()["total"] == 0

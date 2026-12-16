@@ -73,10 +73,12 @@ def confirm(engine, content, mapping=None, token=None):
         p = prepare(conn, content, mapping)
         if token is not None and token != p.token:
             raise StalePreview("文件、映射或快照有变化，请重新预览")
-        if not p.rows:
-            if p.replay or p.head:
-                return p.replay or p.head
-            raise ValueError("没有可以导入的评论")
+        if p.status == "empty":
+            raise ValueError("无有效行，请修正文件后重新预览")
+        if p.status == "replay":
+            return p.replay
+        if p.status == "unchanged":
+            return p.head
         return save(conn, p)
 
 

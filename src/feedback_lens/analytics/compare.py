@@ -10,7 +10,7 @@ from feedback_lens.storage.schema import assignments, batches, items, releases, 
 
 
 class Scope(BaseModel):
-    model_config = ConfigDict(extra="forbid")
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
     snapshot_id: int = Field(gt=0)
     base: str = Field(min_length=1, max_length=80)
     target: str = Field(min_length=1, max_length=80)
@@ -87,6 +87,17 @@ def selected(conn, scope):
     if not label:
         raise ValueError("找不到此快照")
     r = reviews.c
+    available = set(
+        conn.scalars(
+            select(r.version)
+            .join(items)
+            .where(items.c.snapshot_id == scope.snapshot_id, r.version.is_not(None))
+            .distinct()
+        )
+    )
+    if not available.issuperset(scope.versions):
+        choices = "、".join(sorted(available)) or "暂无已知版本"
+        raise ValueError(f"版本不在当前快照中，可选版本为 {choices}")
     conditions = [
         items.c.snapshot_id == scope.snapshot_id,
         r.posted_at >= datetime.combine(scope.start, time.min),
@@ -156,7 +167,10 @@ def compare(conn, scope):
         if sum(issues[v].values()) != t["low"]:
             raise ValueError("低分主问题数不一致")
         if t["rated"] < 30:
-            warnings.append(f"{v} 样本不足 30 条，不自动排序优先级")
+            reason = ""
+            if not t["rated"]:
+                reason = "全部缺评分，" if t["missing"] else "当前范围没有记录，请调整时间或平台，"
+            warnings.append(f"{v} {reason}样本不足 30 条，不自动排序优先级")
         value = rate(t["low"], t["rated"])
         rates.append(value)
         results.append(
@@ -231,6 +245,7 @@ def compare(conn, scope):
 
 
 def evidence(conn, scope, version="", issue="", page=1):
+    version = version.strip()
     if version and version not in scope.versions:
         raise ValueError("版本超出对比范围")
     s = selected(conn, scope).c

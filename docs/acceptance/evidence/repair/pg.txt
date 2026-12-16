@@ -1,0 +1,48 @@
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - accepting connections
+postgres (PostgreSQL) 16.4
+No new upgrade operations detected.
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 31 items
+
+tests/test_api.py::test_import_api PASSED
+tests/test_api.py::test_validation PASSED
+tests/test_api.py::test_revised_evidence_uses_historical_labels PASSED
+tests/test_compare.py::test_fixed_and_secondary_tags PASSED
+tests/test_compare.py::test_android_evidence PASSED
+tests/test_compare.py::test_half_open_and_zero PASSED
+tests/test_compare.py::test_missing_label_stops_output PASSED
+tests/test_compare.py::test_counterexamples[volume-0] PASSED
+tests/test_compare.py::test_counterexamples[mix-9] PASSED
+tests/test_ingest.py::test_reproducible PASSED
+tests/test_ingest.py::test_replay PASSED
+tests/test_ingest.py::test_edges PASSED
+tests/test_ingest.py::test_revision_and_stale_preview PASSED
+tests/test_ingest.py::test_mapped_and_separate_sources PASSED
+tests/test_ingest.py::test_rollback PASSED
+tests/test_ranges.py::test_84_ranges CSV vs HTTP: 84/84 ranges matched
+PASSED
+tests/test_repair.py::test_unknown_before_time_and_platform[/compare] PASSED
+tests/test_repair.py::test_unknown_before_time_and_platform[/evidence] PASSED
+tests/test_repair.py::test_whitespace PASSED
+tests/test_repair.py::test_normalize_then_validate[ 3.1 ] PASSED
+tests/test_repair.py::test_normalize_then_validate[   ] PASSED
+tests/test_repair.py::test_empty_window PASSED
+tests/test_repair.py::test_missing_rating PASSED
+tests/test_repair.py::test_import_states[conflict] PASSED
+tests/test_repair.py::test_import_states[invalid] PASSED
+tests/test_repair.py::test_import_states[replay] PASSED
+tests/test_repair.py::test_import_states[subset] PASSED
+tests/test_repair.py::test_import_states[mixed] PASSED
+tests/test_repair.py::test_exact_handoff_version PASSED
+tests/test_repair.py::test_direct_conflict_submit PASSED
+tests/test_trace.py::test_all_quotes_match_independent_csv PASSED
+
+============================= 31 passed in 34.17s =============================

@@ -64,7 +64,25 @@ class Preview:
         self.counts[kind] += 1
         self.notes.append({"line": line, "kind": kind, "reason": reason})
 
+    valid_count: int = 0
+
+    @property
+    def status(self):
+        if self.rows:
+            return "write"
+        if self.replay:
+            return "replay"
+        if self.valid_count:
+            return "unchanged"
+        return "empty"
+
     def public(self):
+        messages = {
+            "write": "确认后仅写入新增和修订行",
+            "replay": f"整批已导入，确认将打开原快照 #{self.replay}",
+            "unchanged": f"有效行与当前数据一致，未新增。确认将打开快照 #{self.head}",
+            "empty": "无有效行，请按下方原因修正文件并重新预览",
+        }
         return {
             "app": self.app,
             "channel": self.channel,
@@ -73,7 +91,9 @@ class Preview:
             "samples": self.samples,
             "token": self.token,
             "replay": self.replay,
-            "can_confirm": bool(self.replay or self.rows or self.head),
+            "can_confirm": self.status != "empty",
+            "status": self.status,
+            "message": messages[self.status],
         }
 
 
@@ -162,5 +182,6 @@ def parse(content: bytes, mapping=None):
         ]:
             if row[k] is None:
                 p.notes.append({"line": line, "kind": "提示", "reason": reason})
+    p.valid_count = len(p.rows)
     p.batch_hash = digest({key: row["fingerprint"] for key, (_, row) in p.rows.items()})
     return p
