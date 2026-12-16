@@ -1,0 +1,95 @@
+FFFFFFFFFFFFFF                                                           [100%]
+================================== FAILURES ===================================
+_______________ test_unknown_before_time_and_platform[/compare] _______________
+tests\test_repair.py:27: in test_unknown_before_time_and_platform
+    assert r.status_code == 400 and "3.1" in r.json()["detail"] and "3.2" in r.json()["detail"]
+E   AssertionError: assert (400 == 400 and '3.1' in '该快照无此平台，无法筛选')
+E    +  where 400 = <Response [400 Bad Request]>.status_code
+______________ test_unknown_before_time_and_platform[/evidence] _______________
+tests\test_repair.py:27: in test_unknown_before_time_and_platform
+    assert r.status_code == 400 and "3.1" in r.json()["detail"] and "3.2" in r.json()["detail"]
+E   AssertionError: assert (400 == 400 and '3.1' in '该快照无此平台，无法筛选')
+E    +  where 400 = <Response [400 Bad Request]>.status_code
+_______________________________ test_whitespace _______________________________
+tests\test_repair.py:33: in test_whitespace
+    assert client.post("/compare", json=s).json()["delta"] == 8
+E   assert None == 8
+_____________________ test_normalize_then_validate[ 3.1 ] _____________________
+tests\test_repair.py:39: in test_normalize_then_validate
+    assert client.post("/compare", json=body(demo) | dict(target=target)).status_code == 422
+E   AssertionError: assert 200 == 422
+E    +  where 200 = <Response [200 OK]>.status_code
+E    +    where <Response [200 OK]> = post('/compare', json=({'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', ...} | {'target': ' 3.1 '}))
+E    +      where post = <starlette.testclient.TestClient object at 0x0000016A9BA5F5C0>.post
+E    +      and   {'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', ...} = body(1)
+E    +      and   {'target': ' 3.1 '} = dict(target=' 3.1 ')
+______________________ test_normalize_then_validate[   ] ______________________
+tests\test_repair.py:39: in test_normalize_then_validate
+    assert client.post("/compare", json=body(demo) | dict(target=target)).status_code == 422
+E   AssertionError: assert 200 == 422
+E    +  where 200 = <Response [200 OK]>.status_code
+E    +    where <Response [200 OK]> = post('/compare', json=({'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', ...} | {'target': '   '}))
+E    +      where post = <starlette.testclient.TestClient object at 0x0000016A9BE15460>.post
+E    +      and   {'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', ...} = body(1)
+E    +      and   {'target': '   '} = dict(target='   ')
+______________________________ test_empty_window ______________________________
+tests\test_repair.py:45: in test_empty_window
+    assert data["delta"] is None and "调整时间" in str(data["warnings"])
+E   assert (None is None and '调整时间' in "['3.1 样本不足 30 条，不自动排序优先级', '3.2 样本不足 30 条，不自动排序优先级']")
+E    +  where "['3.1 样本不足 30 条，不自动排序优先级', '3.2 样本不足 30 条，不自动排序优先级']" = str(['3.1 样本不足 30 条，不自动排序优先级', '3.2 样本不足 30 条，不自动排序优先级'])
+_____________________________ test_missing_rating _____________________________
+tests\test_repair.py:52: in test_missing_rating
+    assert result["groups"][1]["missing"] == 1 and "全部缺评分" in str(result["warnings"])
+E   assert (1 == 1 and '全部缺评分' in "['3.1 样本不足 30 条，不自动排序优先级', '3.2 样本不足 30 条，不自动排序优先级']")
+E    +  where "['3.1 样本不足 30 条，不自动排序优先级', '3.2 样本不足 30 条，不自动排序优先级']" = str(['3.1 样本不足 30 条，不自动排序优先级', '3.2 样本不足 30 条，不自动排序优先级'])
+________________________ test_import_states[conflict] _________________________
+tests\test_repair.py:96: in test_import_states
+    assert not p["can_confirm"] and r.status_code == 400 and "snapshot_id" not in r.json()
+E   assert (not True)
+_________________________ test_import_states[invalid] _________________________
+tests\test_repair.py:97: in test_import_states
+    assert "无有效行" in p["message"]
+                     ^^^^^^^^^^^^
+E   KeyError: 'message'
+_________________________ test_import_states[replay] __________________________
+tests\test_repair.py:101: in test_import_states
+    assert p["status"] == {"mixed": "write", "subset": "unchanged", "replay": "replay"}[case]
+           ^^^^^^^^^^^
+E   KeyError: 'status'
+_________________________ test_import_states[subset] __________________________
+tests\test_repair.py:101: in test_import_states
+    assert p["status"] == {"mixed": "write", "subset": "unchanged", "replay": "replay"}[case]
+           ^^^^^^^^^^^
+E   KeyError: 'status'
+__________________________ test_import_states[mixed] __________________________
+tests\test_repair.py:101: in test_import_states
+    assert p["status"] == {"mixed": "write", "subset": "unchanged", "replay": "replay"}[case]
+           ^^^^^^^^^^^
+E   KeyError: 'status'
+_________________________ test_exact_handoff_version __________________________
+tests\test_repair.py:110: in test_exact_handoff_version
+    assert r.status_code == 400
+E   assert 200 == 400
+E    +  where 200 = <Response [200 OK]>.status_code
+_________________________ test_direct_conflict_submit _________________________
+tests\test_repair.py:115: in test_direct_conflict_submit
+    assert r.status_code == 400, r.json()
+E   AssertionError: {'snapshot_id': 1}
+E   assert 200 == 400
+E    +  where 200 = <Response [200 OK]>.status_code
+=========================== short test summary info ===========================
+FAILED tests/test_repair.py::test_unknown_before_time_and_platform[/compare]
+FAILED tests/test_repair.py::test_unknown_before_time_and_platform[/evidence]
+FAILED tests/test_repair.py::test_whitespace - assert None == 8
+FAILED tests/test_repair.py::test_normalize_then_validate[ 3.1 ] - AssertionE...
+FAILED tests/test_repair.py::test_normalize_then_validate[   ] - AssertionErr...
+FAILED tests/test_repair.py::test_empty_window - assert (None is None and '调...
+FAILED tests/test_repair.py::test_missing_rating - assert (1 == 1 and '全部缺...
+FAILED tests/test_repair.py::test_import_states[conflict] - assert (not True)
+FAILED tests/test_repair.py::test_import_states[invalid] - KeyError: 'message'
+FAILED tests/test_repair.py::test_import_states[replay] - KeyError: 'status'
+FAILED tests/test_repair.py::test_import_states[subset] - KeyError: 'status'
+FAILED tests/test_repair.py::test_import_states[mixed] - KeyError: 'status'
+FAILED tests/test_repair.py::test_exact_handoff_version - assert 200 == 400
+FAILED tests/test_repair.py::test_direct_conflict_submit - AssertionError: {'...
+14 failed in 3.77s

@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 154, in <module>
+    main()
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 143, in main
+    run(browser.new_page(viewport={"width": 1440, "height": 1000}), args.out)
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 67, in run
+    expect(get("#confirm")).to_be_disabled(timeout=1200)
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 14800, in to_be_disabled
+    self._sync(self._impl_obj.to_be_disabled(timeout=to_milliseconds(timeout)))
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\assertions.py", line 755, in to_be_disabled
+    await self._expect_impl(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\assertions.py", line 122, in _expect_impl
+    _record_soft_or_raise(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_assertions.py", line 50, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be disabled
+Actual value: enabled 
+Call log:
+  - Expect "to_be_disabled" locator("#confirm") with timeout 1200ms
+  - waiting for locator("#confirm")
+    13 × locator resolved to <button id="confirm" type="button">确认导入</button>
+       - unexpected value "enabled"
+
+Aria snapshot:
+- button "确认导入"

@@ -60,6 +60,15 @@ def run(page, out):
     get("summary").first.click()
     page.screenshot(path=out / "mix.png")
     get("#open").click()
+    previous = page.url
+    get("#file").set_input_files(DATA / "conflict.csv")
+    get("#importForm button").first.click()
+    expect(get("#preview")).to_contain_text("冲突 2")
+    expect(get("#confirm")).to_be_disabled(timeout=1200)
+    expect(get("#preview")).to_contain_text("无有效行")
+    expect(get("#upload")).to_be_visible()
+    assert page.url == previous
+    page.screenshot(path=out / "conflict.png")
     get("#file").set_input_files(DATA / "edges.csv")
     get("#importForm button").first.click()
     expect(get("#preview")).to_contain_text("冲突 2")
@@ -91,6 +100,7 @@ def run(page, out):
             "android",
             "volume",
             "mix",
+            "conflict-blocked",
             "edge-preview",
             "new-confirm",
             "zero-denominator",
