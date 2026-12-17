@@ -1,0 +1,29 @@
+{
+  "R4a": {
+    "question": "只看 3.2 的升级原文",
+    "answer": "全部平台 · 3.2 · 全部主问题，共 54 条低分原文。",
+    "trace": "resolve_scope 0 ms　·　query_metrics 5 ms　·　find_evidence 7 ms",
+    "clarify": false,
+    "report_hidden": false,
+    "no_revisions": false,
+    "recovered": true
+  },
+  "R5a": {
+    "question": "比较前两天的差评",
+    "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+    "trace": "resolve_scope 0 ms　·　query_metrics 6 ms",
+    "clarify": false,
+    "report_hidden": false,
+    "no_revisions": true,
+    "recovered": true
+  },
+  "R5b": {
+    "question": "比较 2026-11-02 和 2026-11-08 这两天的差评",
+    "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+    "trace": "resolve_scope 0 ms　·　query_metrics 7 ms",
+    "clarify": false,
+    "report_hidden": false,
+    "no_revisions": true,
+    "recovered": true
+  }
+}

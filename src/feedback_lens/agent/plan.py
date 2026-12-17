@@ -119,24 +119,30 @@ FULL_DATE = re.compile(r"(?<!\d)(\d{4})[-/年](\d{1,2})[-/月](\d{1,2})日?(?!\d
 TIME_HINT = re.compile(
     r"(?<!\d)\d{4}(?!\d)|\d+\s*[-/年月日号周天季时点]|[年月日]底|[年月]初|季度|星期|礼拜|周末|周[一二三四五六日天]"
     r"|昨天|今天|明天|前天|最近|近期|过去|近.{0,4}[天周月年]|[上本这下去今明前后]+个?[周月年季]"
-    r"|[一二三四五六七八九十]+月|[Qq][1-4]|截至|以来|之前|之后"
+    r"|[零〇一二两三四五六七八九十百几数]+\s*个?\s*(?:天|日|周|星期|月|季度|年)"
+    r"|[Qq][1-4]|截至|以来|之前|之后"
 )
 
 
 def dates_in(q):
     # 只允许没有新时间要求时继承。完整日期旁的半截日期也必须拦下。
-    parts = FULL_DATE.findall(q)
+    dates = list(FULL_DATE.finditer(q))
     rest = FULL_DATE.sub("日期", q)
     if TIME_HINT.search(rest) or (
-        len(parts) == 1 and re.search(r"日期\s*(?:至|到|~|—|-)|(?:从|至|到)\s*日期", rest)
+        len(dates) == 1 and re.search(r"日期\s*(?:至|到|~|—|-)|(?:从|至|到)\s*日期", rest)
     ):
         raise Clarify("请明确起止日期，例如 2026-11-02 至 2026-11-08。")
-    if not parts:
+    if not dates:
         return None
-    if len(parts) > 2:
+    if len(dates) > 2:
         raise Clarify("请只提供一个时间窗口。")
+    if len(dates) == 2:
+        # 两个日期也可能是枚举。只有明确指定连续范围，才能包含中间的日期。
+        connector = q[dates[0].end() : dates[1].start()].strip()
+        if connector not in {"至", "到", "~", "～", "—", "–", "-"} or "分别" in q:
+            raise Clarify("目前只支持一个连续日期范围，请用“起始日期 至 结束日期”确认。")
     try:
-        days = [date(*map(int, p)) for p in parts]
+        days = [date(*map(int, match.groups())) for match in dates]
     except ValueError:
         raise Clarify("日期不存在，请检查年月日。") from None
     if days[0] > days[-1] or days[-1] == date.max:

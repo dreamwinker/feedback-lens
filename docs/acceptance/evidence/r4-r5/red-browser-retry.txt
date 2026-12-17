@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\work\r45-baseline-5ceda00\scripts\browser_demo.py", line 276, in <module>
+    main()
+  File "D:\AIpd\feedback-lens\work\r45-baseline-5ceda00\scripts\browser_demo.py", line 265, in main
+    run(browser.new_page(viewport={"width": 1440, "height": 1000}), args.out)
+  File "D:\AIpd\feedback-lens\work\r45-baseline-5ceda00\scripts\browser_demo.py", line 193, in run
+    assert state["clarify"] and state["report_hidden"] and state["no_revisions"], name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: R4a

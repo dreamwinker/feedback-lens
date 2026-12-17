@@ -39,6 +39,7 @@ def test_clarification_keeps_last_valid_filter(engine, demo):
         assert again["evidence"]["filter"] == source["evidence"]["filter"]
         assert again["tools"][-1]["name"] == "find_evidence"
 
+
 @pytest.mark.parametrize(
     "text",
     [
