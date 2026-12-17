@@ -39,7 +39,17 @@ def write_demo():
     with (DATA / "discovery.csv").open("w", encoding="utf8", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
         writer.writerow(
-            "app channel external_id version posted_at platform rating language text".split()
+            [
+                "app",
+                "channel",
+                "external_id",
+                "version",
+                "posted_at",
+                "platform",
+                "rating",
+                "language",
+                "text",
+            ]
         )
         for i, text in enumerate(texts):
             writer.writerow(
