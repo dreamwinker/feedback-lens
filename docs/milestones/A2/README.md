@@ -1,0 +1,126 @@
+# A2 阶段归档 · `94c14a1`
+
+已通过。[最后一次返修报告](../../acceptance/A2-R4-R5-2026-12-17.md) · [学习文档](../../learning/A2-R4-R5.md)
+
+---
+
+以下为验收提交中的历史说明，仅调整相对链接。
+
+# Feedback Lens · 用户反馈与版本分析
+
+当前包含 A0、A1 返修及 A2。用中文询问两个版本的低分率、主问题贡献和原文。服务端把已确认的筛选条件编译为固定查询。数据为虚构学习应用的中文合成评论。默认离线规则，可选 Qwen 本机推理。首次安装需要联网，运行无需模型密钥或 Docker。
+
+![A2 对话工作台](../../acceptance/evidence/a2/dialogue.png)
+
+## Windows 启动
+
+安装 64 位 Python 3.12 和 Python Launcher。在 PowerShell 运行下面两行。脚本在仓库内创建 .venv、按 requirements-dev.txt 安装依赖、执行迁移、写入四个演示批次，再仅监听本机。已有同批数据会复用快照。日常数据在 var/lens.db。建议预留 learn 下的 demo、volume、mix、edge 四个演示渠道，个人 CSV 另用应用或渠道，防止增量混入演示。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\demo.ps1
+```
+
+打开 [本机工作台](http://127.0.0.1:8765/)。在启动窗口按 Ctrl+C 停止。命令中的执行策略仅作用于这次脚本进程。若端口已占用，先检查是否已有演示服务。切换数据库前检查当前终端的 LENS_DATABASE_URL，未设置时使用 SQLite。应用不会自动加载 .env。
+
+想逐步运行时，以下命令与一键入口作用相同。每次打开新 PowerShell 都需要设置当前目录和前三个变量。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+$py = '.\.venv\Scripts\python.exe'
+$env:PYTHONPATH = 'src'
+$env:PYTHONUTF8 = '1'
+# 首次安装时运行下面两行
+py -3.12 -m venv .venv
+& $py -m pip install -r requirements-dev.txt
+& $py -m alembic upgrade head
+& $py -m feedback_lens.seed
+& $py -m uvicorn feedback_lens.api:create_app --factory --host 127.0.0.1 --port 8765
+```
+
+## A2 本地模型与对话
+
+默认启动使用离线规则。真实模型模式需要两个 PowerShell 窗口。第一个窗口执行以下命令，保持运行。脚本下载并核验 llama.cpp b13368 的 Windows x64 CPU 包和 Qwen2.5-0.5B-Instruct Q5_K_M 文件，共约 550 MB，缓存到 work。已缓存时直接核验。模型只监听 127.0.0.1:18765。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\local-model.ps1
+```
+
+第二个窗口在 8765 空闲时启动应用。若原来已运行规则版，先在原启动窗口按 Ctrl+C。返回规则模式时将 LENS_MODEL 设为 offline 后重启应用。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+$env:LENS_MODEL='local'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\demo.ps1
+```
+
+在「对话查数」输入“新版差评是不是更多了”。收到澄清后，确认筛选条为 learn / demo、3.1 → 3.2、2026-11-02 至 11-08、全部平台，然后点「确认上方筛选并查询」。继续问“主要集中在哪”“只看 Android”“只看 3.2 的卡顿原文”“就是播放器改版造成的吗”。展开 QueryPlan 查看工具和模型提议。手动更改筛选后请重新确认，切换平台也可直接输入追问。
+
+在另一个窗口独立复算对话。真实模式命令要求上述模型进程可用。两个脚本均在独立 SQLite 中写入合成数据。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+$env:PYTHONPATH='src'
+$env:PYTHONUTF8='1'
+$py='.\.venv\Scripts\python.exe'
+& $py scripts/agent_demo.py --out work/offline.json
+& $py scripts/agent_demo.py --local --out work/local.json
+$env:LENS_MODEL='local'
+& $py scripts/browser_demo.py --out work/browser-local
+```
+
+[返修说明](../../learning/R1-R2.md) · [A2 学习文档](../../learning/A2.md) · [返修验收](../../acceptance/R1-R2-2026-12-16.md) · [A2 验收](../../acceptance/A2-2026-12-16.md)
+
+## 三分钟手动演示
+
+1. 选择 learn / demo 主样本。2026-11-02 到 11-08 同一自然周，3.1 的 20/200 对比 3.2 的 54/300，低分率 10% → 18%。播放卡顿 6/200 → 30/300，贡献 +7 个百分点，其他主问题合计 +1。点击柱形查看该版低分原文，点击主问题可跨两版查看。
+2. 选 Android 后点「更新对比」。确认 7/103 与 24/155。点「播放卡顿」，再在原文区选 3.2，得到 15 条。对照外部 ID 和修订号。全量有 30 条同类记录，不能套用。
+3. 切换 volume 查看两版均为 10%。再选 mix，展开平台分布，Android 20%、iOS 5% 各自持平，整体从 8% 变成 17%。最后看 edge 的零分母、缺评分和未知版本。
+4. 点「导入 CSV」，选择 data/fixtures/edges.csv 或 reviews.csv，预览后确认。已导入的演示文件只会回到原快照。若要体验首次导入，将样例复制到仓库外，更换 channel，再导入。表头不同可展开映射，例如在 rating 框填源列名 stars。上传前自行去除姓名、账号、地址等可识别信息。样本外低分统一归入未分类，不能据此评价主题识别。
+
+[口径与字段字典](../../metrics.md) · [A0 初学笔记](../../learning/A0.md) · [A1 初学笔记](../../learning/A1.md) · [验收清单](../../cases.md) · [A0 报告](../../acceptance/A0-2026-12-16.md) · [A1 报告](../../acceptance/A1-2026-12-16.md)
+
+## 复算与测试
+
+完成安装后，在第二个 PowerShell 窗口运行。下列测试不修改日常演示库。浏览器回归使用本机 Chrome、临时 SQLite 和端口 8766，默认将截图写入 work/browser。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+$py = '.\.venv\Scripts\python.exe'
+$env:PYTHONPATH = 'src'
+$env:PYTHONUTF8 = '1'
+& $py scripts/recount.py
+& $py scripts/results.py
+& $py -m pytest -v --tb=short
+& $py scripts/browser_demo.py
+& $py -m ruff check src tests scripts
+& $py -m alembic check
+```
+
+recount.py 独立读 CSV 和标签并核对手写 expected.json。results.py 走真实 SQL，在独立内存库导入后打印结果。用 `& $py scripts/generate.py` 可按种子重新生成四份样例和标签中的生成部分（reviews、labels-v1、volume、mix），会覆盖这四个同名文件。边界文件 edges 与手写 expected 不会覆盖。测试 test_reproducible 会在临时目录重建，无须改仓库文件。
+
+### PostgreSQL 路径
+
+Windows 临时测试命令如下。首次下载 pgserver 0.1.4 到 work/pg，使用其中 PostgreSQL 16.2 二进制。在回环地址 55438 启动独立测试库，执行 Alembic 迁移和检查，每个 pytest 用例用随机 schema，最后停止服务。测试库文件位于 work/pg-*，可在服务停止后按需清理。仅用于本地验证。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\pg-test.ps1
+```
+
+可选持久 PostgreSQL 使用 compose.yaml 和 .env.example。复制示例为 .env 并设置自己的本地密码，两处需一致。用 `docker compose up -d db` 启动，等待数据库就绪，将 LENS_DATABASE_URL 设为当前进程环境变量后运行 demo.ps1。不要直接指向其他项目的数据库。已在 Docker Compose 的 postgres:16.4-alpine 上验证迁移与回归。独立测试命令会创建随机项目和临时卷，结束时移除该项目的资源，需要 55439 端口空闲。
+
+```powershell
+$env:LENS_PG_IMAGE='postgres:16.4-alpine'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\compose-test.ps1
+```
+
+## A2 返修复验
+
+[返修报告与 Windows 命令](../../acceptance/A2-R3-R6-2026-12-16.md) · [初学者调用链和面试练习](../../learning/A2-R3-R6.md)
+
+点「新对话」，依次输入“只看 Android”“确认主样本同周两版”“只看 3.2 的卡顿原文”“改看 iOS 的原文”。两个平台各 15 条，原文记录和筛选编号应当不同。再问“是退款流程改版造成的吗”或“比较 2026-12 的差评”，应看到澄清，旧报表和引用不再显示。A2 等待独立复验。
+
+## 证据边界
+
+合成固定标签可以验证统计、查询和原文一致性，不能证明真实分类准确率、播放器故障原因或业务收益。A2 的 8 轮同题演示用于开发回归，过程含程序纠正，详见报告。离线图表使用 Apache ECharts 5.6.0，发行包中的 LICENSE 和 NOTICE 随静态文件保存。

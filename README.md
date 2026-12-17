@@ -1,6 +1,8 @@
 # Feedback Lens · 用户反馈与版本分析
 
-当前包含 A0、A1 返修及 A2。用中文询问两个版本的低分率、主问题贡献和原文。服务端把已确认的筛选条件编译为固定查询。数据为虚构学习应用的中文合成评论。默认离线规则，可选 Qwen 本机推理。首次安装需要联网，运行无需模型密钥或 Docker。
+[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md)
+
+A0–A2 已通过独立验收。用中文询问两个版本的低分率、主问题贡献和原文。服务端把已确认的筛选条件编译为固定查询。数据为虚构学习应用的中文合成评论。默认离线规则，可选 Qwen 本机推理。首次安装需要联网，运行无需模型密钥或 Docker。
 
 ![A2 对话工作台](docs/acceptance/evidence/a2/dialogue.png)
 
@@ -111,7 +113,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\compose-test.p
 
 [返修报告与 Windows 命令](docs/acceptance/A2-R3-R6-2026-12-16.md) · [初学者调用链和面试练习](docs/learning/A2-R3-R6.md)
 
-点「新对话」，依次输入“只看 Android”“确认主样本同周两版”“只看 3.2 的卡顿原文”“改看 iOS 的原文”。两个平台各 15 条，原文记录和筛选编号应当不同。再问“是退款流程改版造成的吗”或“比较 2026-12 的差评”，应看到澄清，旧报表和引用不再显示。A2 等待独立复验。
+点「新对话」，依次输入“只看 Android”“确认主样本同周两版”“只看 3.2 的卡顿原文”“改看 iOS 的原文”。两个平台各 15 条，原文记录和筛选编号应当不同。再问“是退款流程改版造成的吗”或“比较 2026-12 的差评”，应看到澄清，旧报表和引用不再显示。[A2 最终返修证据](docs/acceptance/A2-R4-R5-2026-12-17.md)。
 
 ## 证据边界
 
