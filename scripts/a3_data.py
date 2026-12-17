@@ -67,16 +67,16 @@ def audit(rows):
             raise ValueError(f"空文本或重复 {family}")
         seen.add(fingerprint)
         manifest.append(
-            dict(
-                split=split,
-                family=family,
-                sha256=fingerprint,
-                language="zh",
-                source="synthetic-codex-v1",
-                usage={"train": "fit", "dev": "tune", "test": "score", "demo": "walkthrough"}[
+            {
+                "split": split,
+                "family": family,
+                "sha256": fingerprint,
+                "language": "zh",
+                "source": "synthetic-codex-v1",
+                "usage": {"train": "fit", "dev": "tune", "test": "score", "demo": "walkthrough"}[
                     split
                 ],
-            )
+            }
         )
     for (a, fa, x), (b, fb, y) in combinations(rows, 2):
         if a == b:

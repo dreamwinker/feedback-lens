@@ -1,0 +1,469 @@
+{
+  "keyword": {
+    "correct": 25,
+    "total": 32,
+    "errors": [
+      {
+        "text": "验证短信过期也没送达",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "视频播着播着停住了",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "没有网络上不了存好的课",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "钱怎么还不退给我",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "终于能正常登录啦",
+        "expected": "未分类",
+        "predicted": "登录"
+      }
+    ]
+  },
+  "tfidf-0.06": {
+    "correct": 20,
+    "total": 32,
+    "errors": [
+      {
+        "text": "密码找回功能没反应",
+        "expected": "登录",
+        "predicted": "离线下载"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "通知"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "缓存的视频在地铁上不能播放",
+        "expected": "离线下载",
+        "predicted": "播放卡顿"
+      },
+      {
+        "text": "报错班从哪儿退课",
+        "expected": "课程退款",
+        "predicted": "离线下载"
+      },
+      {
+        "text": "买的班级收不到上课消息",
+        "expected": "通知",
+        "predicted": "登录"
+      },
+      {
+        "text": "希望可以放大字幕",
+        "expected": "未分类",
+        "predicted": "课程退款"
+      },
+      {
+        "text": "刚打开应用电池就发烫",
+        "expected": "未分类",
+        "predicted": "登录"
+      },
+      {
+        "text": "看课特别耗电",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      },
+      {
+        "text": "一节课手机电量少了大半",
+        "expected": "未分类",
+        "predicted": "登录"
+      },
+      {
+        "text": "终于能正常登录啦",
+        "expected": "未分类",
+        "predicted": "登录"
+      },
+      {
+        "text": "直播弹幕字体太小",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      }
+    ]
+  },
+  "tfidf-0.09": {
+    "correct": 19,
+    "total": 32,
+    "errors": [
+      {
+        "text": "登录老提示用户不存在",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "密码找回功能没反应",
+        "expected": "登录",
+        "predicted": "离线下载"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "通知"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "缓存的视频在地铁上不能播放",
+        "expected": "离线下载",
+        "predicted": "播放卡顿"
+      },
+      {
+        "text": "退款已通过但余额没变",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "报错班从哪儿退课",
+        "expected": "课程退款",
+        "predicted": "离线下载"
+      },
+      {
+        "text": "买的班级收不到上课消息",
+        "expected": "通知",
+        "predicted": "登录"
+      },
+      {
+        "text": "希望可以放大字幕",
+        "expected": "未分类",
+        "predicted": "课程退款"
+      },
+      {
+        "text": "看课特别耗电",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      },
+      {
+        "text": "一节课手机电量少了大半",
+        "expected": "未分类",
+        "predicted": "登录"
+      },
+      {
+        "text": "终于能正常登录啦",
+        "expected": "未分类",
+        "predicted": "登录"
+      },
+      {
+        "text": "直播弹幕字体太小",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      }
+    ]
+  },
+  "tfidf-0.12": {
+    "correct": 20,
+    "total": 32,
+    "errors": [
+      {
+        "text": "登录老提示用户不存在",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "密码找回功能没反应",
+        "expected": "登录",
+        "predicted": "离线下载"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "缓存的视频在地铁上不能播放",
+        "expected": "离线下载",
+        "predicted": "播放卡顿"
+      },
+      {
+        "text": "离线空间老提示不足",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退费请求两次都没同意",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退款已通过但余额没变",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "报错班从哪儿退课",
+        "expected": "课程退款",
+        "predicted": "离线下载"
+      },
+      {
+        "text": "买的班级收不到上课消息",
+        "expected": "通知",
+        "predicted": "登录"
+      },
+      {
+        "text": "希望可以放大字幕",
+        "expected": "未分类",
+        "predicted": "课程退款"
+      },
+      {
+        "text": "看课特别耗电",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      }
+    ]
+  },
+  "tfidf-0.15": {
+    "correct": 21,
+    "total": 32,
+    "errors": [
+      {
+        "text": "登录老提示用户不存在",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "密码找回功能没反应",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "缓存的视频在地铁上不能播放",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "离线空间老提示不足",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退费请求两次都没同意",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退款已通过但余额没变",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "报错班从哪儿退课",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "买的班级收不到上课消息",
+        "expected": "通知",
+        "predicted": "登录"
+      },
+      {
+        "text": "看课特别耗电",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      }
+    ]
+  },
+  "tfidf-0.18": {
+    "correct": 20,
+    "total": 32,
+    "errors": [
+      {
+        "text": "登录老提示用户不存在",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "密码找回功能没反应",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "缓存的视频在地铁上不能播放",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "离线空间老提示不足",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退费请求两次都没同意",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退款已通过但余额没变",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "报错班从哪儿退课",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "买的班级收不到上课消息",
+        "expected": "通知",
+        "predicted": "登录"
+      },
+      {
+        "text": "开讲提醒延迟一小时",
+        "expected": "通知",
+        "predicted": "未分类"
+      },
+      {
+        "text": "看课特别耗电",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      }
+    ]
+  },
+  "tfidf-0.21": {
+    "correct": 14,
+    "total": 32,
+    "errors": [
+      {
+        "text": "登录老提示用户不存在",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "验证短信过期也没送达",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "登录页自动退回桌面",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "密码找回功能没反应",
+        "expected": "登录",
+        "predicted": "未分类"
+      },
+      {
+        "text": "网速很好但播课还是卡",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "视频播着播着停住了",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "播放器反复缓冲真闹心",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "讲师的脸冻在屏幕上",
+        "expected": "播放卡顿",
+        "predicted": "未分类"
+      },
+      {
+        "text": "缓存的视频在地铁上不能播放",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "离线空间老提示不足",
+        "expected": "离线下载",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退费请求两次都没同意",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "退款已通过但余额没变",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "报错班从哪儿退课",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "钱怎么还不退给我",
+        "expected": "课程退款",
+        "predicted": "未分类"
+      },
+      {
+        "text": "每天几十条广告通知",
+        "expected": "通知",
+        "predicted": "未分类"
+      },
+      {
+        "text": "买的班级收不到上课消息",
+        "expected": "通知",
+        "predicted": "未分类"
+      },
+      {
+        "text": "开讲提醒延迟一小时",
+        "expected": "通知",
+        "predicted": "未分类"
+      },
+      {
+        "text": "看课特别耗电",
+        "expected": "未分类",
+        "predicted": "播放卡顿"
+      }
+    ]
+  }
+}
