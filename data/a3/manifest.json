@@ -1,0 +1,1797 @@
+{
+  "split_version": 1,
+  "records": [
+    {
+      "split": "train",
+      "family": "a01",
+      "sha256": "77bb92762436f8860459ab913d72710566785fd9df1f59b32b24660964ccddb2",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a01",
+      "sha256": "f8f90d7f34a6dbdd274c8332188a401ddc4de17770d53da1d3f6e9bf00460d2d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a01",
+      "sha256": "e33bc36487c2ad1bfebb4e26af858b8fd6623a5e8a8a93f553625e2db4843ce9",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a01",
+      "sha256": "589279fcad22d8a1c3d6432a85a0f2fb51d336c85ea471b0fe98aa5f58f9047f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a02",
+      "sha256": "1e56be3e6e3db4307a1a4133fb92b4b924d5a2a15221e8eea725a3e4392d01cb",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a02",
+      "sha256": "d459ba579aa37322a701259ddd01528e1eefa83eb02dab59951e680e8c9b4bc6",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a02",
+      "sha256": "2c6f6b070466a21bf85d38a6e57ea5745220aa743c3dbbe9916504362827ed8c",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a02",
+      "sha256": "d5bb828b58a111c01cdb63bd7612ad936f0930011b61547bdf4a295ab2668ea1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a03",
+      "sha256": "4b82ed7da9c90f98055371e9fa50e59b28aa4ebc4c8b3bd2f9f027c7169749c0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a03",
+      "sha256": "a23e5dace66b6bc59d8f8d2026ec24b31db78ed3794b8cf12fb224439840f102",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a03",
+      "sha256": "00ff268d41cf4ab24a924026f9a59890512f16778ec26f2aa0b41b7c5b7d5390",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a03",
+      "sha256": "7f25447f53aed61d9df647eecf6a8a56e78f4bb6cd70703d1b28740c6de51a79",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a04",
+      "sha256": "f5cad100a72ce8c0b7d9ec1c62977b2423c85264a6b9f07b07edaf073ee0d817",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a04",
+      "sha256": "fe547d360e34f7fc90548c46c7db1749bce623c5b85be34a2f35416819adf590",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a04",
+      "sha256": "e76f56b7828fe15aa7ac6e20dd8d13f7ca90a5bced23656380f4c4c4f412013e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a04",
+      "sha256": "0c0591ed436761f72737cc59ac2354011454aa8eeacbd3f24be5efda157640d1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a05",
+      "sha256": "f7c788e5823c746556c6a880725b6914840a904c537cd07d92bbc13caa352590",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a05",
+      "sha256": "12cdb9d9765839f8c3c66f9bd7da9edd0a35efbc322ee27b1e650310013a6c66",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a05",
+      "sha256": "3d23b867f87d5c5c04d3464d736f05688c609315e1f15001fc93717ecc2f143d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a05",
+      "sha256": "7e172b8ab9169dd05fcb098a51490d2c5ce24ab3a3efcc545eb6928332af531d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a06",
+      "sha256": "766003ff6c46ac524590deed131d5abec584e2ebcd33819bc00461e3b34f3fc8",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a06",
+      "sha256": "99a78a1a98446f3ae5e6ec1ea3f6ac00f7a68e3164f92bf0600898e7bae910fa",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a06",
+      "sha256": "6bef877ba709d4e94a78c6ca1147c327e885919de33f3f54a353b71cdac32c41",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a06",
+      "sha256": "9e515f2368e40e806390bd522b2867ea78ece8f394081f1be41de6d34b19ca74",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a07",
+      "sha256": "ae7d71f35795e1ed422ce0dd120e67f61edccf1350a18584238a3a2019b48539",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a07",
+      "sha256": "ee2196dc9142bea815b405f0a36ea99c4683fe5678cdbf5c8647777a9dd15937",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a07",
+      "sha256": "753ee5c18bed3eb71b9ab0e4350ed120a35013f073e646726f6029811c4f03a6",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a07",
+      "sha256": "3c847e7a31ea11a7081d1ebe76af659a3a368e7c763c29e484031d07ecbe5fab",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a08",
+      "sha256": "1a291c6dbd92aec5231d29cbe4c7a17e8397839fdf9f3c0fa20f904aaf45549b",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a08",
+      "sha256": "027df7c41493fc42e6e40082244237d5b19067d09e3b2015054cc112622824eb",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a08",
+      "sha256": "bd49059b1cee143c1ef1ee82e93341070e1054e0259ff6042625f145118f609c",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a08",
+      "sha256": "36253d65de100eba73c810e5d4f862fdb55f5aec7156b6514df7fd13307fcea8",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a09",
+      "sha256": "fad2defd9fa0bc57cb4161b1ef51d978f4b712e5a3311818f553e575e2e42aef",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a09",
+      "sha256": "c48fa7b44430be45311bc0615cee6369151ca2b10cdd7f5eacd6aacf140dd79d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a09",
+      "sha256": "665d36cf8a43893c230b4da976f6cca5edf259ae2321fe4e07b6e772160fba98",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a09",
+      "sha256": "b9de63152d0e1976cff012d651e4e1774d3fb06be2539a60b582d31e343518fa",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a10",
+      "sha256": "b19891536686e2ae04ff06fac2d38a9dfabdf892ed914dfdf92757bab26974ee",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a10",
+      "sha256": "cd38414dc276c2158541698c3557868f99a6c229ba32342f4c1028cc201a77ed",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a10",
+      "sha256": "b59db5c83807f4a98d19ab3d550ceac6d5c657e541fdf9e2769713821203ecbd",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a10",
+      "sha256": "21b644f8be499efcc8ff5b5bfff85292270475ff1c8e379d3d669ec5865fb0f5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a11",
+      "sha256": "e92b5b21a547fc6ece3030790d317aa385f2fc0bb21e11e405d912e53036f816",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a11",
+      "sha256": "03a1ca49b814614b2927f318b89a0525390ffdc29be0e20f53ae3ecf5acce231",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a11",
+      "sha256": "983ff455f3aea8bf4c4fbc18cf9c37629e4ff3f622207cfc47da3b18c6828d0d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a11",
+      "sha256": "8c60dc52733b097912daea668e93393e09d60034c329230872bcc839d55c6ae7",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a12",
+      "sha256": "1a11c3d8209b779162b543165d54d8333e56691f8e63ee50fbc2cd3f7e61c9e2",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a12",
+      "sha256": "b9e11872e47734344cee0bea4bfdcac5e7fe3b2bbf936343baba6e38b5a36115",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a12",
+      "sha256": "52e13c31d83ec362408bfb69fa238e64ee15863136f5ad1ef2a5aa83656e9533",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a12",
+      "sha256": "168e1406600d55f312025b10e33d5bbfc6e11f2972037af692a2c3caf53dd365",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a13",
+      "sha256": "c81f1b784e1e3402fb05a7de03c50b9d974feca0eb7d658629d92b8ad4265586",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a13",
+      "sha256": "257991daba72ad65b37eeb7cdc5f7b0fd71dfc9358b0a1a4396ce26f1cb88fa4",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a13",
+      "sha256": "dfce0819549de1573a0f8d8a420bbfac6415131c6e6cdc0eefc390be4efc6e88",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a13",
+      "sha256": "74707643473e7bb05c2d06784e37cf2caa345a934213c546d3f13020fcb435ea",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a14",
+      "sha256": "b5fe718b2bd248e5f1998efb07875b2ce766c90506ffcdc9bb19db811964d9f1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a14",
+      "sha256": "3ac96386781edcc38a55eb4f5ce1526a5248eaef3aa8fe0b3815f9b43214a53b",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a14",
+      "sha256": "8982f9e4cb22c66d2e6467bd4f43c8c00a5d87825375f085c788c2a8d829e9bb",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a14",
+      "sha256": "d8c8a66a20ba5fe7137f0650baa70cb2e44503e218963810a5d6aa51138a6a24",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a15",
+      "sha256": "c4fd58bd4e9fce4fe4c4fd51669aeea35c6743ca4e73b834ae718298f87fe4b5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a15",
+      "sha256": "52eaac6595505d049047407d0bef72df666d74d2278bc41f93a8b1648bb81f25",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a15",
+      "sha256": "0a862a080c244823cbab46d7d8332331f414b22857365a042bd8bacc9f13e622",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "train",
+      "family": "a15",
+      "sha256": "8d051bd201037805543bde839073939b46a512e9704da6a164d771d2d4b305db",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "fit"
+    },
+    {
+      "split": "dev",
+      "family": "b01",
+      "sha256": "1e151c01e8c789d2490d1d006999f686fb2d78024ca8aad54bc6b388ac2c94c3",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b01",
+      "sha256": "72c3ee15526727b6c47788997b7252f8cb86e6c7ecf16e63ae61c7204c34c07f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b01",
+      "sha256": "2e91a4e00e6ff8cf66ac120a86937562ac025d44eccb8794ea6e74b657104dc9",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b01",
+      "sha256": "5fab035b523dfe48796f6fb694cae759a9fde33b2e9e978323385d456e9f1505",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b02",
+      "sha256": "9bb45d0e2e255b3599e060001803f206cf7c364be15bdd10ab2d236a2ea09fe8",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b02",
+      "sha256": "b8f5554fe597f9bf5a43aa2fa7b1aaa326d5a3c9d1457d73fe3499e60d3381f0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b02",
+      "sha256": "e82957f053719def0b473b8b64fe5aa4c94e52da1e36b0bfd4bc37cc7f406c9f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b02",
+      "sha256": "05c8efbcd805f5205cba3d37b482d07f884d88daf0ddbc97caa370fee712f2c7",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b03",
+      "sha256": "888c9d05eb802ae7888f42f91bd6f4fc6a3701d61a0a953667dfd1e74d2fe13d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b03",
+      "sha256": "ba52eb30b492c7b778557151e722039184e1fcfe883bdd1d770f48e04434e0b2",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b03",
+      "sha256": "bfd1c71e6b6b7b349f06ecff390813beaf3c211e4bbe901ae55a2bacc4b810f2",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b03",
+      "sha256": "522cd5e77970e250d202ad674ef8c8e9b163b57cdec9f8b67c5483c33285b979",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b04",
+      "sha256": "f2861d0b8d2278fd826424ef0447ce78c7ada0eb3e68de5cc0329dd224b44cf5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b04",
+      "sha256": "6541dfb288d8d90389ce4c2151d1124a43e93c3934b9322b7350a149c598e507",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b04",
+      "sha256": "101097896264f02a92b45f584bbf32c63cf8961c03545a4112631ea3c4ff7ccd",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b04",
+      "sha256": "36df6cf1ab47ed9807236cbf5cf46a745fc9b09a306821b90c1d622b31fe2135",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b05",
+      "sha256": "cba98b8f3c5bc5c9cfc02f26991158a6731de796d3a80c591ea4bbf98a197090",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b05",
+      "sha256": "abe570ef8013b3348c59b9e1295f6c87701efd0a227182ec62fc26bad859b33c",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b05",
+      "sha256": "241f8f59360c55b252d2abbac81365d89fb960edf721567f668b26d9b20b4e04",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b05",
+      "sha256": "814ce7678b83b5173281e8b05859d1ecd23a3fb55b3b3d39fadd3c8350409a27",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b06",
+      "sha256": "9d0d231daecefe688204a3c658c35a7db07fe1c256b1b514947a23662673a39e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b06",
+      "sha256": "9afef3859bc17097275f9df61e31fd9a5e10d9eacc5f502817bd992ca6c5283e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b06",
+      "sha256": "cbfb6f201d400c52dcb378aff1ae5fce1571ef9c22f4174539bee1e65e577307",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b06",
+      "sha256": "d8e6b30f7580c74e2580acab829b144bc110b095b9f1db0b857a555aeaa57769",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b07",
+      "sha256": "f28adb23c6bd210f6c5a1cfe4ccd9aab2f89d61d8594ba933e0ebf819a1eef8e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b07",
+      "sha256": "9a377a04406bc4c48913a221e689a446784122a8b37522569bb6136d15442adf",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b07",
+      "sha256": "990661e969591db8fa7422f5e0449345738df36197a62da62fd60e5aeab77676",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b07",
+      "sha256": "9cb667998d3b06afa86dc641d9e5cfe4ceb1c062527aa9ac56bba69c0bd2cac1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b08",
+      "sha256": "274f01dcdeab22981d3e64e5a8a94300f1451f260148e317f3f916f98590f508",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b08",
+      "sha256": "6e05a9f948868f4034d0e58204549357331f8ffdc009430ac87fd116cfa75609",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b08",
+      "sha256": "dfc3dfa7ffbcb2dcac1b7c625a3a2ced22732dd9e923c289b2c2910e10f7da77",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "dev",
+      "family": "b08",
+      "sha256": "9ea3834997d4e2f3bc539023ecacbf99f917a0d1d5a416afe2e263e100030721",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "tune"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "236d40925362abac127727d2983398273c28dd58214f29e7c30190ee0375ff2b",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "2ff36e24cf3ffb274b625255290e29f8d7bc89956d577cea17280075b2211804",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "e1f2062fb6d21c4c100de1c449f7bce83bc0acc20baa6507552dc24a5118689e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "0174e79c53d1b3d492495d93c3e65d7a57e998d7009c92f1fa884f988bae8333",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "fc9024c00d46a984d97088e7f65ce141c5962e9df68d77ea3c4225f22e6831ed",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "af12d4d8a8dd3cf30a7e51b635f4d77d23f1817c8ad9ed862beddff192d4e85a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "47462b9d8ef546033d35da7ea07b413566ee38c6264f79fafc0a1296e1841482",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "f9983e0f5cba2ebbce4ad627ac92ae7639f9e7003f5dc72e334c0163e0de6038",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "eef6c0e1535e02a37f931d642a6e19798526bfbf54428316e80eb6e575a615a4",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "e669296984d11f9686d76cc6c8956dad42cec78ebe493241601ce6251272ec35",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "67e2741b088c7f3cea067fc6604bc534b295489d187bf5e8030197129727d741",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "1d8ce5a1dd89ada87350df5515368241734f4c60a7e938f64ee9d0aee00aadd1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "d1177323349e9a9429b4bd7cd27a7f07fc9c19f0ebc48c2f6ef9d97e3e25baef",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "995295d0ecc3ec70372ea1034b27aa21cc1d44771876efdd0803de6292b28370",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "c99214d9826c898ab12f96faed30eca4b5e9a9d54a017d45009e3bd0b975b5fb",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "06fbd2225cbb1e572df27f0281241f773322ce22972bb7d6b6739ed7f7addb75",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "2a00b52830ca91caf961587e29ad7db471db4405d9afe578d889cd428ae37c60",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "4464d5eaa13312e5f9cadf54a90c222141ce257bb13a4066f122cbb1af7c6876",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "a76cca8584995161d8199c11f50f1305a86f9951932ce3c486e364565405976f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "b218f28b19ce14dc6c649d2ebd9d9fce3f99b610b7c5740726f364aa60b9a735",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "4a5b8c853db9bcbfb93b7f02dee7b17f400353fce59f52df8e76d713bcd1f468",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "5c72ce381892a3ffd44310d7e3eb4351357de02111bb320439a195c77538e871",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "b69a35ca9d0a399b9304e3c5caed238aa0875f08faa21ad53f77c922e1850106",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "demo",
+      "family": "walkthrough",
+      "sha256": "495548ddf8882c0e5f6bfc693264bbd60bfdb3cdd6ebd9d9f777cb8b384785d2",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "walkthrough"
+    },
+    {
+      "split": "test",
+      "family": "f121",
+      "sha256": "6a7025aa5bf1617bb26d73aaebf9bc05d051e25560960209cd9afe71ff1704ee",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f115",
+      "sha256": "f9eac394e02e828f95ca0690a4a1a59afaa406c6adecca64845eb233c87db293",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f105",
+      "sha256": "36c18186d3b359ff2f196cd260bf73d3f3379d2d10af0adf8c5ede2e4db07ff5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f109",
+      "sha256": "65a8d806b2ae445ed0de6305e8d796535ef78f65aa7a892b2ff3c4e752e207b3",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f111",
+      "sha256": "9481e1981e86f07120209952ac8e53f59a17304f1fafd3a82af4daced76a30cb",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f123",
+      "sha256": "f55b9a17f74fdf4bd30e00f29eb4c46ccea8587b6ae2987a03b2a96d69580703",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f114",
+      "sha256": "12047f6cd78594d1cd59b8d9810d523388f27f0fe08fab159d7a7752a0ee7f62",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f126",
+      "sha256": "05c50748746329ac844f4be4301e06ea0f4a5878899102fa26dfb08a542445d3",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f109",
+      "sha256": "85a3a594494ebc10bc0b3906669c30a72526071bcb226ceb9327155d5e9d79a3",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f118",
+      "sha256": "54a73690a2ff8774ff9d6cfd8fccdd7d5fb49c8a4c9cb17d9cd594fe847f82ab",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f120",
+      "sha256": "79b95a0fbf5e4660abf99c7586a279be6e31ac7fc6a075011fa053ee4b31b43b",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f101",
+      "sha256": "7c5b149553745fae3fcd49136fc8d8f0eeb38deb1410fa2cba21ad7d76820684",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f114",
+      "sha256": "97dfeeacaaba6999802beabd65aa4dd97c12e1e9bb1497ba7738311dfc36b557",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f123",
+      "sha256": "1fb2b9620a60b927b2f0a08f8d59ae69559033aafbf3905f4a6a9a4ce02d2a5c",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f112",
+      "sha256": "5f560dc0fcae1fdd43bd50f0a206780251acf9ab7f494fe9d57dafd358263cf7",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f101",
+      "sha256": "00d3042c81197315ed4530cd68bd1ac695d5d358d414f179351a2a3a538de7bd",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f106",
+      "sha256": "343fd6b59b72c5f9d28d1a671932755256126894f993c363d22f6d5669d4e845",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f122",
+      "sha256": "b10059e2014e407029f121c1e57d377dd20962f05037192410a650b0bf7079d7",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f126",
+      "sha256": "10f7329fd41df9553d787f4b82e29493bb4b299756c53fdae4eed3beca20bd1d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f109",
+      "sha256": "fc141997122720cf2b2104bff71ae5053c235c8d260205cc423512de8d1c76c1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f113",
+      "sha256": "9db79bee2aac80d6b5994b469f52191e1ea9aff0039cfc8aeddebc40f7b0f1e5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f112",
+      "sha256": "19c94b2c737a49b4578e5fb101ff3de3a365f56bef5ecd2e8581cba31cada74d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f106",
+      "sha256": "549daf7ba0024d4d0d27813ba70c36c3fe844e3d5c975a7fb38b5159a39f676d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f110",
+      "sha256": "611ceb137d5047f49663a69d195b6cc113906cd84ec309833b1b93b454d801a4",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f113",
+      "sha256": "27dec5991c1c9719fcb9b94c4906bd81e78bf76b0d6db65e576e55e1b0d3c22e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f110",
+      "sha256": "bca90b0c7bd110081b9f69d13d74086070095c9f79479f6173d1e0481c7c01fc",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f114",
+      "sha256": "f446237bc1e7d8cebf3dc6ee11bdb45c6debfe76898d77a428517365350a9a83",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f101",
+      "sha256": "352995bc05af748b2248dc02265162134054f625bd727908e6e408f5a2f6d478",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f118",
+      "sha256": "0184aca32b06c7080e98b1ae190b6acbcf183d669633bc722e2620b76913a21e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f111",
+      "sha256": "88bf372aa5f6bc15e6d9601739a0dd2e86d9cb42006cd8f339de600c85d85478",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f111",
+      "sha256": "f17292e7d862a51b99dd792445e945d37fecb469bfa29eeb932527d58cac3542",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f107",
+      "sha256": "2c81a56becfb45deab552485687db915e37e52387ab84d305f1332c7ac71dc7a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f124",
+      "sha256": "1531ecb3ee0fc26710b82094d22d7e90f567f58dc3911a0e38dba6914c6b6302",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f107",
+      "sha256": "9040a98c900784cc1905b88acbe112e8f4a7523ca66eea0f8c61006c6fc7c461",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f115",
+      "sha256": "fed8d09e4c6d6964759f286561debf5992b883f7f50f546a409cc4e564f82bce",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f100",
+      "sha256": "e20d764dff5e24ab941632169df895e2db2a7b01b51eb6ae4f058603c7b5510a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f119",
+      "sha256": "dc93e7b053f19bb28c9fd10b009d13025431f92b6eeb0ee9395c7a1165cd6ca7",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f125",
+      "sha256": "caae7fad4154a871b5b51978eac6296d2050998f88b181663b0f82273d3fb9e4",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f102",
+      "sha256": "ddad789b01b5524ba6d23af6fed0e4d62f26a504e4ac1c6dd0946dbd7828e1f8",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f125",
+      "sha256": "64d1849a3d745c454199f6057a4b042e8b4a449eadb8d9083e699200f8748a0f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f113",
+      "sha256": "9696a6fa6a590829566d947da43d9335efa261d712f19ecfb7054c6fba8b666d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f124",
+      "sha256": "8c99c0f2d7ca192b232a679795138ba61ca466c8940e3fe6ee465b3b0d08b57f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f102",
+      "sha256": "30d01473f99534b281f17e0d86ec86fe1a5bd29719c2750b525a169107877b7f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f120",
+      "sha256": "e7e5ec9e4a15dc8defb8bfb864d90be68c21b3cfb6443ad92ac297dc9a860def",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f124",
+      "sha256": "9af89c684c49bbb12c847885412a6fc7fd8f3dc1bcb7147e924bd14742edd0ac",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f107",
+      "sha256": "4d7f71e347ab14ba4acf0686be2593d87f485ad737c773fb48c0a50097b83869",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f116",
+      "sha256": "c008105759e7763f492096acd06073ea9d80bf0c5e703a45b815d1f6d14c3350",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f105",
+      "sha256": "9937b1f4daf65e0cab8db59c8473193427fdfb37a67e005c7549174f70972767",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f103",
+      "sha256": "84d3c38b31f9be736169fec392a4aac72db2491f45d03ddf3e3ad0926d72e9b5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f106",
+      "sha256": "34bb14ce06b049937cb3a54ff6b3c5e35a14e5fbd85868236ee98e7fe65f30f2",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f119",
+      "sha256": "dacdee77c313433bba09de9e5d6479904c7fd053b46ad1d34829ba0a48a9144a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f117",
+      "sha256": "499ae2d08f9a2edd5fe887a8681ec5bb2bbdac8ee34c792596a5a7e81bb37ae6",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f104",
+      "sha256": "c22fd2793c7b7ae43f88f374971b5a4f3f018f9c204e85e08a73fdcf9222239b",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f125",
+      "sha256": "29bbd20c07feb8db8118172f95669e4d3c71d7285a93ea50b9aade73c135ae03",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f103",
+      "sha256": "41ea6c6c4931b59f79fccb2f9f6c95f69952f7814519b9f8cac52ca2d3f7dc35",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f101",
+      "sha256": "dbfd70999c2d07e38e79d659e0fe0d728264de064835ef916c9d59e8c4e79d1f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f100",
+      "sha256": "8515b0a13774ddae524680bac4691060d4479c53112f76931bce046dfca4f365",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f110",
+      "sha256": "1d9637430b3b30a675b144834fe8e3bb524ef8bc3a0ce82fa2ba675ce76cd623",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f102",
+      "sha256": "b1e2f5a46ebb53ecb0edc7522ce5a3ce720844a300ada78a959f59ec2ab924e0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f122",
+      "sha256": "a848da75511444663e1616ecac0afd587e4cf61280b4e2224990df621fc53e5f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f113",
+      "sha256": "caa8407ef53e7bba0199f9bc230156adcc56554d4cc2563666f9d1bb68dbd18f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f115",
+      "sha256": "a5a0be081a78268b58ed1340b5b18ddc6450599589c7fb0e0d866bf43a4b298d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f115",
+      "sha256": "ed37e3bd2d1b66b21c87cc31dd2a7f9d1bdfee1f4b12c8a59686442c0994b4ac",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f108",
+      "sha256": "c4711c24ccca3557f65ec3a1cbe402097729816530ae7341c842826a81a0ffbc",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f103",
+      "sha256": "6629aa57f93fb8b54dd07d28ed30f32141b316389068f1be7adb78d70411b729",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f122",
+      "sha256": "e50a249450fc32157661fd4d42491a07796d3a6fe38f47eb0f6f69de93c5755d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f126",
+      "sha256": "47238f641b9448eeba75e434fa62626d181504a45446152af40369ac5a27f04f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f121",
+      "sha256": "fae16e4894941560e4dee70ca87d83e040f2c3f31e139b2805ff434b5d82acc5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f123",
+      "sha256": "48ac8817d2485dd58bb037f0c5524d72ed8b8863c2308b5bb378ea673815ffcb",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f108",
+      "sha256": "8983da06414b326ea142a6f4201133b9762aed6ec3769e6d9bbaa8eb7566819f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f116",
+      "sha256": "788fe39dbc43cffcdebf2a09516f186993c61b15bc8f0a8e7465afe6a27c2a76",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f117",
+      "sha256": "847be78bf3f36234cf9870a92efdf9bd5e2267ee6adffc4622315626e2106ee8",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f108",
+      "sha256": "6122e4f79d05e251ef14d8cee5005dd7f3f52a80e42ec953c6d0b882b92193c9",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f121",
+      "sha256": "a46c141d29f3b50a8814da938922c748dfd7c7b28a0b20c11a9c3633913a3b27",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f107",
+      "sha256": "15a090366dbb7739bfbb1efed82e0fa9ba6eb5f6d49defb88d65a035f32bfa8e",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f118",
+      "sha256": "83d51ff88a932b1fafd3e79e67fc8b30032a0d8830bd020613e93d94a0c33cba",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f111",
+      "sha256": "e29b9ef1cfaf6fcba53722686fc2bbe459c4dcb6d9c40eabfb55eb22c5d66a4c",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f119",
+      "sha256": "3a9187316a536a58f649569308827c226aec2a0fd9416a4f2aaada444648d4c0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f103",
+      "sha256": "bf2f5cfbca5e29faf2b6d151465fec28bca970b33d464e921ad6d8eb7b55961f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f125",
+      "sha256": "bd3ae9b2ffafb046ccfcd026b875622951cb09ac496935db95f179aa9374ea78",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f116",
+      "sha256": "a60efe3bf74debc8272edb236b8d3d356f77fbda08d17168c2133fd13770f1a0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f117",
+      "sha256": "1da4b85ea0164d467395096701f0dcbd41c389f1aaecae49b0437e059e7ff3fa",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f100",
+      "sha256": "5f6491b7712eb52f6a0451cacb47c1b57abc6f237d2b46c9f25fee56a2463990",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f108",
+      "sha256": "39a94393434a7ad890cf052b49ab52c81ad9f84525313372459f4033856299a6",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f102",
+      "sha256": "9afa8c77695975ad8a68d939e11d44cb986f547ea6aaeff4b65a59fb777a6a15",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f119",
+      "sha256": "b303a9ea1c4405bbe501f9560380bf9468c285f5e7855f4a8fa891ac0836e18a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f124",
+      "sha256": "ac3eccaa01091900e7a32837fe0a921c2f88b44d9a2b5a312fa4a4e9b947879a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f120",
+      "sha256": "a572e8360de973b0d92a02dd4fd8d9245eb449d99cd5802dce0af0c7055f68b6",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f110",
+      "sha256": "118e92b299a940788768d20f69b3d18634da9e64858f5de13dfab60e759d4e86",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f104",
+      "sha256": "aecb6821ab12b6598371909378856d124a74aec2278739f852451d4389d5b63d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f104",
+      "sha256": "dcceeddd8633ad5f953b7a3655740dedf32a3af85ce5b8a3bf73e0c09957dd42",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f116",
+      "sha256": "1dac1a157a583e54c44fbe9b9a79bcb6b193c48e381d30995f3aa3ad88b1ed2d",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f121",
+      "sha256": "5ce0cd7dccfed48593f085132f9f9ec084d598dd58ccf6ec60647856d65ad9ae",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f100",
+      "sha256": "933d8497610626eb2b45bfa1f2ae998456fcb38adb1ec0f8790656197cc5e1b0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f106",
+      "sha256": "c5a4c773eaff03e8267d2714accd5aff7355ff0dc37bfe702ba1f2b2d88ac57a",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f112",
+      "sha256": "dd69d8ca1b15dcef38273972935a4cf20d32f664cd45056447b9d6ad3de6e9b4",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f118",
+      "sha256": "802a6f98ed3d56dbaaba98ab304f71983c4c01aa57b9c4315c4842651e80b5fd",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f105",
+      "sha256": "91cfec5c3e8fcd53baa65b0bc7957db6db4344341ad1986b2ddf10cc72e23463",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f104",
+      "sha256": "ffc9b5e407bfd47e982bba4d4186f867a37a583843a47718700caa547b176b35",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f112",
+      "sha256": "b28c3da07ee9ce401804e0e09e45769a79023d3612c3142820d1c1a3739e61b5",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f114",
+      "sha256": "9b13d5c30df8c8eb5e5151531a10edd8556dcb213a1150ec425149f2c196bbb1",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f120",
+      "sha256": "a8c15ae6c8f6242cefb8646ba40951e7f8dde3846e8895eabd5edf000e28ed50",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f117",
+      "sha256": "fd6e0a9f306ca10452b5bae2fd2e8415a8fa149a8846fb8bbfa323a48c995db3",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f126",
+      "sha256": "f766cd4fed76ef84cedbfbdff18e4d45e86965409405e95c6fd7295e44b5d8a0",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f109",
+      "sha256": "96cba776ab21d7d103c5b7822c2acac5458774368a0495e0c8d88e6f24f42bdc",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f123",
+      "sha256": "fcaebec2737cfb54f1c45bfe61cfa95c86f2c62e7d2ad878e87e99aa1c11d692",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f105",
+      "sha256": "8c87609d209ba0c3545f820c30eb7f5f56caad21abcad141157403b733a2d93f",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    },
+    {
+      "split": "test",
+      "family": "f122",
+      "sha256": "90395cc437483beeed316b5c089cbb390bcc916254784d612f05bac16f466265",
+      "language": "zh",
+      "source": "synthetic-codex-v1",
+      "usage": "score"
+    }
+  ]
+}
