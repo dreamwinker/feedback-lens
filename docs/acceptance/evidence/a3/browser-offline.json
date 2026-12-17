@@ -1,0 +1,10 @@
+{
+  "source": "automated browser on synthetic lab",
+  "before": "未分类\t8\t16\t0 个百分点",
+  "after": "学习进度异常\t3\t4\t-12.5 个百分点\n未分类\t5\t12\t+12.5 个百分点",
+  "change": "两版未分类条数（基准 / 对比）　8 / 16 → 5 / 12　低分数、分母与整体差值均不变。",
+  "restored": true,
+  "suggestion": null,
+  "e5": true,
+  "errors": []
+}

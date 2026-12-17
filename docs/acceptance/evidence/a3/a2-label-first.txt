@@ -4,7 +4,7 @@ ________________ test_a2_never_silently_drops_requested_label _________________
 tests\test_a3_review.py:130: in test_a2_never_silently_drops_requested_label
     assert reply["status"]=="needs_input"
 E   AssertionError: assert 'completed' == 'needs_input'
-E     
+E
 E     - needs_input
 E     + completed
 =========================== short test summary info ===========================
