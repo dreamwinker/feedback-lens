@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feedback Lens · 反馈发现</title>
+<link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/discovery.css">
+<script id="catalog" type="application/json">{{ catalog | tojson }}</script>
+<script src="/static/discovery.js" defer></script>
+</head>
+<body>
+<header><nav><a class="brand" href="/">Feedback Lens</a><a href="/">版本对比</a><span class="active">反馈发现</span>
+<span class="fill"></span><span class="local">●　仅本机</span></nav></header>
+<main>
+<div class="title"><h1>反馈发现</h1><span class="pill">1–2 星原文</span><span class="fill"></span><button id="load" class="outline">载入合成演示</button></div>
+<section class="panel" id="filters">
+<label>应用 / 渠道 / 快照<select id="snap"></select></label>
+<label>基准版本<select id="base"></select></label><label>对比版本<select id="target"></select></label>
+<label>开始日期<input type="date" id="start"></label><label>结束日期（含）<input type="date" id="end"></label>
+<label>平台<select id="platform"></select></label>
+<label>标签版本<select id="label"></select></label>
+<button id="refresh">更新范围</button>
+</section>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="workspace" hidden>
+<section class="panel">
+<div class="row"><h2>版本回算</h2><span class="fill"></span><small id="scopeNote"></small></div>
+<div class="stats" id="metrics"></div>
+<p id="caution"></p><details id="breakdown"><summary>主问题与贡献核对</summary><table><thead id="headers"></thead><tbody id="issues"></tbody></table></details>
+<div id="transition" hidden></div>
+</section>
+<section class="panel">
+<div class="row"><h2>查找原文</h2><small>仅在上方范围内排序，最多 5 条</small></div>
+<form id="searchForm" class="row">
+<input type="search" id="query" required maxlength="300" aria-label="描述现象" placeholder="例如，换了设备后没有同步学习进度">
+<select id="mode" aria-label="检索方式"><option value="tfidf">TF-IDF</option><option value="keyword">关键词</option><option value="vector">E5 向量</option><option value="hybrid">融合</option></select>
+<select id="version" aria-label="原文版本"></select>
+<select id="issue" aria-label="主题"></select><button>检索</button></form>
+<div id="hits"></div>
+</section>
+<section class="panel">
+<div class="row"><h2>发现与审核</h2><span class="fill"></span>
+<select id="method" aria-label="分析方式"><option value="tfidf">TF-IDF · 离线</option><option value="vector">E5 · 本机向量</option></select>
+<button id="discover">分析未分类</button></div>
+<p>先识别已知主题，再把其余相似评论分组。建议不改变正式统计。E5 需要本机模型文件。</p>
+<div class="row"><select id="history" aria-label="审核历史"></select><button id="restore" class="outline">打开历史范围</button></div>
+<div id="review" hidden>
+<h3 id="runTitle"></h3><p id="guide">填入名称的原文才会发布。同名合并，不同名拆分，留空保留未分类。可用组名批量填写，再逐条修改。</p>
+<div id="groups"></div>
+<div id="actions">
+<label><input type="checkbox" id="approval"> 我已逐条核对，确认本次决定</label>
+<button id="reject" class="outline">拒绝本次候选</button><button id="publish">发布并回算</button>
+</div>
+</div>
+</section>
+</div>
+<footer>检索分数表示文本相似程度。请核对原文与反例，评论本身不能证明因果。</footer>
+</main>
+<dialog id="revision"><h2>原文修订</h2><p id="detail"></p><form method="dialog"><button>关闭</button></form></dialog>
+</body></html>

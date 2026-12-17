@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 283, in <module>
+    main()
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 270, in main
+    walkthrough(page, args.out)
+  File "D:\AIpd\feedback-lens\scripts\browser_a3.py", line 58, in walkthrough
+    assert get("#label").input_value() == run
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

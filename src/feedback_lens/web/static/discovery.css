@@ -1,0 +1,46 @@
+nav a {color:white;text-decoration:none}
+nav a:hover {color:#9ce1d2}
+#filters,.row,#actions {flex-wrap:wrap}
+#filters {display:flex;align-items:end}
+#filters label {flex:1;min-width:102px}
+#filters label:first-child {flex:1.6;min-width:168px}
+#filters label:nth-child(4),#filters label:nth-child(5) {min-width:145px}
+#filters label:last-of-type {min-width:160px}
+#filters select,#filters input,select {max-width:100%}
+.panel {margin-bottom:16px;padding:20px}
+#notice {color:#006753;min-height:30px;margin:8px 0;overflow-wrap:anywhere}
+#notice.error {color:var(--rust)}
+.stats {display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.stats div {display:grid;background:#f2f7f8;padding:14px 18px;border-radius:8px;color:var(--sub)}
+.stats strong {font-size:24px;color:var(--ink)}
+.stats div:last-child {background:#e4f6ef}
+.stats div:last-child strong {color:var(--teal)}
+#transition {background:#edf8f4;padding:12px;border-left:3px solid var(--teal);margin-top:12px}
+.row select {width:auto}
+.row input {width:min(330px,100%)}
+#query {flex:1;min-width:200px}
+#groups article input {max-width:100%}
+#caution {margin:8px 0;color:#864e1b}
+#caution:empty {display:none}
+#searchForm {margin-top:14px}
+#history {width:min(100%,440px)}
+#groups section {border-top:1px solid var(--line);padding:16px 0}
+#groups h3 {margin:0 0 8px}
+#groups article,#hits article {display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #eef2f3;overflow-wrap:anywhere}
+#groups article input {width:180px}
+.cite {height:auto;padding:0 8px 0 0;color:var(--teal);background:none}
+#actions {display:flex;align-items:center;gap:12px;background:#f2f7f8;padding:12px}
+#actions label {display:flex;align-items:center;gap:8px;flex:1}
+#actions input {width:auto;height:auto}
+#detail,#runTitle,#scopeNote {overflow-wrap:anywhere;white-space:pre-wrap}
+small {color:var(--sub)}
+#groups .contrast {border-left:3px solid #c97c4a;padding-left:10px;color:#84442b;background:#fef6ee}
+#revision {max-width:min(90vw,550px)}
+@media(max-width:730px){
+  .stats {grid-template-columns:1fr}
+  #groups article {grid-template-columns:1fr}
+  #groups article input {width:100%}
+  nav {gap:10px}
+  #actions label {min-width:100%}
+  #searchForm input {min-width:100%}
+}

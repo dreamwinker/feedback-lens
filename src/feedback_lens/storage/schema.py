@@ -103,3 +103,18 @@ tool_calls = Table(
     Column("elapsed_ms", Integer, nullable=False),
     Column("summary", JSON, nullable=False),
 )
+
+analyses = Table(
+    "topic_analyses",
+    metadata,
+    Column("id", String(40), primary_key=True),
+    Column("snapshot_id", ForeignKey("snapshots.id"), nullable=False),
+    Column("scope", JSON, nullable=False),
+    Column("source_label", String(40), nullable=False),
+    Column("method", String(20), nullable=False),
+    Column("created_utc", DateTime, nullable=False),
+    Column("proposal", JSON, nullable=False),
+    Column("status", String(16), nullable=False),
+    Column("decision", JSON),
+    CheckConstraint("status IN ('pending','published','rejected')"),
+)

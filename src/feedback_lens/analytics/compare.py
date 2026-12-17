@@ -6,7 +6,15 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from sqlalchemy import and_, case, func, or_, select
 
 from feedback_lens.ingest.parse import SHANGHAI, digest
-from feedback_lens.storage.schema import assignments, batches, items, releases, reviews, snapshots
+from feedback_lens.storage.schema import (
+    analyses,
+    assignments,
+    batches,
+    items,
+    releases,
+    reviews,
+    snapshots,
+)
 
 
 class Scope(BaseModel):
@@ -17,6 +25,9 @@ class Scope(BaseModel):
     start: date
     end: date
     platform: str = Field(default="", max_length=80)
+    label_version: str | None = Field(
+        default=None, min_length=1, max_length=40, exclude_if=lambda v: v is None
+    )
 
     @model_validator(mode="after")
     def validate_pair(self):
@@ -79,13 +90,29 @@ def catalog(conn):
     return result
 
 
-def selected(conn, scope):
-    """两条路径共用同一组过滤条件和标签版本。未知版本单列计数。"""
+def label_for(conn, scope):
     label = conn.scalar(
         select(snapshots.c.label_version).where(snapshots.c.id == scope.snapshot_id)
     )
     if not label:
         raise ValueError("找不到此快照")
+    if scope.label_version is None or scope.label_version == label:
+        return label
+    published = conn.scalar(
+        select(analyses.c.id).where(
+            analyses.c.snapshot_id == scope.snapshot_id,
+            analyses.c.status == "published",
+            analyses.c.id == scope.label_version,
+        )
+    )
+    if not published:
+        raise ValueError("标签版本未发布或不属于当前快照")
+    return published
+
+
+def selected(conn, scope):
+    """统计、原文和发现共用同一组过滤条件和标签版本。"""
+    label = label_for(conn, scope)
     r = reviews.c
     available = set(
         conn.scalars(
@@ -265,9 +292,7 @@ def evidence(conn, scope, version="", issue="", page=1):
     if issue:
         query = query.where(s.main_issue == issue)
     total = conn.scalar(select(func.count()).select_from(query.subquery()))
-    label_version = conn.scalar(
-        select(snapshots.c.label_version).where(snapshots.c.id == scope.snapshot_id)
-    )
+    label_version = label_for(conn, scope)
     rows = conn.execute(
         query.order_by(s.posted_at.desc(), s.id.desc()).offset((page - 1) * 10).limit(10)
     )

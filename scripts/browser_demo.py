@@ -239,6 +239,7 @@ def run(page, out):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--a3", action="store_true")
     parser.add_argument("--out", type=Path, default=ROOT / "work/browser")
     args = parser.parse_args()
     args.out.mkdir(exist_ok=True, parents=True)
@@ -262,7 +263,13 @@ def main():
             assert server.started
             with sync_playwright() as p:
                 browser = p.chromium.launch(channel="chrome", headless=True)
-                run(browser.new_page(viewport={"width": 1440, "height": 1000}), args.out)
+                page = browser.new_page(viewport={"width": 1440, "height": 1000})
+                if args.a3:
+                    from browser_a3 import walkthrough
+
+                    walkthrough(page, args.out)
+                else:
+                    run(page, args.out)
                 browser.close()
         finally:
             server.should_exit = True

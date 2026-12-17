@@ -16,6 +16,7 @@ from feedback_lens.analytics.compare import Scope, catalog, compare, evidence
 from feedback_lens.ingest.parse import FIELDS
 from feedback_lens.ingest.service import StalePreview, confirm, prepare
 from feedback_lens.storage.db import database
+from feedback_lens.topics.routes import routes as topic_routes
 
 WEB = Path(__file__).parent / "web"
 templates = Jinja2Templates(directory=WEB)
@@ -29,6 +30,7 @@ def create_app(engine=None, planner=None):
     )
     planner = planner or configured_planner()
     app.include_router(routes(db, planner))
+    app.include_router(topic_routes(db))
     app.mount("/static", StaticFiles(directory=WEB / "static"), name="static")
 
     @app.exception_handler(RequestValidationError)
@@ -57,6 +59,14 @@ def create_app(engine=None, planner=None):
                 "fields": FIELDS,
                 "model_name": "离线规则" if planner.name == "offline-rules" else planner.name,
             },
+        )
+
+    @app.get("/discovery")
+    def discovery(request: Request):
+        with db.connect() as conn:
+            data = catalog(conn)
+        return templates.TemplateResponse(
+            request=request, name="discovery.html", context={"catalog": jsonable_encoder(data)}
         )
 
     @app.post("/compare")
