@@ -2,6 +2,12 @@
 
 [A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md)
 
+**当前版本 A3 · 反馈发现，待独立验收。** 从未分类低分评论找相似组，按自然语言检索原文，逐条审核后发布新标签。可以在同一导入快照上切换新旧标签，核对应用两版的数量和贡献。
+
+[三分钟演示与 A3 实测](docs/acceptance/A3-2026-12-17.md) · [A3 中文学习文档](docs/learning/A3.md) · [数据与版本设计](docs/A3-design.md) · [语料说明](data/a3/README.md)
+
+![审核发布后的版本回算](docs/acceptance/evidence/a3/published.png)
+
 A0–A2 已通过独立验收。用中文询问两个版本的低分率、主问题贡献和原文。服务端把已确认的筛选条件编译为固定查询。数据为虚构学习应用的中文合成评论。默认离线规则，可选 Qwen 本机推理。首次安装需要联网，运行无需模型密钥或 Docker。
 
 ![A2 对话工作台](docs/acceptance/evidence/a2/dialogue.png)
@@ -31,6 +37,31 @@ py -3.12 -m venv .venv
 & $py -m feedback_lens.seed
 & $py -m uvicorn feedback_lens.api:create_app --factory --host 127.0.0.1 --port 8765
 ```
+
+## A3 反馈发现与审核
+
+启动后打开[反馈发现](http://127.0.0.1:8765/discovery)，点「载入合成演示」。单独的 learn / lab 渠道含 24 条刻意筛选的低分样例，不能代表真实低分率。也可以先在版本对比页导入自己的脱敏 CSV，再选择快照。
+
+1. 选择 3.1、3.2 和时间窗，点「更新范围」。输入“学习进度”，用 TF-IDF 检索，点修订号核对原文。没有足够相关的结果会提示用户。
+2. 点「分析未分类」。先看两版数量、代表原文与组外近例。对照“从头再学一遍很方便”等噪声。可先勾选确认并拒绝，验证原统计不变。
+3. 重新分析。对认可的候选组填入“学习进度异常”，点击「填入本组」。逐条核对并修改，同名合并、异名拆分、留空不变。确认后「发布并回算」。标签版本选回 fixed-v1，再点「更新范围」核对旧值。A2 对话继续按初始标签查数。
+4. 在审核历史中打开旧记录，可以看到该轮来源范围、候选与最终决定。新标签只影响明确使用它的分析，不产生新导入。
+
+基础流程不需模型。E5 向量与融合检索需额外安装。先按上节启动一次以创建虚拟环境，再在仓库根目录执行下列命令。首次下载约 135 MB 模型文件及 Python 包，SHA-256 校验后缓存在 work/e5。仅本机 CPU 推理，无需 API 密钥。Qwen 名称建议需另行启动下面的本机服务，输出仅展示。
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\embeddings.ps1
+$env:PYTHONPATH='src'
+$env:PYTHONUTF8='1'
+$env:LENS_TEST_E5='1'
+$py='.\.venv\Scripts\python.exe'
+& $py -m pytest -q --tb=short
+& $py scripts/browser_demo.py --a3 --out work/a3-browser
+& $py scripts/a3_predict.py --e5 --out work/predictions.json
+& $py scripts/a3_score.py --predictions work/predictions.json --out work/scores.json
+```
+
+不安装 E5 时去掉 `--e5`，不设置 `LENS_TEST_E5`。分类和检索成绩只衡量中文合成一致性。完整端到端向量流程对隐藏主题漏检较多，需先看失败样例。详情和独立人工复评入口见 [A3 报告](docs/acceptance/A3-2026-12-17.md)。
 
 ## A2 本地模型与对话
 
