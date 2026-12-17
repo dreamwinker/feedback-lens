@@ -167,7 +167,7 @@ def run_tools(conn, turn, session, planner, result, trace, active):
     scope = plan.to_scope()
     if action in ("evidence", "cause"):
         label = next(s["label"] for s in choices if s["id"] == plan.snapshot_id)
-        version, issue = evidence_filters(q, plan, version, saved, label)
+        version, issue = evidence_filters(q, plan, version, saved, label, action)
         if action == "cause":
             if plan != previous:
                 raise Clarify("比较范围已变化，请先在新范围内查询原文。")

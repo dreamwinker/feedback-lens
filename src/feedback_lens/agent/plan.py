@@ -297,12 +297,15 @@ SCOPE_WORDS = re.compile(
 REQUEST_WORDS = re.compile(
     r"请问|请|帮我|给我|让我|几条|一些|一下|只看|查看|看看|改看|换到|切换到?|看|查|找出|提供"
     r"|相关|关于|用户|低分|差评|具体评论|评论|原话|原文|证据|举例|主问题|主题|问题"
-    r"|为什么|原因|因果|归因|导致|造成|引起|就是|是不是|是否|是|吗|么|改版|流程|更新|升级|调整|变更|新版"
     r"|的|了|和|至|到|从|[\s，,。？?、！!：:]"
+)
+# 原文里的动作词可能就是用户指定的主题，仅在原因追问中作为描述词处理。
+CAUSE_WORDS = re.compile(
+    r"为什么|原因|因果|归因|导致|造成|引起|就是|是不是|是否|是|吗|么|改版|流程|更新|升级|调整|变更|新版"
 )
 
 
-def issue_in(q, channel):
+def issue_in(q, channel, action):
     """None 继承，空串明确取消主题过滤，非空串指定主题。无法解释则中止。"""
     rest = FULL_DATE.sub("", q)
     rest = re.sub(
@@ -315,6 +318,8 @@ def issue_in(q, channel):
     if len(issues) > 1 or (issues and all_topics):
         raise Clarify("请一次选择一个主问题，或明确查看全部主题。")
     rest = TOPIC.sub("", ALL_TOPICS.sub("", rest))
+    if action == "cause":
+        rest = CAUSE_WORDS.sub("", rest)
     if REQUEST_WORDS.sub("", rest):
         raise Clarify("无法确认主问题，请从贡献表选择一个主题，或明确查看全部主题。")
     if issues:
@@ -322,14 +327,14 @@ def issue_in(q, channel):
     return "" if all_topics else None
 
 
-def evidence_filters(q, plan, single, saved, label):
+def evidence_filters(q, plan, single, saved, label, action):
     """原文子筛选独立于两版指标，切换快照时不能沿用旧标签。"""
     if saved and saved["snapshot_id"] != plan.snapshot_id:
         raise Clarify("切换快照后请先确认比较范围，再选择原文条件。")
     if saved and saved["label_version"] != label:
         raise Clarify("标签版本已变化，请重新确认范围和主题。")
     previous = saved or {}
-    issue = issue_in(q, plan.filters.channel)
+    issue = issue_in(q, plan.filters.channel, action)
     if issue is None:
         issue = previous.get("issue", "")
     both = BOTH.search(q) or len(re.findall(r"\d+(?:\.\d+)+", q)) == 2
