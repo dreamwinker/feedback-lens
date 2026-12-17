@@ -1,0 +1,29 @@
+{
+  "R4a": {
+    "question": "只看 3.2 的升级原文",
+    "answer": "无法确认主问题，请从贡献表选择一个主题，或明确查看全部主题。",
+    "trace": "模型 725 ms　·　resolve_scope 0 ms",
+    "clarify": true,
+    "report_hidden": true,
+    "no_revisions": true,
+    "recovered": true
+  },
+  "R5a": {
+    "question": "比较前两天的差评",
+    "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+    "trace": "模型 647 ms　·　resolve_scope 0 ms",
+    "clarify": true,
+    "report_hidden": true,
+    "no_revisions": true,
+    "recovered": true
+  },
+  "R5b": {
+    "question": "比较 2026-11-02 和 2026-11-08 这两天的差评",
+    "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+    "trace": "模型 1041 ms　·　resolve_scope 0 ms",
+    "clarify": true,
+    "report_hidden": true,
+    "no_revisions": true,
+    "recovered": true
+  }
+}
