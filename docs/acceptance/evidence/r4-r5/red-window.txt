@@ -1,0 +1,22 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+_ test_ambiguous_window_requires_confirmation[\u5206\u522b\u6bd4\u8f83 2026-11-02 \u81f3 2026-11-08 \u7684\u5dee\u8bc4] _
+tests\test_scope_semantics.py:51: in test_ambiguous_window_requires_confirmation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_ambiguous_window_requires_confirmation[\u6bd4\u8f83\u4e24\u5929\u524d\u7684\u5dee\u8bc4] _
+tests\test_scope_semantics.py:51: in test_ambiguous_window_requires_confirmation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_ambiguous_window_requires_confirmation[\u6bd4\u8f83 2026-11-02 \u6216 2026-11-08 \u7684\u5dee\u8bc4] _
+tests\test_scope_semantics.py:51: in test_ambiguous_window_requires_confirmation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+=========================== short test summary info ===========================
+FAILED tests/test_scope_semantics.py::test_ambiguous_window_requires_confirmation[\u5206\u522b\u6bd4\u8f83 2026-11-02 \u81f3 2026-11-08 \u7684\u5dee\u8bc4]
+FAILED tests/test_scope_semantics.py::test_ambiguous_window_requires_confirmation[\u6bd4\u8f83\u4e24\u5929\u524d\u7684\u5dee\u8bc4]
+FAILED tests/test_scope_semantics.py::test_ambiguous_window_requires_confirmation[\u6bd4\u8f83 2026-11-02 \u6216 2026-11-08 \u7684\u5dee\u8bc4]
+3 failed, 23 deselected in 1.43s

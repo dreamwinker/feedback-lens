@@ -3,7 +3,7 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from feedback_lens.agent.plan import OfflinePlanner
+from feedback_lens.agent.plan import Clarify, OfflinePlanner, dates_in
 from feedback_lens.api import create_app
 from feedback_lens.seed import seed
 from scripts.repair_checks import MAIN, PLAY, SCOPE_CASES, WEEK, check, run_case
@@ -38,3 +38,15 @@ def test_clarification_keeps_last_valid_filter(engine, demo):
         again = client.post(url, json={"question": "给我几条用户原话"}).json()
         assert again["evidence"]["filter"] == source["evidence"]["filter"]
         assert again["tools"][-1]["name"] == "find_evidence"
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "分别比较 2026-11-02 至 2026-11-08 的差评",
+        "比较两天前的差评",
+        "比较 2026-11-02 或 2026-11-08 的差评",
+    ],
+)
+def test_ambiguous_window_requires_confirmation(text):
+    with pytest.raises(Clarify):
+        dates_in(text)
