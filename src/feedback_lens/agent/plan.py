@@ -174,6 +174,9 @@ def resolve(turn, previous, catalog, proposal, pending=None):
     dates = dates_in(q)
     versions = re.findall(r"(?<![\d.])\d+(?:\.\d+)+(?![\d.])", q)
     manual = turn.confirmed
+    if manual and manual.label_version is not None:
+        # A2 QueryPlan 只表达初始标签，不能静默丢弃 A3 的显式版本。
+        raise Clarify("对话使用快照初始标签。请在反馈发现页按指定标签版本回算。")
     # 手动确认的筛选条与自然语言指定的样例都要回查服务端目录。
     sid = manual.snapshot_id if manual else previous.snapshot_id if previous else None
     if not sid and pending:

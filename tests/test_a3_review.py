@@ -119,3 +119,19 @@ def test_partial_publish_copies_other_platform(lab):
     )
     new = c.post("/compare", json=ios | {"label_version": rid}).json()
     assert old["issues"] == new["issues"] and old["groups"] == new["groups"]
+
+
+def test_a2_never_silently_drops_requested_label(lab):
+    c, s = lab
+    run = c.post("/topics/discover", json=s).json()
+    rid = run["id"]
+    assert (
+        review(c, rid, [{"revision": run["rows"][0]["id"], "issue": "新主题"}]).status_code == 200
+    )
+    sid = c.post("/sessions").json()["session_id"]
+    reply = c.post(
+        f"/sessions/{sid}/runs",
+        json={"question": "确认当前筛选", "confirmed": s | {"label_version": rid}},
+    ).json()
+    assert reply["status"] == "needs_input"
+    assert not {"metrics", "reference", "plan"} & reply.keys()
