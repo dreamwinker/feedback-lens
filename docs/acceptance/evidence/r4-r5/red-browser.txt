@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 276, in <module>
+    main()
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 264, in main
+    browser = p.chromium.launch(channel="chrome", headless=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 4193, in launch
+    self._sync(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, in finish
+    raise e from None
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in run_async
+    return await func()
+           ^^^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\browser_type.py", line 166, in launch
+    await self._channel.launch(
+  File "D:\AIpd\feedback-lens\.venv\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: BrowserType.launch: Target page, context or browser has been closed
+Browser logs:
+
+<launched> pid=13616
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+[pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+Call log:
+  - <launched> pid=13616
+  12 × [pid=13616][err] libpng warning: iCCP: known incorrect sRGB profile
+  - [pid=13616] <gracefully close start>
+  - [pid=13616] <kill>
+  - [pid=13616] <will force kill>
+  - [pid=13616] <process did exit: exitCode=0, signal=null>
+  - [pid=13616] starting temporary directories cleanup
+  - [pid=13616] finished temporary directories cleanup
+  - [pid=13616] <gracefully close end>

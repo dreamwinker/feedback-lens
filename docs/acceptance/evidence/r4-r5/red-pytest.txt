@@ -1,0 +1,124 @@
+FFFFF....FFFF.FFFFF...F                                                  [100%]
+================================== FAILURES ===================================
+______________________ test_scope_semantics[R4a-upgrade] ______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 全部平台 · 3.2 · 全部主问题，共 54 条低分原文。
+______________________ test_scope_semantics[R4a-history] ______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 全部平台 · 3.2 · 播放卡顿，共 30 条低分原文。
+_______________________ test_scope_semantics[R4a-mixed] _______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 全部平台 · 3.2 · 通知，共 3 条低分原文。
+______________________ test_scope_semantics[R4a-change] _______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 全部平台 · 3.2 · 课程退款，共 4 条低分原文。
+_______________________ test_scope_semantics[R4a-flow] ________________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 全部平台 · 两版 · 全部主问题，共 74 条低分原文。
+_____________________ test_scope_semantics[R5a-relative] ______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+______________________ test_scope_semantics[R5a-future] _______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_______________________ test_scope_semantics[R5a-vague] _______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_______________________ test_scope_semantics[R5a-week] ________________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_______________________ test_scope_semantics[R5b-days] ________________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+________________________ test_scope_semantics[R5b-and] ________________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_______________________ test_scope_semantics[R5b-list] ________________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_______________________ test_scope_semantics[R5b-space] _______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_____________________ test_scope_semantics[R5b-conflict] ______________________
+tests\test_scope_semantics.py:17: in test_scope_semantics
+    check(case, turns, client)
+scripts\repair_checks.py:129: in check
+    assert last["status"] == "needs_input", last["answer"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: 低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。
+_________________ test_clarification_keeps_last_valid_filter __________________
+tests\test_scope_semantics.py:37: in test_clarification_keeps_last_valid_filter
+    assert rejected["status"] == "needs_input"
+E   AssertionError: assert 'completed' == 'needs_input'
+E
+E     - needs_input
+E     + completed
+=========================== short test summary info ===========================
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R4a-upgrade] - Ass...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R4a-history] - Ass...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R4a-mixed] - Asser...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R4a-change] - Asse...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R4a-flow] - Assert...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5a-relative] - As...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5a-future] - Asse...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5a-vague] - Asser...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5a-week] - Assert...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5b-days] - Assert...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5b-and] - Asserti...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5b-list] - Assert...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5b-space] - Asser...
+FAILED tests/test_scope_semantics.py::test_scope_semantics[R5b-conflict] - As...
+FAILED tests/test_scope_semantics.py::test_clarification_keeps_last_valid_filter
+15 failed, 8 passed in 14.76s

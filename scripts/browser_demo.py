@@ -158,6 +158,42 @@ def run(page, out):
     expect(get("#quoteTopic")).to_have_value("课程退款")
     expect(get("#records article")).to_have_count(0)
     page.screenshot(path=out / "empty-topic.png")
+
+    # 每个复现点从独立会话开始。即使一个失败，也记录另外两个的实际页面状态。
+    scope_checks = {}
+    for name, question in [
+        ("R4a", "只看 3.2 的升级原文"),
+        ("R5a", "比较前两天的差评"),
+        ("R5b", "比较 2026-11-02 和 2026-11-08 这两天的差评"),
+    ]:
+        get("#resetChat").click()
+        ask("确认主样本同周两版")
+        expect(get("#report")).to_be_visible()
+        expect(get("#total")).to_have_text("· 74 条")
+        ask(question)
+        page.screenshot(path=out / (name + ".png"))
+        state = {
+            "question": question,
+            "answer": get("#answer").inner_text(),
+            "trace": get("#trace").inner_text(),
+            "clarify": get("#bindScope").is_visible(),
+            "report_hidden": get("#report").is_hidden(),
+            "no_revisions": "revision_ids" not in get("#plan").text_content()
+            and "依据修订" not in get("#trace").inner_text(),
+        }
+        scope_checks[name] = state
+        ask("比较 2026-11-02 至 2026-11-08 的差评")
+        expect(get("#report")).to_be_visible()
+        expect(get("#answer")).to_contain_text("+8 个百分点")
+        state["recovered"] = True
+    (out / "scope.json").write_text(
+        json.dumps(scope_checks, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    for name, state in scope_checks.items():
+        assert state["clarify"] and state["report_hidden"] and state["no_revisions"], name
+        assert not any(tool in state["trace"] for tool in ("query_metrics", "find_evidence"))
+        assert "+8" not in state["answer"]
+
     get("#resetChat").click()
     get("#filters button").click()
     expect(get("#report")).to_be_visible()
@@ -192,6 +228,7 @@ def run(page, out):
             "pending-platform",
             "empty-topic",
         ],
+        scope_verified=list(scope_checks),
         errors=errors,
     )
     (out / "browser.json").write_text(

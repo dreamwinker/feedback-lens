@@ -78,6 +78,34 @@ CASES = [
 ]
 
 
+# 单独计数，保留上一轮的 27 组对照。
+WEEK = "比较 2026-11-02 至 2026-11-08 的差评"
+SCOPE_CASES = [
+    Case("R4a-upgrade", (MAIN, "只看 3.2 的升级原文"), "clarify"),
+    Case("R4a-history", (MAIN, PLAY, "只看 3.2 的更新原文"), "clarify"),
+    Case("R4a-mixed", (MAIN, "查看 3.2 的通知和更新原文"), "clarify"),
+    Case("R4a-change", (MAIN, REFUND, "给我改版的原话"), "clarify"),
+    Case("R4a-flow", (MAIN, "查看流程调整的原文"), "clarify"),
+    Case("R4a-omitted", (MAIN, "给我几条用户原话"), "quotes"),
+    Case("R4a-clear", (MAIN, PLAY, "查看全部主题的原文"), "quotes", "", "3.2"),
+    Case("R4a-cause", (MAIN, PLAY, "是升级造成的吗？"), "cite", "播放卡顿", "3.2"),
+    Case("R4a-cross", (MAIN, PLAY, "是通知流程调整导致的吗？"), "clarify"),
+    Case("R5a-relative", (MAIN, "比较前两天的差评"), "clarify"),
+    Case("R5a-future", (MAIN, "对比未来三天的低分率"), "clarify"),
+    Case("R5a-vague", (MAIN, "只看前几日的低分"), "clarify"),
+    Case("R5a-week", (MAIN, "比较前一周的差评"), "clarify"),
+    Case("R5a-inherit", (MAIN, WEEK, ANDROID), "metrics", platform="Android"),
+    Case("R5b-days", (MAIN, "比较 2026-11-02 和 2026-11-08 这两天的差评"), "clarify"),
+    Case("R5b-and", (MAIN, "比较 2026-11-02 与 2026-11-08 的差评"), "clarify"),
+    Case("R5b-list", (MAIN, "分别比较 2026/11/02、2026/11/08 的差评"), "clarify"),
+    Case("R5b-space", (MAIN, "比较 2026-11-02 2026-11-08 的低分率"), "clarify"),
+    Case("R5b-conflict", (MAIN, "比较 2026-11-02 至 2026-11-08 这两天的差评"), "clarify"),
+    Case("R5b-range", (MAIN, WEEK), "metrics"),
+    Case("R5b-to", (MAIN, "比较从2026年11月2日到2026年11月8日的差评"), "metrics"),
+    Case("R5b-empty", (MAIN, "比较 2026-12-01 至 2026-12-07 的差评"), "empty"),
+]
+
+
 def read(name):
     with (DATA / name).open(encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
@@ -123,6 +151,8 @@ def check(case, turns, client):
             )
         if case.platform == "Android":
             assert last["metrics"]["delta"] == 8.69
+        elif not case.platform:
+            assert last["metrics"]["delta"] == 8
         return
     source = turns[-2] if case.expect == "cite" else last
     quotes = source["evidence"]
@@ -195,16 +225,18 @@ def compact(t):
         "answer",
     )
     return {k: t.get(k) for k in keys} | {
+        "published": sorted({"plan", "metrics", "evidence", "reference"} & t.keys()),
         "evidence": [
             {k: r[k] for k in ("id", "external_id", "version", "platform", "main_issue")}
             for r in t.get("evidence", {}).get("rows", [])
-        ]
+        ],
     }
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--local", action="store_true")
+    parser.add_argument("--scope", action="store_true", help="仅运行 R4a、R5a、R5b 新增对话")
     parser.add_argument("--out", type=Path, default=ROOT / "work/repair.json")
     args = parser.parse_args()
     args.out.parent.mkdir(exist_ok=True, parents=True)
@@ -216,7 +248,7 @@ def main():
             metadata.create_all(db)
             seed(db)
             with TestClient(create_app(db, planner)) as client:
-                for case in CASES:
+                for case in SCOPE_CASES if args.scope else CASES:
                     turns = run_case(client, case)
                     error = None
                     try:
