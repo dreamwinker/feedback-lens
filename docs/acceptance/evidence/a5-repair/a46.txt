@@ -1,0 +1,3 @@
+56d750815d444f85ba6505299a2cbfd4 completed
+one ticket; two identical receipts; one link; one rejection
+browser test passed, server stopped and temp db removed

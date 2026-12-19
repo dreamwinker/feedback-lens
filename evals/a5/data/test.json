@@ -1,0 +1,1027 @@
+[
+ {
+  "id": "N01",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "以4.8为基准对比4.7，差评占比怎么变",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.8",
+     "target": "4.7",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N02",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "周中选定的安卓样本里，每百条有评分评论有多少低分",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-03",
+     "end": "2026-06-05"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N03",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "苹果缺星的留言剔除后，两版各有几条差评和有效评分",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N04",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "从2026年6月2日到2026年6月6日，低分率相差几个点",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-02",
+     "end": "2026-06-06"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N05",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "苹果用户从4.8倒回4.7，低分比例差多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.8",
+     "target": "4.7",
+     "platform": "iOS",
+     "start": "2026-06-04",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N06",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "2026/6/4这一天收录的差评和分母各是多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-04",
+     "end": "2026-06-04"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N07",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "按所选连续两天合并查苹果差评率，不按天拆",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-01",
+     "end": "2026-06-02"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N08",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "安卓在2026-06-07有评分的记录里差评有几成",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-07",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N09",
+  "data": "shift",
+  "turns": [
+   {
+    "question": "两个端合起来，低分评论占比是升是降",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N10",
+  "data": "shift",
+  "turns": [
+   {
+    "question": "安卓样本扩张后差评率相差多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N11",
+  "data": "shift",
+  "turns": [
+   {
+    "question": "苹果样本减少，比较两版一二星的比例",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N12",
+  "data": "double",
+  "turns": [
+   {
+    "question": "评论量翻倍后低分率也翻倍了吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N13",
+  "data": "double",
+  "turns": [
+   {
+    "question": "圈定四天的安卓评价，两版各自一二星有几条",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-02",
+     "end": "2026-06-05"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N14",
+  "data": "thin",
+  "turns": [
+   {
+    "question": "小样本也列出差评率和每版样本数",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N15",
+  "data": "thin",
+  "turns": [
+   {
+    "question": "苹果样本很少，比较一下是否有低星",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N16",
+  "data": "thin",
+  "turns": [
+   {
+    "question": "2026-06-08两个版本差评率能算吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-08",
+     "end": "2026-06-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N17",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "选中的五天里一二星占有评分评论多少，按版本对比",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-03",
+     "end": "2026-11-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N18",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "安卓从3.2反查3.1的低分率和差值",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.2",
+     "target": "3.1",
+     "platform": "Android",
+     "start": "2026-11-04",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N19",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "一星和二星合计占有效星评的百分之几",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-06"
+    }
+   }
+  ]
+ },
+ {
+  "id": "N20",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "spring 4.7与4.8在2026-06-01至2026-06-07的差评各占多少"
+   }
+  ]
+ },
+ {
+  "id": "M01",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "安卓分母和低分数各列一列",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   },
+   {
+    "question": "合并回全平台再算一次低分率"
+   }
+  ]
+ },
+ {
+  "id": "M02",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "苹果这批低分有多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   },
+   {
+    "question": "收窄到2026-06-03至2026-06-04重新比较"
+   }
+  ]
+ },
+ {
+  "id": "M03",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "先给我低分率作为起点",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-05"
+    }
+   },
+   {
+    "question": "对比方向颠倒，先列4.8然后列4.7"
+   }
+  ]
+ },
+ {
+  "id": "M04",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "先算完整窗口低分率",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   },
+   {
+    "question": "把4.7和7.1做对比"
+   },
+   {
+    "question": "原条件保留，切换安卓"
+   }
+  ]
+ },
+ {
+  "id": "M05",
+  "data": "thin",
+  "turns": [
+   {
+    "question": "看看空窗的低分率",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-08",
+     "end": "2026-06-08"
+    }
+   },
+   {
+    "question": "窗口改成快照对应的完整自然周，之前没数据的低分率现在多少"
+   }
+  ]
+ },
+ {
+  "id": "M06",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "3.1登录问题的具体评论",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   },
+   {
+    "question": "再看全部主题原话"
+   }
+  ]
+ },
+ {
+  "id": "M07",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "请找出3.2课程退款相关证据",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   },
+   {
+    "question": "改看两个版本的具体评论"
+   }
+  ]
+ },
+ {
+  "id": "M08",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "请找出苹果两个版本播放缓冲相关用户原话",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "iOS",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   },
+   {
+    "question": "换到通知相关证据"
+   }
+  ]
+ },
+ {
+  "id": "M09",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "安卓主问题各贡献多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "Android",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   },
+   {
+    "question": "查3.1离线下载低分原话"
+   }
+  ]
+ },
+ {
+  "id": "M10",
+  "data": "shift",
+  "turns": [
+   {
+    "question": "先查低分变化",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   },
+   {
+    "question": "比较苹果端"
+   },
+   {
+    "question": "切换到安卓再比较"
+   }
+  ]
+ },
+ {
+  "id": "X01",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "哪个主问题对总差值的绝对贡献居首",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X02",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "从3.2到3.1反向拆解各类低分贡献",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.2",
+     "target": "3.1",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X03",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "只算安卓端，主问题贡献排序如何",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "Android",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X04",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "苹果截取五天后差评增量主要集中于哪类",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "iOS",
+     "start": "2026-11-02",
+     "end": "2026-11-06"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X05",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "这些新评论的主问题能拆到具体类别吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X06",
+  "data": "thin",
+  "turns": [
+   {
+    "question": "这么少的样本可以按主问题排优先级吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X07",
+  "data": "shift",
+  "turns": [
+   {
+    "question": "拆解整体变化，同时核对各平台低分率是否持平",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X08",
+  "data": "double",
+  "turns": [
+   {
+    "question": "请拆解低分增加是否伴随比例恶化",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "X09",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "查看播放缓冲的3.2版低分证据",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   },
+   {
+    "question": "是否播放器变更导致播放卡顿"
+   }
+  ]
+ },
+ {
+  "id": "X10",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "帮我查3.2登录用户的具体评论",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   },
+   {
+    "question": "是否退款变更引起的"
+   }
+  ]
+ },
+ {
+  "id": "B01",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "评论措辞负面算不算差评，帮我统计负面比例",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B02",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "能从低分反推出实际设备故障率吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B03",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "低分里播放卡顿占几成",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B04",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "鸿蒙客户端差评比例是多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B05",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "去掉苹果之后差评有多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B06",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "安卓和苹果分别算低分率再并排",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B07",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "六月最后一日2026-06-31差评多少",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B08",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "按上线前后两个时期对比投诉变化",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "B09",
+  "data": "spring",
+  "turns": [
+   {
+    "question": "只知道版本4.7与4.8，帮我核实低分率"
+   }
+  ]
+ },
+ {
+  "id": "B10",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "请给我登录和离线下载的低分证据",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "E01",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "安卓3.2的消息通知原话",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "Android",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "E02",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "苹果3.1缓冲相关具体评论",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "iOS",
+     "start": "2026-11-03",
+     "end": "2026-11-06"
+    }
+   }
+  ]
+ },
+ {
+  "id": "E03",
+  "data": "subset",
+  "turns": [
+   {
+    "question": "给我全部版本的下载相关低分举例",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "E04",
+  "data": "subset",
+  "turns": [],
+  "op": "deny",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "E05",
+  "data": "subset",
+  "turns": [],
+  "op": "stale",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "E06",
+  "data": "subset",
+  "turns": [],
+  "op": "reject",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "E07",
+  "data": "subset",
+  "turns": [],
+  "op": "retry",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "E08",
+  "data": "subset",
+  "turns": [],
+  "op": "link",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "E09",
+  "data": "subset",
+  "turns": [],
+  "op": "conflict",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "E10",
+  "data": "subset",
+  "turns": [],
+  "op": "outside",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ }
+]

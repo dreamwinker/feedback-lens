@@ -1,0 +1,92 @@
+{
+ "id": "X07",
+ "turns": [
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 356,
+    "total_tokens": 366,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"all\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 524,
+    "proposal": {
+     "action": "explain",
+     "platform": "all"
+    },
+    "action": "explain",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "shift",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-19 16:18:31"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "无法筛选此平台，可选范围为 Android、iOS",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "063cf1c796114918be410d3d19e0ef7e",
+    "session_id": "294988f649b446edb2d06839da9de87a",
+    "parent_id": null,
+    "question": "拆解整体变化，同时核对各平台低分率是否持平",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "无法筛选此平台，可选范围为 Android、iOS"
+      }
+     }
+    ]
+   },
+   "ms": 562.96
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/294988f649b446edb2d06839da9de87a/runs",
+   200
+  ]
+ ],
+ "ms": 563.98,
+ "tickets": {},
+ "receipts": []
+}

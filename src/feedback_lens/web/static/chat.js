@@ -15,7 +15,7 @@ function resetConversation() {
 }
 function setWaiting(waiting) {
   busy = waiting;
-  for (const el of document.querySelectorAll("#shortcuts button,#send,#bindScope,#filters input,#filters select,#filters button")) el.disabled = waiting;
+  for (const el of document.querySelectorAll("#shortcuts button,#send,#sendScoped,#resetChat,#bindScope,#filters input,#filters select,#filters button")) el.disabled = waiting;
   $("platform").disabled = waiting || !current?.platforms.length;
   $("cancelRun").hidden = !waiting;
   $("cancelRun").disabled = false;
@@ -30,6 +30,7 @@ function displayTurn(run) {
   const lines = (run.tools || []).map(t => t.name+" "+t.elapsed_ms+" ms");
   if (run.model_requests) lines.unshift("模型 "+run.model_ms+" ms");
   if (run.correction) lines.push(run.correction);
+  if (run.platform_correction) lines.push(run.platform_correction);
   $("trace").textContent = lines.join("　·　");
   if (run.reference) {
     $("trace").textContent += "　依据修订 " + run.reference.revision_ids.map(id=>"#"+id).join("、");
@@ -89,7 +90,9 @@ async function askQuestion(question, confirmed) {
 }
 $("ask").onsubmit = event => {
   event.preventDefault();
-  askQuestion($("question").value);
+  const scoped = event.submitter === $("sendScoped");
+  if (scoped && !$("filters").reportValidity()) return;
+  askQuestion($("question").value, scoped ? manualScope() : undefined);
 };
 $("shortcuts").onclick = event => {
   if (event.target.dataset.q) askQuestion(event.target.dataset.q);

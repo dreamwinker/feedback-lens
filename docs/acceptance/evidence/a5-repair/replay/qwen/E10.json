@@ -1,0 +1,81 @@
+{
+ "id": "E10",
+ "turns": [],
+ "requests": [
+  [
+   "POST",
+   "/topics/search",
+   200
+  ],
+  [
+   "POST",
+   "/reports",
+   400
+  ]
+ ],
+ "hits": {
+  "label_version": "fixed-v1",
+  "eligible": 24,
+  "evidence_filter_id": "19dc241e4ad07bd95f74",
+  "rows": [
+   {
+    "id": 36,
+    "external_id": "1ea6215452edf1859233",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-02T07:44:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   },
+   {
+    "id": 111,
+    "external_id": "d354170688478c3c9d48",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-08T09:31:00",
+    "text": "讲得挺好，可是播放两分钟就卡住。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   },
+   {
+    "id": 122,
+    "external_id": "58c34b7c0f0fca5df3a0",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-02T12:05:00",
+    "text": "讲得挺好，可是播放两分钟就卡住。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   },
+   {
+    "id": 124,
+    "external_id": "1ae2d4bfad2680c28c94",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T07:16:00",
+    "text": "讲得挺好，可是播放两分钟就卡住。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   },
+   {
+    "id": 135,
+    "external_id": "c68b16d1a639171eb275",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-08T17:31:00",
+    "text": "讲得挺好，可是播放两分钟就卡住。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   }
+  ],
+  "search_id": "fe43bf18cadf47ac8a66d620951632ba"
+ },
+ "code": 400,
+ "response": {
+  "detail": "请选择该次实际返回的修订，不得重复或替换"
+ },
+ "ms": 39.88,
+ "tickets": {},
+ "receipts": []
+}

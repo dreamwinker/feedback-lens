@@ -1,0 +1,92 @@
+{
+ "id": "E02",
+ "turns": [
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 11,
+    "prompt_tokens": 349,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"evidence\",\"platform\":\"all\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 452,
+    "proposal": {
+     "action": "evidence",
+     "platform": "all"
+    },
+    "action": "evidence",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "demo",
+      "label": "fixed-v1",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": true,
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "cutoff": "2026-12-19 16:18:44"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "模型建议的平台与确认条件不符，请重新指定平台。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "8a55e93a6e8940e2bb607d4661bf5972",
+    "session_id": "23bfc8d4e9fb4ab3945963ddbc381aa6",
+    "parent_id": null,
+    "question": "苹果3.1缓冲相关具体评论",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "模型建议的平台与确认条件不符，请重新指定平台。"
+      }
+     }
+    ]
+   },
+   "ms": 492.92
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/23bfc8d4e9fb4ab3945963ddbc381aa6/runs",
+   200
+  ]
+ ],
+ "ms": 493.97,
+ "tickets": {},
+ "receipts": []
+}

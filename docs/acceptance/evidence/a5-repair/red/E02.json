@@ -1,0 +1,334 @@
+[
+ {
+  "input": {
+   "question": "苹果3.1缓冲相关具体评论"
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 512,
+   "proposal": {
+    "action": "evidence",
+    "platform": "all"
+   },
+   "action": "evidence",
+   "choices": [
+    {
+     "id": 1,
+     "app": "learn",
+     "channel": "demo",
+     "label": "fixed-v1",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "platforms": [
+      "Android",
+      "iOS"
+     ],
+     "ordered": true,
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "cutoff": "2026-12-19 17:07:30"
+    }
+   ],
+   "status": "needs_input",
+   "answer": "请选择快照并确认两个版本。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+   ],
+   "run_id": "0a0e55a84bd249b5beb61e5fd311e4da",
+   "session_id": "63a3d675f63940a88130716a411e25c0",
+   "parent_id": null,
+   "question": "苹果3.1缓冲相关具体评论",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "clarification": "请选择快照并确认两个版本。"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "确认当前筛选",
+   "confirmed": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-03",
+    "end": "2026-11-06",
+    "platform": "iOS"
+   }
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 460,
+   "proposal": {
+    "action": "explain",
+    "platform": "keep"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-03",
+    "end_exclusive": "2026-11-07",
+    "filters": {
+     "channel": "demo",
+     "platform": "iOS"
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-03",
+    "end": "2026-11-06",
+    "platform": "iOS"
+   },
+   "metrics": {
+    "query_id": "ec95a93d4c84",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 43,
+      "low": 2,
+      "missing": 0,
+      "rate": 4.65
+     },
+     {
+      "version": "3.2",
+      "rated": 68,
+      "low": 15,
+      "missing": 0,
+      "rate": 22.06
+     }
+    ],
+    "delta": 17.41,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       0,
+       5
+      ],
+      "shares": [
+       0.0,
+       7.35
+      ],
+      "delta": 7.35
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       0,
+       3
+      ],
+      "shares": [
+       0.0,
+       4.41
+      ],
+      "delta": 4.41
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       0,
+       3
+      ],
+      "shares": [
+       0.0,
+       4.41
+      ],
+      "delta": 4.41
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       2.33,
+       4.41
+      ],
+      "delta": 2.09
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       1,
+       1
+      ],
+      "shares": [
+       2.33,
+       1.47
+      ],
+      "delta": -0.85
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.35,
+     "rest": 10.05
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "iOS",
+      "rates": [
+       4.65,
+       22.06
+      ],
+      "rated": [
+       43,
+       68
+      ]
+     }
+    ],
+    "complete_week": false,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 3.1 版 2/43（4.65%） 到 3.2 版 15/68（22.06%），变化 +17.41 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-03",
+    "end": "2026-11-06",
+    "platform": "iOS",
+    "end_exclusive": "2026-11-07"
+   },
+   "run_id": "ae8469add69f4d0690c3c0f5ce4d418c",
+   "session_id": "63a3d675f63940a88130716a411e25c0",
+   "parent_id": "0a0e55a84bd249b5beb61e5fd311e4da",
+   "question": "确认当前筛选",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-03",
+      "end_exclusive": "2026-11-07",
+      "filters": {
+       "channel": "demo",
+       "platform": "iOS"
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 7,
+     "summary": {
+      "query_id": "ec95a93d4c84",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 43,
+        "low": 2,
+        "missing": 0,
+        "rate": 4.65
+       },
+       {
+        "version": "3.2",
+        "rated": 68,
+        "low": 15,
+        "missing": 0,
+        "rate": 22.06
+       }
+      ],
+      "delta": 17.41
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "苹果3.1缓冲相关具体评论"
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 512,
+   "proposal": {
+    "action": "evidence",
+    "platform": "all"
+   },
+   "action": "evidence",
+   "choices": [
+    {
+     "id": 1,
+     "app": "learn",
+     "channel": "demo",
+     "label": "fixed-v1",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "platforms": [
+      "Android",
+      "iOS"
+     ],
+     "ordered": true,
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "cutoff": "2026-12-19 17:07:30"
+    }
+   ],
+   "status": "needs_input",
+   "answer": "模型建议的平台与确认条件不符，请重新指定平台。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+   ],
+   "run_id": "dbd938d516624678899679dc25e54b4d",
+   "session_id": "63a3d675f63940a88130716a411e25c0",
+   "parent_id": "ae8469add69f4d0690c3c0f5ce4d418c",
+   "question": "苹果3.1缓冲相关具体评论",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "clarification": "模型建议的平台与确认条件不符，请重新指定平台。"
+     }
+    }
+   ]
+  }
+ }
+]

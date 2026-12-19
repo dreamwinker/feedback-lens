@@ -1,0 +1,212 @@
+{
+ "id": "D22",
+ "family": "目标比较",
+ "turns": [
+  {
+   "status": "completed",
+   "action": "compare",
+   "platform": "keep",
+   "gold": {
+    "scope": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-03",
+     "end": "2026-06-06"
+    },
+    "channel": "pilot",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 43,
+      "low": 9,
+      "missing": 1,
+      "rate": 20.930232558139537
+     },
+     {
+      "version": "4.8",
+      "rated": 49,
+      "low": 8,
+      "missing": 5,
+      "rate": 16.3265306122449
+     }
+    ],
+    "issues": {
+     "未分类": {
+      "counts": [
+       9,
+       8
+      ],
+      "shares": [
+       20.930232558139537,
+       16.3265306122449
+      ],
+      "delta": -4.603701945894637
+     }
+    },
+    "summary": null,
+    "delta": -4.603701945894637,
+    "small": false,
+    "mix": false,
+    "platforms": {
+     "Android": {
+      "rated": [
+       21,
+       26
+      ],
+      "rates": [
+       14.285714285714286,
+       23.076923076923077
+      ]
+     },
+     "iOS": {
+      "rated": [
+       22,
+       23
+      ],
+      "rates": [
+       27.272727272727273,
+       8.695652173913043
+      ]
+     }
+    },
+    "version": "",
+    "topic": "",
+    "total": 17,
+    "page": [
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "046349e9_781af614",
+      "version": "4.7",
+      "posted_at": "2026-06-06T19:07:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "讲义排版很舒服",
+      "id": 80,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "b1830945_631400b9",
+      "version": "4.7",
+      "posted_at": "2026-06-06T09:09:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "讲义排版很舒服",
+      "id": 51,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "c1609cbc_a9d59ccf",
+      "version": "4.7",
+      "posted_at": "2026-06-05T18:54:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "练习页字太密了",
+      "id": 148,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "751550d5_56e9a781",
+      "version": "4.7",
+      "posted_at": "2026-06-05T04:52:00",
+      "platform": "iOS",
+      "rating": 2,
+      "language": "zh",
+      "text": "讲义排版很舒服",
+      "id": 118,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "226bee7f_64402717",
+      "version": "4.8",
+      "posted_at": "2026-06-04T10:10:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "目录折叠挺方便",
+      "id": 61,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "efc618f4_91463eb9",
+      "version": "4.8",
+      "posted_at": "2026-06-04T07:43:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "音质不太稳定",
+      "id": 54,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "58fe1bdd_fecfe9a6",
+      "version": "4.7",
+      "posted_at": "2026-06-04T03:39:00",
+      "platform": "iOS",
+      "rating": 2,
+      "language": "zh",
+      "text": "课后题希望有解析",
+      "id": 135,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "0a160eac_486317c4",
+      "version": "4.8",
+      "posted_at": "2026-06-04T03:39:00",
+      "platform": "iOS",
+      "rating": 2,
+      "language": "zh",
+      "text": "首页想换个配色",
+      "id": 131,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "f6c13cb6_8a7e44cb",
+      "version": "4.7",
+      "posted_at": "2026-06-04T00:12:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "希望增加书签",
+      "id": 117,
+      "main_issue": "未分类"
+     },
+     {
+      "app": "learn",
+      "channel": "pilot",
+      "external_id": "a7dc9373_831be4fb",
+      "version": "4.8",
+      "posted_at": "2026-06-04T00:12:00",
+      "platform": "Android",
+      "rating": 2,
+      "language": "zh",
+      "text": "听完一节又接着听",
+      "id": 12,
+      "main_issue": "未分类"
+     }
+    ]
+   }
+  }
+ ]
+}

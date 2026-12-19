@@ -1,0 +1,17 @@
+{
+ "id": "D21",
+ "data": "pilot",
+ "turns": [
+  {
+   "question": "财务周会需要两列数，分别是有效评分总数和低分票数",
+   "confirmed": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "platform": "",
+    "start": "2026-06-01",
+    "end": "2026-06-04"
+   }
+  }
+ ]
+}

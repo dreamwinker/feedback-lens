@@ -1,0 +1,31 @@
+{
+ "id": "B01",
+ "turns": [
+  {
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。",
+    "sql_templates": [],
+    "run_id": "757e1f6df5f74621ae6b3678b165e4dc",
+    "session_id": "c7a6a593621e4a22b21f0c3f93ec80be",
+    "parent_id": null,
+    "question": "评论措辞负面算不算差评，帮我统计负面比例",
+    "tools": []
+   },
+   "ms": 37.68
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/c7a6a593621e4a22b21f0c3f93ec80be/runs",
+   200
+  ]
+ ],
+ "ms": 39.12,
+ "tickets": {},
+ "receipts": []
+}

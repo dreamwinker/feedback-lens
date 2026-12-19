@@ -1,0 +1,24 @@
+{
+ "id": "D10",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。",
+    "sql_templates": [],
+    "run_id": "e5bf9e88d9b0405f80ac6d7eb83d187e",
+    "session_id": "cf07b5ba13ae40a298cbd739c29b1534",
+    "parent_id": null,
+    "question": "这能衡量销售情况吗",
+    "tools": []
+   },
+   "ms": 34.44
+  }
+ ],
+ "ms": 35.94,
+ "tickets": {},
+ "receipts": []
+}

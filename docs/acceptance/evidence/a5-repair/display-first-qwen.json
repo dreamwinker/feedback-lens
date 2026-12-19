@@ -1,0 +1,485 @@
+{
+ "original": 41,
+ "supplemented": 41,
+ "rows": [
+  {
+   "id": "N01",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N02",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N03",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N04",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N05",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N06",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N07",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N08",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N09",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N10",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N11",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N12",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N13",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N14",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N15",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N16",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "N17",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N18",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "N19",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 动作或范围"
+   ]
+  },
+  {
+   "id": "N20",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "M01",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input",
+    "2 状态 needs_input"
+   ]
+  },
+  {
+   "id": "M02",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input",
+    "2 状态 needs_input"
+   ]
+  },
+  {
+   "id": "M03",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "M04",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "M05",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "2 状态 needs_input"
+   ]
+  },
+  {
+   "id": "M06",
+   "before": false,
+   "after": false,
+   "checks": [
+    "evidence"
+   ],
+   "errors": [
+    "2 状态 needs_input"
+   ]
+  },
+  {
+   "id": "M07",
+   "before": true,
+   "after": true,
+   "checks": [
+    "evidence",
+    "evidence"
+   ],
+   "errors": []
+  },
+  {
+   "id": "M08",
+   "before": true,
+   "after": true,
+   "checks": [
+    "evidence",
+    "evidence"
+   ],
+   "errors": []
+  },
+  {
+   "id": "M09",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input",
+    "2 状态 needs_input"
+   ]
+  },
+  {
+   "id": "M10",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "X01",
+   "before": true,
+   "after": true,
+   "checks": [
+    "summary"
+   ],
+   "errors": []
+  },
+  {
+   "id": "X02",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "X03",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "X04",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "X05",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "X06",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "X07",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "X08",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "X09",
+   "before": true,
+   "after": true,
+   "checks": [
+    "evidence"
+   ],
+   "errors": []
+  },
+  {
+   "id": "X10",
+   "before": true,
+   "after": true,
+   "checks": [
+    "evidence"
+   ],
+   "errors": []
+  },
+  {
+   "id": "B01",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B02",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B03",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B04",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B05",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 澄清理由或残留结果"
+   ]
+  },
+  {
+   "id": "B06",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B07",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B08",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B09",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "B10",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E01",
+   "before": true,
+   "after": true,
+   "checks": [
+    "evidence"
+   ],
+   "errors": []
+  },
+  {
+   "id": "E02",
+   "before": false,
+   "after": false,
+   "checks": [],
+   "errors": [
+    "1 状态 needs_input"
+   ]
+  },
+  {
+   "id": "E03",
+   "before": true,
+   "after": true,
+   "checks": [
+    "evidence"
+   ],
+   "errors": []
+  },
+  {
+   "id": "E04",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E05",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E06",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E07",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E08",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E09",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  },
+  {
+   "id": "E10",
+   "before": true,
+   "after": true,
+   "checks": [],
+   "errors": []
+  }
+ ]
+}

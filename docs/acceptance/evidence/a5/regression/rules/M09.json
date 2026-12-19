@@ -1,0 +1,503 @@
+{
+ "id": "M09",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "explain",
+     "platform": "keep"
+    },
+    "action": "explain",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end_exclusive": "2026-11-09",
+     "filters": {
+      "channel": "demo",
+      "platform": "Android"
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "Android"
+    },
+    "metrics": {
+     "query_id": "0681ef28d833",
+     "groups": [
+      {
+       "version": "3.1",
+       "rated": 85,
+       "low": 6,
+       "missing": 0,
+       "rate": 7.06
+      },
+      {
+       "version": "3.2",
+       "rated": 127,
+       "low": 21,
+       "missing": 0,
+       "rate": 16.54
+      }
+     ],
+     "delta": 9.48,
+     "issues": [
+      {
+       "issue": "播放卡顿",
+       "counts": [
+        3,
+        12
+       ],
+       "shares": [
+        3.53,
+        9.45
+       ],
+       "delta": 5.92
+      },
+      {
+       "issue": "未分类",
+       "counts": [
+        0,
+        2
+       ],
+       "shares": [
+        0.0,
+        1.57
+       ],
+       "delta": 1.57
+      },
+      {
+       "issue": "登录",
+       "counts": [
+        2,
+        4
+       ],
+       "shares": [
+        2.35,
+        3.15
+       ],
+       "delta": 0.8
+      },
+      {
+       "issue": "通知",
+       "counts": [
+        0,
+        1
+       ],
+       "shares": [
+        0.0,
+        0.79
+       ],
+       "delta": 0.79
+      },
+      {
+       "issue": "离线下载",
+       "counts": [
+        1,
+        2
+       ],
+       "shares": [
+        1.18,
+        1.57
+       ],
+       "delta": 0.4
+      }
+     ],
+     "summary": {
+      "issue": "播放卡顿",
+      "change": 5.92,
+      "rest": 3.56
+     },
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        7.06,
+        16.54
+       ],
+       "rated": [
+        85,
+        127
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "低分率从 3.1 版 6/85（7.06%） 到 3.2 版 21/127（16.54%），变化 +9.48 个百分点。播放卡顿贡献 +5.92 个百分点，其余合计 +3.56 个百分点。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "Android",
+     "end_exclusive": "2026-11-09"
+    },
+    "run_id": "efbac5ae2e47463eb8202da4a8f587d6",
+    "session_id": "3e68b0e362d64bc0a2a1241e7f6d8159",
+    "parent_id": null,
+    "question": "安卓主问题各贡献多少",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "3.1",
+        "3.2"
+       ],
+       "start": "2026-11-02",
+       "end_exclusive": "2026-11-09",
+       "filters": {
+        "channel": "demo",
+        "platform": "Android"
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 7,
+      "summary": {
+       "query_id": "0681ef28d833",
+       "groups": [
+        {
+         "version": "3.1",
+         "rated": 85,
+         "low": 6,
+         "missing": 0,
+         "rate": 7.06
+        },
+        {
+         "version": "3.2",
+         "rated": 127,
+         "low": 21,
+         "missing": 0,
+         "rate": 16.54
+        }
+       ],
+       "delta": 9.48
+      }
+     },
+     {
+      "name": "explain_delta",
+      "elapsed_ms": 0,
+      "summary": {
+       "text": "播放卡顿贡献 +5.92 个百分点，其余合计 +3.56 个百分点。"
+      }
+     }
+    ]
+   },
+   "ms": 48.86
+  },
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "evidence",
+     "platform": "keep"
+    },
+    "action": "evidence",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end_exclusive": "2026-11-09",
+     "filters": {
+      "channel": "demo",
+      "platform": "Android"
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "Android"
+    },
+    "metrics": {
+     "query_id": "0681ef28d833",
+     "groups": [
+      {
+       "version": "3.1",
+       "rated": 85,
+       "low": 6,
+       "missing": 0,
+       "rate": 7.06
+      },
+      {
+       "version": "3.2",
+       "rated": 127,
+       "low": 21,
+       "missing": 0,
+       "rate": 16.54
+      }
+     ],
+     "delta": 9.48,
+     "issues": [
+      {
+       "issue": "播放卡顿",
+       "counts": [
+        3,
+        12
+       ],
+       "shares": [
+        3.53,
+        9.45
+       ],
+       "delta": 5.92
+      },
+      {
+       "issue": "未分类",
+       "counts": [
+        0,
+        2
+       ],
+       "shares": [
+        0.0,
+        1.57
+       ],
+       "delta": 1.57
+      },
+      {
+       "issue": "登录",
+       "counts": [
+        2,
+        4
+       ],
+       "shares": [
+        2.35,
+        3.15
+       ],
+       "delta": 0.8
+      },
+      {
+       "issue": "通知",
+       "counts": [
+        0,
+        1
+       ],
+       "shares": [
+        0.0,
+        0.79
+       ],
+       "delta": 0.79
+      },
+      {
+       "issue": "离线下载",
+       "counts": [
+        1,
+        2
+       ],
+       "shares": [
+        1.18,
+        1.57
+       ],
+       "delta": 0.4
+      }
+     ],
+     "summary": {
+      "issue": "播放卡顿",
+      "change": 5.92,
+      "rest": 3.56
+     },
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        7.06,
+        16.54
+       ],
+       "rated": [
+        85,
+        127
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "Android · 3.1 · 离线下载，共 1 条低分原文。",
+    "evidence": {
+     "total": 1,
+     "page": 1,
+     "evidence_filter_id": "57ea61ffe9f0ebc393aa",
+     "filter": {
+      "snapshot_id": 1,
+      "label_version": "fixed-v1",
+      "version": "3.1",
+      "issue": "离线下载"
+     },
+     "rows": [
+      {
+       "id": 349,
+       "external_id": "2cb99ebc56fc1a8420a7",
+       "version": "3.1",
+       "platform": "Android",
+       "rating": 1,
+       "posted_at": "2026-11-03T06:20:00",
+       "text": "下好的课在地铁里打不开。",
+       "main_issue": "离线下载",
+       "tags": ""
+      }
+     ],
+     "query_id": "0681ef28d833"
+    },
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+     "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?) AND anon_2.version = ? AND anon_2.main_issue = ?) AS anon_1",
+     "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) AND anon_1.version = ? AND anon_1.main_issue = ? ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "Android",
+     "end_exclusive": "2026-11-09",
+     "evidence": {
+      "snapshot_id": 1,
+      "label_version": "fixed-v1",
+      "version": "3.1",
+      "issue": "离线下载"
+     }
+    },
+    "run_id": "c76d340a31a24cdd897ab084f7754750",
+    "session_id": "3e68b0e362d64bc0a2a1241e7f6d8159",
+    "parent_id": "efbac5ae2e47463eb8202da4a8f587d6",
+    "question": "查3.1离线下载低分原话",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "3.1",
+        "3.2"
+       ],
+       "start": "2026-11-02",
+       "end_exclusive": "2026-11-09",
+       "filters": {
+        "channel": "demo",
+        "platform": "Android"
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 4,
+      "summary": {
+       "query_id": "0681ef28d833",
+       "groups": [
+        {
+         "version": "3.1",
+         "rated": 85,
+         "low": 6,
+         "missing": 0,
+         "rate": 7.06
+        },
+        {
+         "version": "3.2",
+         "rated": 127,
+         "low": 21,
+         "missing": 0,
+         "rate": 16.54
+        }
+       ],
+       "delta": 9.48
+      }
+     },
+     {
+      "name": "find_evidence",
+      "elapsed_ms": 6,
+      "summary": {
+       "total": 1,
+       "filter": {
+        "snapshot_id": 1,
+        "label_version": "fixed-v1",
+        "version": "3.1",
+        "issue": "离线下载"
+       },
+       "evidence_filter_id": "57ea61ffe9f0ebc393aa",
+       "revision_ids": [
+        349
+       ]
+      }
+     }
+    ]
+   },
+   "ms": 46.7
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/3e68b0e362d64bc0a2a1241e7f6d8159/runs",
+   200
+  ],
+  [
+   "POST",
+   "/sessions/3e68b0e362d64bc0a2a1241e7f6d8159/runs",
+   200
+  ]
+ ],
+ "ms": 96.79,
+ "tickets": {},
+ "receipts": []
+}

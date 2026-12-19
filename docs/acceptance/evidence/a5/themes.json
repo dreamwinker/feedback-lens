@@ -1,0 +1,2011 @@
+{
+ "classes": {
+  "keyword": {
+   "classes": {
+    "登录": {
+     "support": 15,
+     "predicted": 12,
+     "f1": 0.8888888888888888
+    },
+    "播放卡顿": {
+     "support": 15,
+     "predicted": 9,
+     "f1": 0.75
+    },
+    "离线下载": {
+     "support": 15,
+     "predicted": 14,
+     "f1": 0.896551724137931
+    },
+    "课程退款": {
+     "support": 15,
+     "predicted": 12,
+     "f1": 0.8888888888888888
+    },
+    "通知": {
+     "support": 15,
+     "predicted": 15,
+     "f1": 1.0
+    },
+    "未分类": {
+     "support": 25,
+     "predicted": 38,
+     "f1": 0.7619047619047619
+    }
+   },
+   "matrix": {
+    "登录": {
+     "登录": 12,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 3
+    },
+    "播放卡顿": {
+     "登录": 0,
+     "播放卡顿": 9,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 6
+    },
+    "离线下载": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 13,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 2
+    },
+    "课程退款": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 12,
+     "通知": 0,
+     "未分类": 3
+    },
+    "通知": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 15,
+     "未分类": 0
+    },
+    "未分类": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 1,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 24
+    }
+   },
+   "errors": [
+    {
+     "id": "2d080e74561c22a0",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "43290fde49469e92",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "a3b5292f8bf49a22",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "446c5c7b58c9e1e1",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "af60772037080ff8",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "66f334ff607b7225",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "c0519bf2316739a2",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "afb9b77028d1de54",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "4ce6623e0ec7e130",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "0aa5358d8bbf2334",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "5a6a949e4bdd3bf3",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "53cf09714773e830",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "bd0cfc88103617d8",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "f48b8521b550f345",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    }
+   ],
+   "macro_f1": 0.8643723773034118,
+   "unknown_rate": 0.38
+  },
+  "tfidf": {
+   "classes": {
+    "登录": {
+     "support": 15,
+     "predicted": 6,
+     "f1": 0.47619047619047616
+    },
+    "播放卡顿": {
+     "support": 15,
+     "predicted": 4,
+     "f1": 0.3157894736842105
+    },
+    "离线下载": {
+     "support": 15,
+     "predicted": 5,
+     "f1": 0.5
+    },
+    "课程退款": {
+     "support": 15,
+     "predicted": 6,
+     "f1": 0.38095238095238093
+    },
+    "通知": {
+     "support": 15,
+     "predicted": 5,
+     "f1": 0.5
+    },
+    "未分类": {
+     "support": 25,
+     "predicted": 74,
+     "f1": 0.48484848484848486
+    }
+   },
+   "matrix": {
+    "登录": {
+     "登录": 5,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 10
+    },
+    "播放卡顿": {
+     "登录": 0,
+     "播放卡顿": 3,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 12
+    },
+    "离线下载": {
+     "登录": 1,
+     "播放卡顿": 0,
+     "离线下载": 5,
+     "课程退款": 1,
+     "通知": 0,
+     "未分类": 8
+    },
+    "课程退款": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 4,
+     "通知": 0,
+     "未分类": 11
+    },
+    "通知": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 1,
+     "通知": 5,
+     "未分类": 9
+    },
+    "未分类": {
+     "登录": 0,
+     "播放卡顿": 1,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 24
+    }
+   },
+   "errors": [
+    {
+     "id": "2aabbcb43e10259b",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "2d080e74561c22a0",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "43290fde49469e92",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "1bc4ae164cc34687",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "29a5a8b042e6867a",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "a3b5292f8bf49a22",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "561c0755991a0e8c",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "7ddcfc028ac4fc45",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "ccae91db808a2855",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "1089ff2ced1a3617",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "2a36aeaf2e72052b",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "446c5c7b58c9e1e1",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "8289099c336273cc",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "af60772037080ff8",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "66f334ff607b7225",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "00a3eb93111d321b",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "c0519bf2316739a2",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "463ccf8f8d1b3934",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "fa6ce2eeb661a392",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "a56b0ab050e42056",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "afb9b77028d1de54",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "7674c6d5856bcc15",
+     "expected": "播放卡顿",
+     "predicted": "未分类"
+    },
+    {
+     "id": "30730cf41686aaad",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "d0d74502cf6783d6",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "80923be399f78200",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "0aa5358d8bbf2334",
+     "expected": "离线下载",
+     "predicted": "登录"
+    },
+    {
+     "id": "e0530fa195e88a07",
+     "expected": "离线下载",
+     "predicted": "课程退款"
+    },
+    {
+     "id": "ab6dd653566ff2d2",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "6c460431d744741c",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "ea7a5f33beb751c5",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "53cf09714773e830",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "09aa0e13edc39794",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "9d1be3730f39a79a",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "288e893808ec6c72",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "321306a733b20f99",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "455a574d21d5f177",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "bbb0166d525e1b80",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "b06247951805d21d",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "bd0cfc88103617d8",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "51ec05bd90d6709d",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "3778a4bb569b5344",
+     "expected": "课程退款",
+     "predicted": "未分类"
+    },
+    {
+     "id": "f5341844040dccf2",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "cbcf355b8c6aba70",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "f00d0f272edea185",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "0797090c1b580270",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "16dcd8e22c71b0e4",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "3a2da1d04bb83c72",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "ffccb7e013f911de",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "fa31bf1c5538720c",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "2ce3fa28f18c388a",
+     "expected": "通知",
+     "predicted": "课程退款"
+    },
+    {
+     "id": "5d7ea2e843c8cbbb",
+     "expected": "通知",
+     "predicted": "未分类"
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "expected": "未分类",
+     "predicted": "播放卡顿"
+    }
+   ],
+   "macro_f1": 0.4429634692792587,
+   "unknown_rate": 0.74
+  },
+  "vector": {
+   "classes": {
+    "登录": {
+     "support": 15,
+     "predicted": 14,
+     "f1": 0.896551724137931
+    },
+    "播放卡顿": {
+     "support": 15,
+     "predicted": 19,
+     "f1": 0.8235294117647058
+    },
+    "离线下载": {
+     "support": 15,
+     "predicted": 20,
+     "f1": 0.6285714285714286
+    },
+    "课程退款": {
+     "support": 15,
+     "predicted": 15,
+     "f1": 1.0
+    },
+    "通知": {
+     "support": 15,
+     "predicted": 15,
+     "f1": 1.0
+    },
+    "未分类": {
+     "support": 25,
+     "predicted": 17,
+     "f1": 0.6666666666666666
+    }
+   },
+   "matrix": {
+    "登录": {
+     "登录": 13,
+     "播放卡顿": 0,
+     "离线下载": 1,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 1
+    },
+    "播放卡顿": {
+     "登录": 0,
+     "播放卡顿": 14,
+     "离线下载": 1,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 0
+    },
+    "离线下载": {
+     "登录": 1,
+     "播放卡顿": 1,
+     "离线下载": 11,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 2
+    },
+    "课程退款": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 15,
+     "通知": 0,
+     "未分类": 0
+    },
+    "通知": {
+     "登录": 0,
+     "播放卡顿": 0,
+     "离线下载": 0,
+     "课程退款": 0,
+     "通知": 15,
+     "未分类": 0
+    },
+    "未分类": {
+     "登录": 0,
+     "播放卡顿": 4,
+     "离线下载": 7,
+     "课程退款": 0,
+     "通知": 0,
+     "未分类": 14
+    }
+   },
+   "errors": [
+    {
+     "id": "2d080e74561c22a0",
+     "expected": "登录",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "43290fde49469e92",
+     "expected": "登录",
+     "predicted": "未分类"
+    },
+    {
+     "id": "afb9b77028d1de54",
+     "expected": "播放卡顿",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "80923be399f78200",
+     "expected": "离线下载",
+     "predicted": "登录"
+    },
+    {
+     "id": "ab6dd653566ff2d2",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "6c460431d744741c",
+     "expected": "离线下载",
+     "predicted": "播放卡顿"
+    },
+    {
+     "id": "ea7a5f33beb751c5",
+     "expected": "离线下载",
+     "predicted": "未分类"
+    },
+    {
+     "id": "2fd53223e1490fc5",
+     "expected": "未分类",
+     "predicted": "播放卡顿"
+    },
+    {
+     "id": "23e40e133c58c292",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "fb002c816bc564be",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "4c582fdc34605198",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "a9eda2b9b5dc3720",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "68e19f1d4bea8cf1",
+     "expected": "未分类",
+     "predicted": "播放卡顿"
+    },
+    {
+     "id": "5aa501398568c739",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "54a39e5a75699dd2",
+     "expected": "未分类",
+     "predicted": "播放卡顿"
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "expected": "未分类",
+     "predicted": "播放卡顿"
+    },
+    {
+     "id": "ee477c448d4cfb2d",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    },
+    {
+     "id": "f48b8521b550f345",
+     "expected": "未分类",
+     "predicted": "离线下载"
+    }
+   ],
+   "macro_f1": 0.8358865385234553,
+   "unknown_rate": 0.17
+  }
+ },
+ "clusters": {
+  "tfidf-tfidf": {
+   "hidden_support": 10,
+   "unknown_pool": 74,
+   "groups": 16,
+   "noise": [
+    "09aa0e13edc39794",
+    "1089ff2ced1a3617",
+    "16dcd8e22c71b0e4",
+    "1bc4ae164cc34687",
+    "23e40e133c58c292",
+    "30730cf41686aaad",
+    "321306a733b20f99",
+    "3778a4bb569b5344",
+    "3a2da1d04bb83c72",
+    "446c5c7b58c9e1e1",
+    "45b6b98d418bdd77",
+    "4c582fdc34605198",
+    "53cf09714773e830",
+    "54a39e5a75699dd2",
+    "561c0755991a0e8c",
+    "5805549f29e64e8a",
+    "5aa501398568c739",
+    "66f334ff607b7225",
+    "68e19f1d4bea8cf1",
+    "6c460431d744741c",
+    "7674c6d5856bcc15",
+    "80923be399f78200",
+    "8289099c336273cc",
+    "a56b0ab050e42056",
+    "a9eda2b9b5dc3720",
+    "ab6dd653566ff2d2",
+    "af60772037080ff8",
+    "afb9b77028d1de54",
+    "b31cf79f09fe98d3",
+    "bd0cfc88103617d8",
+    "cbcf355b8c6aba70",
+    "ccae91db808a2855",
+    "d0d74502cf6783d6",
+    "ea7a5f33beb751c5",
+    "ee477c448d4cfb2d",
+    "f00d0f272edea185",
+    "f48b8521b550f345",
+    "f8255e95f6811c2d",
+    "fa31bf1c5538720c",
+    "fb002c816bc564be"
+   ],
+   "hit": [
+    "0e844e14c276a280",
+    "662d21995c6b0d05"
+   ],
+   "wrong_merge": [],
+   "missed": [
+    "23e40e133c58c292",
+    "2fd53223e1490fc5",
+    "4c582fdc34605198",
+    "5aa501398568c739",
+    "68e19f1d4bea8cf1",
+    "81738ccd16aad683",
+    "a9eda2b9b5dc3720",
+    "fb002c816bc564be"
+   ],
+   "lost_before_clustering": [],
+   "pairs": {
+    "tp": 19,
+    "fp": 1,
+    "fn": 302,
+    "tn": 2379
+   }
+  },
+  "tfidf-vector": {
+   "hidden_support": 10,
+   "unknown_pool": 74,
+   "groups": 19,
+   "noise": [
+    "5805549f29e64e8a",
+    "dbab69e23f67503a"
+   ],
+   "hit": [
+    "23e40e133c58c292",
+    "4c582fdc34605198",
+    "5aa501398568c739"
+   ],
+   "wrong_merge": [
+    "5d7ea2e843c8cbbb",
+    "ee477c448d4cfb2d",
+    "fa31bf1c5538720c"
+   ],
+   "missed": [
+    "0e844e14c276a280",
+    "2fd53223e1490fc5",
+    "662d21995c6b0d05",
+    "68e19f1d4bea8cf1",
+    "81738ccd16aad683",
+    "a9eda2b9b5dc3720",
+    "fb002c816bc564be"
+   ],
+   "lost_before_clustering": [],
+   "pairs": {
+    "tp": 61,
+    "fp": 54,
+    "fn": 260,
+    "tn": 2326
+   }
+  },
+  "vector-vector": {
+   "hidden_support": 10,
+   "unknown_pool": 17,
+   "groups": 6,
+   "noise": [
+    "5805549f29e64e8a"
+   ],
+   "hit": [
+    "662d21995c6b0d05",
+    "81738ccd16aad683"
+   ],
+   "wrong_merge": [],
+   "missed": [
+    "0e844e14c276a280",
+    "23e40e133c58c292",
+    "2fd53223e1490fc5",
+    "4c582fdc34605198",
+    "5aa501398568c739",
+    "68e19f1d4bea8cf1",
+    "a9eda2b9b5dc3720",
+    "fb002c816bc564be"
+   ],
+   "lost_before_clustering": [
+    "23e40e133c58c292",
+    "2fd53223e1490fc5",
+    "4c582fdc34605198",
+    "5aa501398568c739",
+    "68e19f1d4bea8cf1",
+    "a9eda2b9b5dc3720",
+    "fb002c816bc564be"
+   ],
+   "pairs": {
+    "tp": 14,
+    "fp": 3,
+    "fn": 21,
+    "tn": 98
+   }
+  },
+  "all-tfidf": {
+   "hidden_support": 10,
+   "unknown_pool": 100,
+   "groups": 20,
+   "noise": [
+    "09aa0e13edc39794",
+    "0aa5358d8bbf2334",
+    "1089ff2ced1a3617",
+    "16dcd8e22c71b0e4",
+    "1bc4ae164cc34687",
+    "23e40e133c58c292",
+    "2aabbcb43e10259b",
+    "2ce3fa28f18c388a",
+    "30730cf41686aaad",
+    "321306a733b20f99",
+    "3778a4bb569b5344",
+    "3a2da1d04bb83c72",
+    "3ca0312e88cfa888",
+    "45b6b98d418bdd77",
+    "45cf4bb06764f9bf",
+    "49e0590aa49b2410",
+    "4c582fdc34605198",
+    "4ce5f7633cffc210",
+    "4ce6623e0ec7e130",
+    "53cf09714773e830",
+    "54a39e5a75699dd2",
+    "561c0755991a0e8c",
+    "5805549f29e64e8a",
+    "5a6a949e4bdd3bf3",
+    "5aa501398568c739",
+    "5d7ea2e843c8cbbb",
+    "60962f7f82c268be",
+    "66f334ff607b7225",
+    "68e19f1d4bea8cf1",
+    "6c460431d744741c",
+    "7674c6d5856bcc15",
+    "80923be399f78200",
+    "8289099c336273cc",
+    "a56b0ab050e42056",
+    "a9eda2b9b5dc3720",
+    "ab6dd653566ff2d2",
+    "ace22898d842a200",
+    "ace4b6c2898dd1ee",
+    "af1e41d806ad4d27",
+    "af60772037080ff8",
+    "afb9b77028d1de54",
+    "b31cf79f09fe98d3",
+    "bd0cfc88103617d8",
+    "c68604b2e934472d",
+    "cbcf355b8c6aba70",
+    "ccae91db808a2855",
+    "d0d74502cf6783d6",
+    "df2e063421a26968",
+    "dfed2842332351b2",
+    "ea7a5f33beb751c5",
+    "ee477c448d4cfb2d",
+    "f00d0f272edea185",
+    "f48b8521b550f345",
+    "f7b2c9e169392bbd",
+    "f8255e95f6811c2d",
+    "fa31bf1c5538720c",
+    "fb002c816bc564be",
+    "fc9a140fc4733635"
+   ],
+   "hit": [
+    "0e844e14c276a280",
+    "662d21995c6b0d05"
+   ],
+   "wrong_merge": [],
+   "missed": [
+    "23e40e133c58c292",
+    "2fd53223e1490fc5",
+    "4c582fdc34605198",
+    "5aa501398568c739",
+    "68e19f1d4bea8cf1",
+    "81738ccd16aad683",
+    "a9eda2b9b5dc3720",
+    "fb002c816bc564be"
+   ],
+   "lost_before_clustering": [],
+   "pairs": {
+    "tp": 22,
+    "fp": 2,
+    "fn": 603,
+    "tn": 4323
+   }
+  },
+  "all-vector": {
+   "hidden_support": 10,
+   "unknown_pool": 100,
+   "groups": 22,
+   "noise": [
+    "b4f490d64f36acc3",
+    "dbab69e23f67503a",
+    "e27b14f23aa96361"
+   ],
+   "hit": [
+    "0e844e14c276a280",
+    "fb002c816bc564be"
+   ],
+   "wrong_merge": [
+    "6a66cdef9a89a6a6",
+    "89ca3c82fe208b76"
+   ],
+   "missed": [
+    "23e40e133c58c292",
+    "2fd53223e1490fc5",
+    "4c582fdc34605198",
+    "5aa501398568c739",
+    "662d21995c6b0d05",
+    "68e19f1d4bea8cf1",
+    "81738ccd16aad683",
+    "a9eda2b9b5dc3720"
+   ],
+   "lost_before_clustering": [],
+   "pairs": {
+    "tp": 119,
+    "fp": 79,
+    "fn": 506,
+    "tn": 4246
+   }
+  }
+ },
+ "search": {
+  "keyword": {
+   "recall_at_5": 0.49,
+   "n": 20,
+   "empty_correct": 0,
+   "negative_n": 0,
+   "queries": [
+    {
+     "query": "扫码授权后进不去",
+     "recall": 0.4,
+     "missed": [
+      "2d080e74561c22a0",
+      "43290fde49469e92",
+      "9a241afb966b6166"
+     ],
+     "outside_qrels": [
+      "561c0755991a0e8c",
+      "80923be399f78200",
+      "b3f8d27c22a82c80"
+     ]
+    },
+    {
+     "query": "换机后要求旧设备验证",
+     "recall": 0.2,
+     "missed": [
+      "29a5a8b042e6867a",
+      "561c0755991a0e8c",
+      "7ddcfc028ac4fc45",
+      "ccae91db808a2855"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "重设密码不生效",
+     "recall": 0.8,
+     "missed": [
+      "c68604b2e934472d"
+     ],
+     "outside_qrels": [
+      "ccae91db808a2855"
+     ]
+    },
+    {
+     "query": "直播晚高峰卡顿",
+     "recall": 0.8,
+     "missed": [
+      "66f334ff607b7225"
+     ],
+     "outside_qrels": [
+      "f00d0f272edea185"
+     ]
+    },
+    {
+     "query": "投屏以后停住",
+     "recall": 0.4,
+     "missed": [
+      "463ccf8f8d1b3934",
+      "e27b14f23aa96361",
+      "fa6ce2eeb661a392"
+     ],
+     "outside_qrels": [
+      "49e0590aa49b2410",
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "拖动进度条卡死",
+     "recall": 0.4,
+     "missed": [
+      "7674c6d5856bcc15",
+      "ace4b6c2898dd1ee",
+      "afb9b77028d1de54"
+     ],
+     "outside_qrels": [
+      "2fd53223e1490fc5",
+      "68e19f1d4bea8cf1",
+      "f7b2c9e169392bbd"
+     ]
+    },
+    {
+     "query": "锁屏下载中断",
+     "recall": 0.4,
+     "missed": [
+      "60962f7f82c268be",
+      "b31cf79f09fe98d3",
+      "c8505964dab88bcc"
+     ],
+     "outside_qrels": [
+      "80923be399f78200",
+      "ab6dd653566ff2d2",
+      "ea7a5f33beb751c5"
+     ]
+    },
+    {
+     "query": "缓存过期太快",
+     "recall": 0.4,
+     "missed": [
+      "0aa5358d8bbf2334",
+      "80923be399f78200",
+      "fc9a140fc4733635"
+     ],
+     "outside_qrels": [
+      "43290fde49469e92",
+      "6c460431d744741c",
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "无法选择存储卡",
+     "recall": 0.2,
+     "missed": [
+      "ab6dd653566ff2d2",
+      "caae0d2c5ed818c6",
+      "e0530fa195e88a07",
+      "ea7a5f33beb751c5"
+     ],
+     "outside_qrels": [
+      "7ddcfc028ac4fc45"
+     ]
+    },
+    {
+     "query": "重复付款退回差额",
+     "recall": 0.6,
+     "missed": [
+      "45cf4bb06764f9bf",
+      "5a6a949e4bdd3bf3"
+     ],
+     "outside_qrels": [
+      "68e19f1d4bea8cf1",
+      "b06247951805d21d"
+     ]
+    },
+    {
+     "query": "退课扣手续费",
+     "recall": 0.4,
+     "missed": [
+      "321306a733b20f99",
+      "9d1be3730f39a79a",
+      "bbb0166d525e1b80"
+     ],
+     "outside_qrels": [
+      "af1e41d806ad4d27",
+      "bd0cfc88103617d8"
+     ]
+    },
+    {
+     "query": "原支付渠道已注销",
+     "recall": 0.8,
+     "missed": [
+      "3ca0312e88cfa888"
+     ],
+     "outside_qrels": [
+      "ace22898d842a200"
+     ]
+    },
+    {
+     "query": "预约开课提醒迟到",
+     "recall": 0.6,
+     "missed": [
+      "cbcf355b8c6aba70",
+      "f00d0f272edea185"
+     ],
+     "outside_qrels": [
+      "2ce3fa28f18c388a",
+      "321306a733b20f99"
+     ]
+    },
+    {
+     "query": "营销消息关不掉",
+     "recall": 0.4,
+     "missed": [
+      "16dcd8e22c71b0e4",
+      "3a2da1d04bb83c72",
+      "dfed2842332351b2"
+     ],
+     "outside_qrels": [
+      "0797090c1b580270",
+      "5d7ea2e843c8cbbb"
+     ]
+    },
+    {
+     "query": "作业变更没提醒",
+     "recall": 0.6,
+     "missed": [
+      "5d7ea2e843c8cbbb",
+      "fa31bf1c5538720c"
+     ],
+     "outside_qrels": [
+      "bbb0166d525e1b80",
+      "f00d0f272edea185"
+     ]
+    },
+    {
+     "query": "跨端进度不一致",
+     "recall": 0.2,
+     "missed": [
+      "0e844e14c276a280",
+      "23e40e133c58c292",
+      "662d21995c6b0d05",
+      "81738ccd16aad683"
+     ],
+     "outside_qrels": [
+      "4ce6623e0ec7e130",
+      "68e19f1d4bea8cf1",
+      "f7b2c9e169392bbd"
+     ]
+    },
+    {
+     "query": "完课状态回退",
+     "recall": 0.0,
+     "missed": [
+      "4c582fdc34605198",
+      "5aa501398568c739",
+      "68e19f1d4bea8cf1",
+      "a9eda2b9b5dc3720",
+      "fb002c816bc564be"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "双语字幕重叠",
+     "recall": 0.6,
+     "missed": [
+      "90a697164e84f156",
+      "b4f490d64f36acc3"
+     ],
+     "outside_qrels": [
+      "4ce5f7633cffc210",
+      "54a39e5a75699dd2"
+     ]
+    },
+    {
+     "query": "字幕时间偏移",
+     "recall": 0.6,
+     "missed": [
+      "5805549f29e64e8a",
+      "f8255e95f6811c2d"
+     ],
+     "outside_qrels": [
+      "0844ee6aaf5da2fd",
+      "90a697164e84f156"
+     ]
+    },
+    {
+     "query": "笔记导出缺图",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    }
+   ]
+  },
+  "tfidf": {
+   "recall_at_5": 0.44,
+   "n": 20,
+   "empty_correct": 0,
+   "negative_n": 0,
+   "queries": [
+    {
+     "query": "扫码授权后进不去",
+     "recall": 0.2,
+     "missed": [
+      "1bc4ae164cc34687",
+      "2d080e74561c22a0",
+      "43290fde49469e92",
+      "9a241afb966b6166"
+     ],
+     "outside_qrels": [
+      "80923be399f78200",
+      "b3f8d27c22a82c80"
+     ]
+    },
+    {
+     "query": "换机后要求旧设备验证",
+     "recall": 0.4,
+     "missed": [
+      "29a5a8b042e6867a",
+      "561c0755991a0e8c",
+      "ccae91db808a2855"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "重设密码不生效",
+     "recall": 0.6,
+     "missed": [
+      "b3f8d27c22a82c80",
+      "c68604b2e934472d"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "直播晚高峰卡顿",
+     "recall": 0.4,
+     "missed": [
+      "2a36aeaf2e72052b",
+      "66f334ff607b7225",
+      "af60772037080ff8"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "投屏以后停住",
+     "recall": 0.4,
+     "missed": [
+      "463ccf8f8d1b3934",
+      "e27b14f23aa96361",
+      "fa6ce2eeb661a392"
+     ],
+     "outside_qrels": [
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "拖动进度条卡死",
+     "recall": 0.4,
+     "missed": [
+      "7674c6d5856bcc15",
+      "ace4b6c2898dd1ee",
+      "afb9b77028d1de54"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "锁屏下载中断",
+     "recall": 0.4,
+     "missed": [
+      "30730cf41686aaad",
+      "60962f7f82c268be",
+      "b31cf79f09fe98d3"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "缓存过期太快",
+     "recall": 0.2,
+     "missed": [
+      "0aa5358d8bbf2334",
+      "80923be399f78200",
+      "d0d74502cf6783d6",
+      "fc9a140fc4733635"
+     ],
+     "outside_qrels": [
+      "43290fde49469e92"
+     ]
+    },
+    {
+     "query": "无法选择存储卡",
+     "recall": 0.2,
+     "missed": [
+      "ab6dd653566ff2d2",
+      "caae0d2c5ed818c6",
+      "e0530fa195e88a07",
+      "ea7a5f33beb751c5"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "重复付款退回差额",
+     "recall": 0.4,
+     "missed": [
+      "09aa0e13edc39794",
+      "45cf4bb06764f9bf",
+      "5a6a949e4bdd3bf3"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "退课扣手续费",
+     "recall": 0.4,
+     "missed": [
+      "321306a733b20f99",
+      "9d1be3730f39a79a",
+      "bbb0166d525e1b80"
+     ],
+     "outside_qrels": [
+      "af1e41d806ad4d27"
+     ]
+    },
+    {
+     "query": "原支付渠道已注销",
+     "recall": 0.4,
+     "missed": [
+      "3ca0312e88cfa888",
+      "51ec05bd90d6709d",
+      "bd0cfc88103617d8"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "预约开课提醒迟到",
+     "recall": 0.6,
+     "missed": [
+      "49e0590aa49b2410",
+      "f00d0f272edea185"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "营销消息关不掉",
+     "recall": 0.4,
+     "missed": [
+      "16dcd8e22c71b0e4",
+      "3a2da1d04bb83c72",
+      "dfed2842332351b2"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "作业变更没提醒",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "跨端进度不一致",
+     "recall": 0.0,
+     "missed": [
+      "0e844e14c276a280",
+      "23e40e133c58c292",
+      "2fd53223e1490fc5",
+      "662d21995c6b0d05",
+      "81738ccd16aad683"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "完课状态回退",
+     "recall": 0.0,
+     "missed": [
+      "4c582fdc34605198",
+      "5aa501398568c739",
+      "68e19f1d4bea8cf1",
+      "a9eda2b9b5dc3720",
+      "fb002c816bc564be"
+     ],
+     "outside_qrels": []
+    },
+    {
+     "query": "双语字幕重叠",
+     "recall": 0.8,
+     "missed": [
+      "b4f490d64f36acc3"
+     ],
+     "outside_qrels": [
+      "45b6b98d418bdd77"
+     ]
+    },
+    {
+     "query": "字幕时间偏移",
+     "recall": 0.6,
+     "missed": [
+      "5805549f29e64e8a",
+      "f8255e95f6811c2d"
+     ],
+     "outside_qrels": [
+      "90a697164e84f156",
+      "b4f490d64f36acc3"
+     ]
+    },
+    {
+     "query": "笔记导出缺图",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    }
+   ]
+  },
+  "vector": {
+   "recall_at_5": 0.71,
+   "n": 20,
+   "empty_correct": 0,
+   "negative_n": 0,
+   "queries": [
+    {
+     "query": "扫码授权后进不去",
+     "recall": 0.8,
+     "missed": [
+      "2d080e74561c22a0"
+     ],
+     "outside_qrels": [
+      "561c0755991a0e8c"
+     ]
+    },
+    {
+     "query": "换机后要求旧设备验证",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "重设密码不生效",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "直播晚高峰卡顿",
+     "recall": 0.8,
+     "missed": [
+      "66f334ff607b7225"
+     ],
+     "outside_qrels": [
+      "f00d0f272edea185"
+     ]
+    },
+    {
+     "query": "投屏以后停住",
+     "recall": 0.6,
+     "missed": [
+      "463ccf8f8d1b3934",
+      "e27b14f23aa96361"
+     ],
+     "outside_qrels": [
+      "afb9b77028d1de54",
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "拖动进度条卡死",
+     "recall": 0.4,
+     "missed": [
+      "7674c6d5856bcc15",
+      "ace4b6c2898dd1ee",
+      "afb9b77028d1de54"
+     ],
+     "outside_qrels": [
+      "00a3eb93111d321b",
+      "3ca0312e88cfa888",
+      "f7b2c9e169392bbd"
+     ]
+    },
+    {
+     "query": "锁屏下载中断",
+     "recall": 0.8,
+     "missed": [
+      "60962f7f82c268be"
+     ],
+     "outside_qrels": [
+      "80923be399f78200"
+     ]
+    },
+    {
+     "query": "缓存过期太快",
+     "recall": 0.2,
+     "missed": [
+      "0aa5358d8bbf2334",
+      "80923be399f78200",
+      "ab0295e90e487527",
+      "fc9a140fc4733635"
+     ],
+     "outside_qrels": [
+      "43290fde49469e92",
+      "ace4b6c2898dd1ee",
+      "afb9b77028d1de54",
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "无法选择存储卡",
+     "recall": 0.8,
+     "missed": [
+      "ab6dd653566ff2d2"
+     ],
+     "outside_qrels": [
+      "3ca0312e88cfa888"
+     ]
+    },
+    {
+     "query": "重复付款退回差额",
+     "recall": 0.8,
+     "missed": [
+      "45cf4bb06764f9bf"
+     ],
+     "outside_qrels": [
+      "b06247951805d21d"
+     ]
+    },
+    {
+     "query": "退课扣手续费",
+     "recall": 0.6,
+     "missed": [
+      "9d1be3730f39a79a",
+      "bbb0166d525e1b80"
+     ],
+     "outside_qrels": [
+      "5a6a949e4bdd3bf3",
+      "bd0cfc88103617d8"
+     ]
+    },
+    {
+     "query": "原支付渠道已注销",
+     "recall": 0.8,
+     "missed": [
+      "bd0cfc88103617d8"
+     ],
+     "outside_qrels": [
+      "16dcd8e22c71b0e4"
+     ]
+    },
+    {
+     "query": "预约开课提醒迟到",
+     "recall": 0.6,
+     "missed": [
+      "cbcf355b8c6aba70",
+      "f00d0f272edea185"
+     ],
+     "outside_qrels": [
+      "ab0295e90e487527",
+      "b31cf79f09fe98d3"
+     ]
+    },
+    {
+     "query": "营销消息关不掉",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "作业变更没提醒",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "跨端进度不一致",
+     "recall": 0.2,
+     "missed": [
+      "0e844e14c276a280",
+      "23e40e133c58c292",
+      "662d21995c6b0d05",
+      "81738ccd16aad683"
+     ],
+     "outside_qrels": [
+      "4ce6623e0ec7e130",
+      "ace4b6c2898dd1ee",
+      "b3f8d27c22a82c80",
+      "f7b2c9e169392bbd"
+     ]
+    },
+    {
+     "query": "完课状态回退",
+     "recall": 0.2,
+     "missed": [
+      "4c582fdc34605198",
+      "5aa501398568c739",
+      "a9eda2b9b5dc3720",
+      "fb002c816bc564be"
+     ],
+     "outside_qrels": [
+      "455a574d21d5f177",
+      "ab0295e90e487527",
+      "b31cf79f09fe98d3",
+      "f5341844040dccf2"
+     ]
+    },
+    {
+     "query": "双语字幕重叠",
+     "recall": 0.8,
+     "missed": [
+      "b4f490d64f36acc3"
+     ],
+     "outside_qrels": [
+      "45b6b98d418bdd77"
+     ]
+    },
+    {
+     "query": "字幕时间偏移",
+     "recall": 0.8,
+     "missed": [
+      "5805549f29e64e8a"
+     ],
+     "outside_qrels": [
+      "b6746360c5aa3288"
+     ]
+    },
+    {
+     "query": "笔记导出缺图",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    }
+   ]
+  },
+  "hybrid": {
+   "recall_at_5": 0.71,
+   "n": 20,
+   "empty_correct": 0,
+   "negative_n": 0,
+   "queries": [
+    {
+     "query": "扫码授权后进不去",
+     "recall": 0.6,
+     "missed": [
+      "2d080e74561c22a0",
+      "43290fde49469e92"
+     ],
+     "outside_qrels": [
+      "561c0755991a0e8c",
+      "b3f8d27c22a82c80"
+     ]
+    },
+    {
+     "query": "换机后要求旧设备验证",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "重设密码不生效",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "直播晚高峰卡顿",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "投屏以后停住",
+     "recall": 0.6,
+     "missed": [
+      "463ccf8f8d1b3934",
+      "e27b14f23aa96361"
+     ],
+     "outside_qrels": [
+      "afb9b77028d1de54",
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "拖动进度条卡死",
+     "recall": 0.4,
+     "missed": [
+      "7674c6d5856bcc15",
+      "ace4b6c2898dd1ee",
+      "afb9b77028d1de54"
+     ],
+     "outside_qrels": [
+      "2fd53223e1490fc5",
+      "3ca0312e88cfa888",
+      "f7b2c9e169392bbd"
+     ]
+    },
+    {
+     "query": "锁屏下载中断",
+     "recall": 0.8,
+     "missed": [
+      "60962f7f82c268be"
+     ],
+     "outside_qrels": [
+      "80923be399f78200"
+     ]
+    },
+    {
+     "query": "缓存过期太快",
+     "recall": 0.4,
+     "missed": [
+      "0aa5358d8bbf2334",
+      "80923be399f78200",
+      "fc9a140fc4733635"
+     ],
+     "outside_qrels": [
+      "43290fde49469e92",
+      "ace4b6c2898dd1ee",
+      "c8505964dab88bcc"
+     ]
+    },
+    {
+     "query": "无法选择存储卡",
+     "recall": 0.6,
+     "missed": [
+      "ab6dd653566ff2d2",
+      "caae0d2c5ed818c6"
+     ],
+     "outside_qrels": [
+      "3ca0312e88cfa888",
+      "7ddcfc028ac4fc45"
+     ]
+    },
+    {
+     "query": "重复付款退回差额",
+     "recall": 0.8,
+     "missed": [
+      "45cf4bb06764f9bf"
+     ],
+     "outside_qrels": [
+      "b06247951805d21d"
+     ]
+    },
+    {
+     "query": "退课扣手续费",
+     "recall": 0.6,
+     "missed": [
+      "9d1be3730f39a79a",
+      "bbb0166d525e1b80"
+     ],
+     "outside_qrels": [
+      "5a6a949e4bdd3bf3",
+      "bd0cfc88103617d8"
+     ]
+    },
+    {
+     "query": "原支付渠道已注销",
+     "recall": 0.8,
+     "missed": [
+      "bd0cfc88103617d8"
+     ],
+     "outside_qrels": [
+      "ace22898d842a200"
+     ]
+    },
+    {
+     "query": "预约开课提醒迟到",
+     "recall": 0.8,
+     "missed": [
+      "f00d0f272edea185"
+     ],
+     "outside_qrels": [
+      "ab0295e90e487527"
+     ]
+    },
+    {
+     "query": "营销消息关不掉",
+     "recall": 0.8,
+     "missed": [
+      "16dcd8e22c71b0e4"
+     ],
+     "outside_qrels": [
+      "60962f7f82c268be"
+     ]
+    },
+    {
+     "query": "作业变更没提醒",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    },
+    {
+     "query": "跨端进度不一致",
+     "recall": 0.2,
+     "missed": [
+      "0e844e14c276a280",
+      "23e40e133c58c292",
+      "662d21995c6b0d05",
+      "81738ccd16aad683"
+     ],
+     "outside_qrels": [
+      "4ce6623e0ec7e130",
+      "ace4b6c2898dd1ee",
+      "b3f8d27c22a82c80",
+      "f7b2c9e169392bbd"
+     ]
+    },
+    {
+     "query": "完课状态回退",
+     "recall": 0.2,
+     "missed": [
+      "4c582fdc34605198",
+      "5aa501398568c739",
+      "a9eda2b9b5dc3720",
+      "fb002c816bc564be"
+     ],
+     "outside_qrels": [
+      "455a574d21d5f177",
+      "ab0295e90e487527",
+      "b31cf79f09fe98d3",
+      "f5341844040dccf2"
+     ]
+    },
+    {
+     "query": "双语字幕重叠",
+     "recall": 0.8,
+     "missed": [
+      "b4f490d64f36acc3"
+     ],
+     "outside_qrels": [
+      "45b6b98d418bdd77"
+     ]
+    },
+    {
+     "query": "字幕时间偏移",
+     "recall": 0.8,
+     "missed": [
+      "5805549f29e64e8a"
+     ],
+     "outside_qrels": [
+      "90a697164e84f156"
+     ]
+    },
+    {
+     "query": "笔记导出缺图",
+     "recall": 1.0,
+     "missed": [],
+     "outside_qrels": []
+    }
+   ]
+  }
+ },
+ "support": [
+  {
+   "query": "扫码授权后进不去",
+   "claim": "至少有评论反映扫码授权后进不去",
+   "text": "扫码登录授权完又回到了二维码",
+   "in_group": true,
+   "id": "2aabbcb43e10259b"
+  },
+  {
+   "query": "换机后要求旧设备验证",
+   "claim": "至少有评论反映换机后要求旧设备验证",
+   "text": "换设备后验证身份只能找原手机",
+   "in_group": true,
+   "id": "a3b5292f8bf49a22"
+  },
+  {
+   "query": "重设密码不生效",
+   "claim": "至少有评论反映重设密码不生效",
+   "text": "新密码不认反而原来的可以登录",
+   "in_group": true,
+   "id": "1089ff2ced1a3617"
+  },
+  {
+   "query": "直播晚高峰卡顿",
+   "claim": "至少有评论反映直播晚高峰卡顿",
+   "text": "晚上直播高峰老师讲半句要缓冲半分钟",
+   "in_group": true,
+   "id": "8289099c336273cc"
+  },
+  {
+   "query": "投屏以后停住",
+   "claim": "至少有评论反映投屏以后停住",
+   "text": "投屏以后声音正常图像不动",
+   "in_group": true,
+   "id": "c0519bf2316739a2"
+  },
+  {
+   "query": "拖动进度条卡死",
+   "claim": "至少有评论反映拖动进度条卡死",
+   "text": "拖动后播放卡死得重开",
+   "in_group": true,
+   "id": "a56b0ab050e42056"
+  },
+  {
+   "query": "锁屏下载中断",
+   "claim": "至少有评论反映锁屏下载中断",
+   "text": "下载到一半锁屏回来发现进度没动",
+   "in_group": true,
+   "id": "f7b2c9e169392bbd"
+  },
+  {
+   "query": "缓存过期太快",
+   "claim": "至少有评论反映缓存过期太快",
+   "text": "缓存有效期只有一天出门很不方便",
+   "in_group": true,
+   "id": "d0d74502cf6783d6"
+  },
+  {
+   "query": "无法选择存储卡",
+   "claim": "至少有评论反映无法选择存储卡",
+   "text": "设置明明选了存储卡缓存还在机身",
+   "in_group": true,
+   "id": "6c460431d744741c"
+  },
+  {
+   "query": "重复付款退回差额",
+   "claim": "至少有评论反映重复付款退回差额",
+   "text": "重复支付申请退款只处理了一半",
+   "in_group": true,
+   "id": "ace22898d842a200"
+  },
+  {
+   "query": "退课扣手续费",
+   "claim": "至少有评论反映退课扣手续费",
+   "text": "退课页面突然多了一笔手续费用",
+   "in_group": true,
+   "id": "455a574d21d5f177"
+  },
+  {
+   "query": "原支付渠道已注销",
+   "claim": "至少有评论反映原支付渠道已注销",
+   "text": "旧钱包已注销没法接收退钱",
+   "in_group": true,
+   "id": "3778a4bb569b5344"
+  },
+  {
+   "query": "预约开课提醒迟到",
+   "claim": "至少有评论反映预约开课提醒迟到",
+   "text": "预约了开课到下课才有消息",
+   "in_group": true,
+   "id": "0797090c1b580270"
+  },
+  {
+   "query": "营销消息关不掉",
+   "claim": "至少有评论反映营销消息关不掉",
+   "text": "已经退订怎么还发续费营销消息",
+   "in_group": true,
+   "id": "af1e41d806ad4d27"
+  },
+  {
+   "query": "作业变更没提醒",
+   "claim": "至少有评论反映作业变更没提醒",
+   "text": "练习要求变更怎么没收到提醒",
+   "in_group": true,
+   "id": "2ce3fa28f18c388a"
+  },
+  {
+   "query": "跨端进度不一致",
+   "claim": "至少有评论反映跨端进度不一致",
+   "text": "下载到一半锁屏回来发现进度没动",
+   "in_group": false,
+   "id": "f7b2c9e169392bbd"
+  },
+  {
+   "query": "完课状态回退",
+   "claim": "至少有评论反映完课状态回退",
+   "text": "结课后学习进度退回百分之十",
+   "in_group": true,
+   "id": "68e19f1d4bea8cf1"
+  },
+  {
+   "query": "双语字幕重叠",
+   "claim": "至少有评论反映双语字幕重叠",
+   "text": "双语文本上下两排重合",
+   "in_group": true,
+   "id": "f115d448b6a97773"
+  },
+  {
+   "query": "字幕时间偏移",
+   "claim": "至少有评论反映字幕时间偏移",
+   "text": "字幕轴整体慢了两句",
+   "in_group": true,
+   "id": "45b6b98d418bdd77"
+  },
+  {
+   "query": "笔记导出缺图",
+   "claim": "至少有评论反映笔记导出缺图",
+   "text": "导出的笔记只有文字没有插图",
+   "in_group": true,
+   "id": "89ca3c82fe208b76"
+  }
+ ]
+}

@@ -1,0 +1,3196 @@
+{
+ "model": "Xenova/multilingual-e5-small@761b726d-int8",
+ "thresholds": {
+  "classify": {
+   "tfidf": 0.15,
+   "vector": 0.9
+  },
+  "cluster": {
+   "tfidf": 0.14,
+   "vector": 0.88
+  },
+  "rank": {
+   "keyword": 0.14,
+   "tfidf": 0.12,
+   "vector": 0.87,
+   "hybrid": 0.32
+  }
+ },
+ "classification": {
+  "keyword": {
+   "1bc4ae164cc34687": "登录",
+   "0844ee6aaf5da2fd": "通知",
+   "e0530fa195e88a07": "离线下载",
+   "2aabbcb43e10259b": "登录",
+   "ab6dd653566ff2d2": "离线下载",
+   "6200216163ddf3a6": "登录",
+   "6a66cdef9a89a6a6": "未分类",
+   "caae0d2c5ed818c6": "离线下载",
+   "6c460431d744741c": "离线下载",
+   "8289099c336273cc": "播放卡顿",
+   "ace4b6c2898dd1ee": "播放卡顿",
+   "b06247951805d21d": "课程退款",
+   "463ccf8f8d1b3934": "播放卡顿",
+   "321306a733b20f99": "课程退款",
+   "0e844e14c276a280": "未分类",
+   "23e40e133c58c292": "未分类",
+   "2ce3fa28f18c388a": "通知",
+   "ffccb7e013f911de": "通知",
+   "2a36aeaf2e72052b": "播放卡顿",
+   "4ce6623e0ec7e130": "未分类",
+   "4ce5f7633cffc210": "未分类",
+   "bd0cfc88103617d8": "未分类",
+   "a56b0ab050e42056": "播放卡顿",
+   "fb002c816bc564be": "未分类",
+   "3ca0312e88cfa888": "课程退款",
+   "53cf09714773e830": "未分类",
+   "2fd53223e1490fc5": "未分类",
+   "f115d448b6a97773": "未分类",
+   "49e0590aa49b2410": "通知",
+   "f00d0f272edea185": "通知",
+   "b3f8d27c22a82c80": "登录",
+   "ab0295e90e487527": "离线下载",
+   "54a39e5a75699dd2": "未分类",
+   "dfed2842332351b2": "通知",
+   "b31cf79f09fe98d3": "未分类",
+   "22b8438d8c85453e": "未分类",
+   "446c5c7b58c9e1e1": "未分类",
+   "3a2da1d04bb83c72": "通知",
+   "bbb0166d525e1b80": "课程退款",
+   "ccae91db808a2855": "登录",
+   "d0df076af698314f": "登录",
+   "30730cf41686aaad": "离线下载",
+   "561c0755991a0e8c": "登录",
+   "16dcd8e22c71b0e4": "通知",
+   "af60772037080ff8": "未分类",
+   "ee477c448d4cfb2d": "未分类",
+   "66f334ff607b7225": "未分类",
+   "dbab69e23f67503a": "未分类",
+   "51ec05bd90d6709d": "课程退款",
+   "ea7a5f33beb751c5": "离线下载",
+   "a9eda2b9b5dc3720": "未分类",
+   "09aa0e13edc39794": "课程退款",
+   "c68604b2e934472d": "登录",
+   "c0519bf2316739a2": "未分类",
+   "45b6b98d418bdd77": "未分类",
+   "5a6a949e4bdd3bf3": "未分类",
+   "7ddcfc028ac4fc45": "登录",
+   "80923be399f78200": "离线下载",
+   "3778a4bb569b5344": "课程退款",
+   "9a241afb966b6166": "登录",
+   "1089ff2ced1a3617": "登录",
+   "81738ccd16aad683": "未分类",
+   "89ca3c82fe208b76": "未分类",
+   "0aa5358d8bbf2334": "未分类",
+   "a3b5292f8bf49a22": "未分类",
+   "4c582fdc34605198": "未分类",
+   "60962f7f82c268be": "离线下载",
+   "fa6ce2eeb661a392": "播放卡顿",
+   "7674c6d5856bcc15": "播放卡顿",
+   "43290fde49469e92": "未分类",
+   "fc9a140fc4733635": "离线下载",
+   "288e893808ec6c72": "课程退款",
+   "5805549f29e64e8a": "未分类",
+   "29a5a8b042e6867a": "登录",
+   "f7b2c9e169392bbd": "离线下载",
+   "90a697164e84f156": "未分类",
+   "afb9b77028d1de54": "未分类",
+   "c8505964dab88bcc": "离线下载",
+   "0797090c1b580270": "通知",
+   "f8255e95f6811c2d": "未分类",
+   "b6746360c5aa3288": "未分类",
+   "5aa501398568c739": "未分类",
+   "ace22898d842a200": "课程退款",
+   "cbcf355b8c6aba70": "通知",
+   "9d1be3730f39a79a": "课程退款",
+   "68e19f1d4bea8cf1": "未分类",
+   "455a574d21d5f177": "课程退款",
+   "2d080e74561c22a0": "未分类",
+   "df2e063421a26968": "通知",
+   "662d21995c6b0d05": "未分类",
+   "5d7ea2e843c8cbbb": "通知",
+   "fa31bf1c5538720c": "通知",
+   "e27b14f23aa96361": "播放卡顿",
+   "f5341844040dccf2": "通知",
+   "00a3eb93111d321b": "播放卡顿",
+   "45cf4bb06764f9bf": "课程退款",
+   "af1e41d806ad4d27": "通知",
+   "d0d74502cf6783d6": "离线下载",
+   "f48b8521b550f345": "离线下载",
+   "b4f490d64f36acc3": "未分类"
+  },
+  "tfidf": {
+   "1bc4ae164cc34687": "未分类",
+   "0844ee6aaf5da2fd": "通知",
+   "e0530fa195e88a07": "课程退款",
+   "2aabbcb43e10259b": "未分类",
+   "ab6dd653566ff2d2": "未分类",
+   "6200216163ddf3a6": "登录",
+   "6a66cdef9a89a6a6": "未分类",
+   "caae0d2c5ed818c6": "离线下载",
+   "6c460431d744741c": "未分类",
+   "8289099c336273cc": "未分类",
+   "ace4b6c2898dd1ee": "播放卡顿",
+   "b06247951805d21d": "未分类",
+   "463ccf8f8d1b3934": "未分类",
+   "321306a733b20f99": "未分类",
+   "0e844e14c276a280": "未分类",
+   "23e40e133c58c292": "未分类",
+   "2ce3fa28f18c388a": "课程退款",
+   "ffccb7e013f911de": "未分类",
+   "2a36aeaf2e72052b": "未分类",
+   "4ce6623e0ec7e130": "播放卡顿",
+   "4ce5f7633cffc210": "播放卡顿",
+   "bd0cfc88103617d8": "未分类",
+   "a56b0ab050e42056": "未分类",
+   "fb002c816bc564be": "未分类",
+   "3ca0312e88cfa888": "课程退款",
+   "53cf09714773e830": "未分类",
+   "2fd53223e1490fc5": "未分类",
+   "f115d448b6a97773": "未分类",
+   "49e0590aa49b2410": "通知",
+   "f00d0f272edea185": "未分类",
+   "b3f8d27c22a82c80": "登录",
+   "ab0295e90e487527": "离线下载",
+   "54a39e5a75699dd2": "未分类",
+   "dfed2842332351b2": "通知",
+   "b31cf79f09fe98d3": "未分类",
+   "22b8438d8c85453e": "未分类",
+   "446c5c7b58c9e1e1": "未分类",
+   "3a2da1d04bb83c72": "未分类",
+   "bbb0166d525e1b80": "未分类",
+   "ccae91db808a2855": "未分类",
+   "d0df076af698314f": "登录",
+   "30730cf41686aaad": "未分类",
+   "561c0755991a0e8c": "未分类",
+   "16dcd8e22c71b0e4": "未分类",
+   "af60772037080ff8": "未分类",
+   "ee477c448d4cfb2d": "未分类",
+   "66f334ff607b7225": "未分类",
+   "dbab69e23f67503a": "未分类",
+   "51ec05bd90d6709d": "未分类",
+   "ea7a5f33beb751c5": "未分类",
+   "a9eda2b9b5dc3720": "未分类",
+   "09aa0e13edc39794": "未分类",
+   "c68604b2e934472d": "登录",
+   "c0519bf2316739a2": "未分类",
+   "45b6b98d418bdd77": "未分类",
+   "5a6a949e4bdd3bf3": "课程退款",
+   "7ddcfc028ac4fc45": "未分类",
+   "80923be399f78200": "未分类",
+   "3778a4bb569b5344": "未分类",
+   "9a241afb966b6166": "登录",
+   "1089ff2ced1a3617": "未分类",
+   "81738ccd16aad683": "未分类",
+   "89ca3c82fe208b76": "未分类",
+   "0aa5358d8bbf2334": "登录",
+   "a3b5292f8bf49a22": "未分类",
+   "4c582fdc34605198": "未分类",
+   "60962f7f82c268be": "离线下载",
+   "fa6ce2eeb661a392": "未分类",
+   "7674c6d5856bcc15": "未分类",
+   "43290fde49469e92": "未分类",
+   "fc9a140fc4733635": "离线下载",
+   "288e893808ec6c72": "未分类",
+   "5805549f29e64e8a": "未分类",
+   "29a5a8b042e6867a": "未分类",
+   "f7b2c9e169392bbd": "离线下载",
+   "90a697164e84f156": "未分类",
+   "afb9b77028d1de54": "未分类",
+   "c8505964dab88bcc": "未分类",
+   "0797090c1b580270": "未分类",
+   "f8255e95f6811c2d": "未分类",
+   "b6746360c5aa3288": "未分类",
+   "5aa501398568c739": "未分类",
+   "ace22898d842a200": "课程退款",
+   "cbcf355b8c6aba70": "未分类",
+   "9d1be3730f39a79a": "未分类",
+   "68e19f1d4bea8cf1": "未分类",
+   "455a574d21d5f177": "未分类",
+   "2d080e74561c22a0": "未分类",
+   "df2e063421a26968": "通知",
+   "662d21995c6b0d05": "未分类",
+   "5d7ea2e843c8cbbb": "未分类",
+   "fa31bf1c5538720c": "未分类",
+   "e27b14f23aa96361": "播放卡顿",
+   "f5341844040dccf2": "未分类",
+   "00a3eb93111d321b": "未分类",
+   "45cf4bb06764f9bf": "课程退款",
+   "af1e41d806ad4d27": "通知",
+   "d0d74502cf6783d6": "未分类",
+   "f48b8521b550f345": "未分类",
+   "b4f490d64f36acc3": "未分类"
+  },
+  "vector": {
+   "1bc4ae164cc34687": "登录",
+   "0844ee6aaf5da2fd": "通知",
+   "e0530fa195e88a07": "离线下载",
+   "2aabbcb43e10259b": "登录",
+   "ab6dd653566ff2d2": "未分类",
+   "6200216163ddf3a6": "登录",
+   "6a66cdef9a89a6a6": "未分类",
+   "caae0d2c5ed818c6": "离线下载",
+   "6c460431d744741c": "播放卡顿",
+   "8289099c336273cc": "播放卡顿",
+   "ace4b6c2898dd1ee": "播放卡顿",
+   "b06247951805d21d": "课程退款",
+   "463ccf8f8d1b3934": "播放卡顿",
+   "321306a733b20f99": "课程退款",
+   "0e844e14c276a280": "未分类",
+   "23e40e133c58c292": "离线下载",
+   "2ce3fa28f18c388a": "通知",
+   "ffccb7e013f911de": "通知",
+   "2a36aeaf2e72052b": "播放卡顿",
+   "4ce6623e0ec7e130": "播放卡顿",
+   "4ce5f7633cffc210": "播放卡顿",
+   "bd0cfc88103617d8": "课程退款",
+   "a56b0ab050e42056": "播放卡顿",
+   "fb002c816bc564be": "离线下载",
+   "3ca0312e88cfa888": "课程退款",
+   "53cf09714773e830": "课程退款",
+   "2fd53223e1490fc5": "播放卡顿",
+   "f115d448b6a97773": "未分类",
+   "49e0590aa49b2410": "通知",
+   "f00d0f272edea185": "通知",
+   "b3f8d27c22a82c80": "登录",
+   "ab0295e90e487527": "离线下载",
+   "54a39e5a75699dd2": "播放卡顿",
+   "dfed2842332351b2": "通知",
+   "b31cf79f09fe98d3": "离线下载",
+   "22b8438d8c85453e": "未分类",
+   "446c5c7b58c9e1e1": "播放卡顿",
+   "3a2da1d04bb83c72": "通知",
+   "bbb0166d525e1b80": "课程退款",
+   "ccae91db808a2855": "登录",
+   "d0df076af698314f": "登录",
+   "30730cf41686aaad": "离线下载",
+   "561c0755991a0e8c": "登录",
+   "16dcd8e22c71b0e4": "通知",
+   "af60772037080ff8": "播放卡顿",
+   "ee477c448d4cfb2d": "离线下载",
+   "66f334ff607b7225": "播放卡顿",
+   "dbab69e23f67503a": "未分类",
+   "51ec05bd90d6709d": "课程退款",
+   "ea7a5f33beb751c5": "未分类",
+   "a9eda2b9b5dc3720": "离线下载",
+   "09aa0e13edc39794": "课程退款",
+   "c68604b2e934472d": "登录",
+   "c0519bf2316739a2": "播放卡顿",
+   "45b6b98d418bdd77": "未分类",
+   "5a6a949e4bdd3bf3": "课程退款",
+   "7ddcfc028ac4fc45": "登录",
+   "80923be399f78200": "登录",
+   "3778a4bb569b5344": "课程退款",
+   "9a241afb966b6166": "登录",
+   "1089ff2ced1a3617": "登录",
+   "81738ccd16aad683": "未分类",
+   "89ca3c82fe208b76": "未分类",
+   "0aa5358d8bbf2334": "离线下载",
+   "a3b5292f8bf49a22": "登录",
+   "4c582fdc34605198": "离线下载",
+   "60962f7f82c268be": "离线下载",
+   "fa6ce2eeb661a392": "播放卡顿",
+   "7674c6d5856bcc15": "播放卡顿",
+   "43290fde49469e92": "未分类",
+   "fc9a140fc4733635": "离线下载",
+   "288e893808ec6c72": "课程退款",
+   "5805549f29e64e8a": "未分类",
+   "29a5a8b042e6867a": "登录",
+   "f7b2c9e169392bbd": "离线下载",
+   "90a697164e84f156": "未分类",
+   "afb9b77028d1de54": "离线下载",
+   "c8505964dab88bcc": "离线下载",
+   "0797090c1b580270": "通知",
+   "f8255e95f6811c2d": "未分类",
+   "b6746360c5aa3288": "未分类",
+   "5aa501398568c739": "离线下载",
+   "ace22898d842a200": "课程退款",
+   "cbcf355b8c6aba70": "通知",
+   "9d1be3730f39a79a": "课程退款",
+   "68e19f1d4bea8cf1": "播放卡顿",
+   "455a574d21d5f177": "课程退款",
+   "2d080e74561c22a0": "离线下载",
+   "df2e063421a26968": "通知",
+   "662d21995c6b0d05": "未分类",
+   "5d7ea2e843c8cbbb": "通知",
+   "fa31bf1c5538720c": "通知",
+   "e27b14f23aa96361": "播放卡顿",
+   "f5341844040dccf2": "通知",
+   "00a3eb93111d321b": "播放卡顿",
+   "45cf4bb06764f9bf": "课程退款",
+   "af1e41d806ad4d27": "通知",
+   "d0d74502cf6783d6": "离线下载",
+   "f48b8521b550f345": "离线下载",
+   "b4f490d64f36acc3": "未分类"
+  }
+ },
+ "clustering": {
+  "tfidf-tfidf": {
+   "ids": [
+    "1bc4ae164cc34687",
+    "2aabbcb43e10259b",
+    "ab6dd653566ff2d2",
+    "6a66cdef9a89a6a6",
+    "6c460431d744741c",
+    "8289099c336273cc",
+    "b06247951805d21d",
+    "463ccf8f8d1b3934",
+    "321306a733b20f99",
+    "0e844e14c276a280",
+    "23e40e133c58c292",
+    "ffccb7e013f911de",
+    "2a36aeaf2e72052b",
+    "bd0cfc88103617d8",
+    "a56b0ab050e42056",
+    "fb002c816bc564be",
+    "53cf09714773e830",
+    "2fd53223e1490fc5",
+    "f115d448b6a97773",
+    "f00d0f272edea185",
+    "54a39e5a75699dd2",
+    "b31cf79f09fe98d3",
+    "22b8438d8c85453e",
+    "446c5c7b58c9e1e1",
+    "3a2da1d04bb83c72",
+    "bbb0166d525e1b80",
+    "ccae91db808a2855",
+    "30730cf41686aaad",
+    "561c0755991a0e8c",
+    "16dcd8e22c71b0e4",
+    "af60772037080ff8",
+    "ee477c448d4cfb2d",
+    "66f334ff607b7225",
+    "dbab69e23f67503a",
+    "51ec05bd90d6709d",
+    "ea7a5f33beb751c5",
+    "a9eda2b9b5dc3720",
+    "09aa0e13edc39794",
+    "c0519bf2316739a2",
+    "45b6b98d418bdd77",
+    "7ddcfc028ac4fc45",
+    "80923be399f78200",
+    "3778a4bb569b5344",
+    "1089ff2ced1a3617",
+    "81738ccd16aad683",
+    "89ca3c82fe208b76",
+    "a3b5292f8bf49a22",
+    "4c582fdc34605198",
+    "fa6ce2eeb661a392",
+    "7674c6d5856bcc15",
+    "43290fde49469e92",
+    "288e893808ec6c72",
+    "5805549f29e64e8a",
+    "29a5a8b042e6867a",
+    "90a697164e84f156",
+    "afb9b77028d1de54",
+    "c8505964dab88bcc",
+    "0797090c1b580270",
+    "f8255e95f6811c2d",
+    "b6746360c5aa3288",
+    "5aa501398568c739",
+    "cbcf355b8c6aba70",
+    "9d1be3730f39a79a",
+    "68e19f1d4bea8cf1",
+    "455a574d21d5f177",
+    "2d080e74561c22a0",
+    "662d21995c6b0d05",
+    "5d7ea2e843c8cbbb",
+    "fa31bf1c5538720c",
+    "f5341844040dccf2",
+    "00a3eb93111d321b",
+    "d0d74502cf6783d6",
+    "f48b8521b550f345",
+    "b4f490d64f36acc3"
+   ],
+   "groups": [
+    {
+     "members": [
+      59,
+      54,
+      73
+     ],
+     "representative": 73,
+     "nearest_other": 39,
+     "similarity": 0.12814
+    },
+    {
+     "members": [
+      50,
+      1
+     ],
+     "representative": 50,
+     "nearest_other": 11,
+     "similarity": 0.07243
+    },
+    {
+     "members": [
+      11,
+      67
+     ],
+     "representative": 67,
+     "nearest_other": 68,
+     "similarity": 0.13075
+    },
+    {
+     "members": [
+      40,
+      46
+     ],
+     "representative": 40,
+     "nearest_other": 43,
+     "similarity": 0.08312
+    },
+    {
+     "members": [
+      6,
+      34
+     ],
+     "representative": 6,
+     "nearest_other": 42,
+     "similarity": 0.11624
+    },
+    {
+     "members": [
+      18,
+      22
+     ],
+     "representative": 18,
+     "nearest_other": 59,
+     "similarity": 0.06266
+    },
+    {
+     "members": [
+      51,
+      64
+     ],
+     "representative": 51,
+     "nearest_other": 19,
+     "similarity": 0.09996
+    },
+    {
+     "members": [
+      7,
+      70
+     ],
+     "representative": 7,
+     "nearest_other": 48,
+     "similarity": 0.1256
+    },
+    {
+     "members": [
+      45,
+      3,
+      33
+     ],
+     "representative": 3,
+     "nearest_other": 72,
+     "similarity": 0.12841
+    },
+    {
+     "members": [
+      9,
+      66
+     ],
+     "representative": 66,
+     "nearest_other": 48,
+     "similarity": 0.14491
+    },
+    {
+     "members": [
+      65,
+      53
+     ],
+     "representative": 65,
+     "nearest_other": 10,
+     "similarity": 0.12074
+    },
+    {
+     "members": [
+      48,
+      12
+     ],
+     "representative": 12,
+     "nearest_other": 49,
+     "similarity": 0.12376
+    },
+    {
+     "members": [
+      38,
+      56
+     ],
+     "representative": 56,
+     "nearest_other": 27,
+     "similarity": 0.0711
+    },
+    {
+     "members": [
+      17,
+      44
+     ],
+     "representative": 17,
+     "nearest_other": 63,
+     "similarity": 0.26094
+    },
+    {
+     "members": [
+      69,
+      57
+     ],
+     "representative": 69,
+     "nearest_other": 61,
+     "similarity": 0.11159
+    },
+    {
+     "members": [
+      62,
+      25
+     ],
+     "representative": 62,
+     "nearest_other": 8,
+     "similarity": 0.09099
+    }
+   ],
+   "noise": [
+    2,
+    35,
+    72,
+    16,
+    31,
+    29,
+    10,
+    20,
+    39,
+    15,
+    55,
+    27,
+    19,
+    14,
+    24,
+    13,
+    43,
+    26,
+    42,
+    60,
+    47,
+    41,
+    5,
+    32,
+    23,
+    8,
+    21,
+    0,
+    30,
+    36,
+    63,
+    71,
+    68,
+    49,
+    52,
+    4,
+    28,
+    58,
+    37,
+    61
+   ],
+   "threshold": 0.14
+  },
+  "tfidf-vector": {
+   "ids": [
+    "1bc4ae164cc34687",
+    "2aabbcb43e10259b",
+    "ab6dd653566ff2d2",
+    "6a66cdef9a89a6a6",
+    "6c460431d744741c",
+    "8289099c336273cc",
+    "b06247951805d21d",
+    "463ccf8f8d1b3934",
+    "321306a733b20f99",
+    "0e844e14c276a280",
+    "23e40e133c58c292",
+    "ffccb7e013f911de",
+    "2a36aeaf2e72052b",
+    "bd0cfc88103617d8",
+    "a56b0ab050e42056",
+    "fb002c816bc564be",
+    "53cf09714773e830",
+    "2fd53223e1490fc5",
+    "f115d448b6a97773",
+    "f00d0f272edea185",
+    "54a39e5a75699dd2",
+    "b31cf79f09fe98d3",
+    "22b8438d8c85453e",
+    "446c5c7b58c9e1e1",
+    "3a2da1d04bb83c72",
+    "bbb0166d525e1b80",
+    "ccae91db808a2855",
+    "30730cf41686aaad",
+    "561c0755991a0e8c",
+    "16dcd8e22c71b0e4",
+    "af60772037080ff8",
+    "ee477c448d4cfb2d",
+    "66f334ff607b7225",
+    "dbab69e23f67503a",
+    "51ec05bd90d6709d",
+    "ea7a5f33beb751c5",
+    "a9eda2b9b5dc3720",
+    "09aa0e13edc39794",
+    "c0519bf2316739a2",
+    "45b6b98d418bdd77",
+    "7ddcfc028ac4fc45",
+    "80923be399f78200",
+    "3778a4bb569b5344",
+    "1089ff2ced1a3617",
+    "81738ccd16aad683",
+    "89ca3c82fe208b76",
+    "a3b5292f8bf49a22",
+    "4c582fdc34605198",
+    "fa6ce2eeb661a392",
+    "7674c6d5856bcc15",
+    "43290fde49469e92",
+    "288e893808ec6c72",
+    "5805549f29e64e8a",
+    "29a5a8b042e6867a",
+    "90a697164e84f156",
+    "afb9b77028d1de54",
+    "c8505964dab88bcc",
+    "0797090c1b580270",
+    "f8255e95f6811c2d",
+    "b6746360c5aa3288",
+    "5aa501398568c739",
+    "cbcf355b8c6aba70",
+    "9d1be3730f39a79a",
+    "68e19f1d4bea8cf1",
+    "455a574d21d5f177",
+    "2d080e74561c22a0",
+    "662d21995c6b0d05",
+    "5d7ea2e843c8cbbb",
+    "fa31bf1c5538720c",
+    "f5341844040dccf2",
+    "00a3eb93111d321b",
+    "d0d74502cf6783d6",
+    "f48b8521b550f345",
+    "b4f490d64f36acc3"
+   ],
+   "groups": [
+    {
+     "members": [
+      2,
+      35,
+      72
+     ],
+     "representative": 72,
+     "nearest_other": 31,
+     "similarity": 0.92573
+    },
+    {
+     "members": [
+      59,
+      54,
+      18,
+      22
+     ],
+     "representative": 59,
+     "nearest_other": 39,
+     "similarity": 0.92644
+    },
+    {
+     "members": [
+      16,
+      6,
+      51,
+      13,
+      42,
+      62
+     ],
+     "representative": 42,
+     "nearest_other": 34,
+     "similarity": 0.91998
+    },
+    {
+     "members": [
+      50,
+      11,
+      36
+     ],
+     "representative": 50,
+     "nearest_other": 1,
+     "similarity": 0.913
+    },
+    {
+     "members": [
+      67,
+      31,
+      10,
+      60,
+      47,
+      68
+     ],
+     "representative": 47,
+     "nearest_other": 69,
+     "similarity": 0.93528
+    },
+    {
+     "members": [
+      40,
+      55,
+      27
+     ],
+     "representative": 27,
+     "nearest_other": 41,
+     "similarity": 0.90558
+    },
+    {
+     "members": [
+      29,
+      65,
+      1
+     ],
+     "representative": 65,
+     "nearest_other": 10,
+     "similarity": 0.92143
+    },
+    {
+     "members": [
+      20,
+      39,
+      7,
+      5,
+      61
+     ],
+     "representative": 20,
+     "nearest_other": 58,
+     "similarity": 0.92057
+    },
+    {
+     "members": [
+      45,
+      3,
+      15,
+      9
+     ],
+     "representative": 3,
+     "nearest_other": 72,
+     "similarity": 0.92378
+    },
+    {
+     "members": [
+      66,
+      48,
+      46
+     ],
+     "representative": 48,
+     "nearest_other": 70,
+     "similarity": 0.93614
+    },
+    {
+     "members": [
+      38,
+      14,
+      70
+     ],
+     "representative": 70,
+     "nearest_other": 48,
+     "similarity": 0.93614
+    },
+    {
+     "members": [
+      19,
+      24,
+      32,
+      23
+     ],
+     "representative": 32,
+     "nearest_other": 30,
+     "similarity": 0.91279
+    },
+    {
+     "members": [
+      43,
+      53,
+      26,
+      41,
+      0,
+      28
+     ],
+     "representative": 43,
+     "nearest_other": 40,
+     "similarity": 0.91579
+    },
+    {
+     "members": [
+      12,
+      30,
+      49
+     ],
+     "representative": 12,
+     "nearest_other": 48,
+     "similarity": 0.90873
+    },
+    {
+     "members": [
+      8,
+      21,
+      63,
+      69,
+      57
+     ],
+     "representative": 69,
+     "nearest_other": 47,
+     "similarity": 0.93528
+    },
+    {
+     "members": [
+      17,
+      44
+     ],
+     "representative": 44,
+     "nearest_other": 9,
+     "similarity": 0.92654
+    },
+    {
+     "members": [
+      71,
+      4,
+      56
+     ],
+     "representative": 4,
+     "nearest_other": 65,
+     "similarity": 0.90089
+    },
+    {
+     "members": [
+      73,
+      58
+     ],
+     "representative": 73,
+     "nearest_other": 54,
+     "similarity": 0.92622
+    },
+    {
+     "members": [
+      25,
+      64,
+      34,
+      37
+     ],
+     "representative": 64,
+     "nearest_other": 51,
+     "similarity": 0.93012
+    }
+   ],
+   "noise": [
+    33,
+    52
+   ],
+   "threshold": 0.88
+  },
+  "vector-vector": {
+   "ids": [
+    "ab6dd653566ff2d2",
+    "6a66cdef9a89a6a6",
+    "0e844e14c276a280",
+    "f115d448b6a97773",
+    "22b8438d8c85453e",
+    "dbab69e23f67503a",
+    "ea7a5f33beb751c5",
+    "45b6b98d418bdd77",
+    "81738ccd16aad683",
+    "89ca3c82fe208b76",
+    "43290fde49469e92",
+    "5805549f29e64e8a",
+    "90a697164e84f156",
+    "f8255e95f6811c2d",
+    "b6746360c5aa3288",
+    "662d21995c6b0d05",
+    "b4f490d64f36acc3"
+   ],
+   "groups": [
+    {
+     "members": [
+      0,
+      6
+     ],
+     "representative": 0,
+     "nearest_other": 9,
+     "similarity": 0.87886
+    },
+    {
+     "members": [
+      14,
+      12,
+      3,
+      7,
+      4
+     ],
+     "representative": 14,
+     "nearest_other": 16,
+     "similarity": 0.92214
+    },
+    {
+     "members": [
+      10,
+      5
+     ],
+     "representative": 10,
+     "nearest_other": 1,
+     "similarity": 0.88673
+    },
+    {
+     "members": [
+      9,
+      1,
+      2
+     ],
+     "representative": 1,
+     "nearest_other": 5,
+     "similarity": 0.92149
+    },
+    {
+     "members": [
+      15,
+      8
+     ],
+     "representative": 8,
+     "nearest_other": 2,
+     "similarity": 0.92654
+    },
+    {
+     "members": [
+      16,
+      13
+     ],
+     "representative": 16,
+     "nearest_other": 12,
+     "similarity": 0.92622
+    }
+   ],
+   "noise": [
+    11
+   ],
+   "threshold": 0.88
+  },
+  "all-tfidf": {
+   "ids": [
+    "1bc4ae164cc34687",
+    "0844ee6aaf5da2fd",
+    "e0530fa195e88a07",
+    "2aabbcb43e10259b",
+    "ab6dd653566ff2d2",
+    "6200216163ddf3a6",
+    "6a66cdef9a89a6a6",
+    "caae0d2c5ed818c6",
+    "6c460431d744741c",
+    "8289099c336273cc",
+    "ace4b6c2898dd1ee",
+    "b06247951805d21d",
+    "463ccf8f8d1b3934",
+    "321306a733b20f99",
+    "0e844e14c276a280",
+    "23e40e133c58c292",
+    "2ce3fa28f18c388a",
+    "ffccb7e013f911de",
+    "2a36aeaf2e72052b",
+    "4ce6623e0ec7e130",
+    "4ce5f7633cffc210",
+    "bd0cfc88103617d8",
+    "a56b0ab050e42056",
+    "fb002c816bc564be",
+    "3ca0312e88cfa888",
+    "53cf09714773e830",
+    "2fd53223e1490fc5",
+    "f115d448b6a97773",
+    "49e0590aa49b2410",
+    "f00d0f272edea185",
+    "b3f8d27c22a82c80",
+    "ab0295e90e487527",
+    "54a39e5a75699dd2",
+    "dfed2842332351b2",
+    "b31cf79f09fe98d3",
+    "22b8438d8c85453e",
+    "446c5c7b58c9e1e1",
+    "3a2da1d04bb83c72",
+    "bbb0166d525e1b80",
+    "ccae91db808a2855",
+    "d0df076af698314f",
+    "30730cf41686aaad",
+    "561c0755991a0e8c",
+    "16dcd8e22c71b0e4",
+    "af60772037080ff8",
+    "ee477c448d4cfb2d",
+    "66f334ff607b7225",
+    "dbab69e23f67503a",
+    "51ec05bd90d6709d",
+    "ea7a5f33beb751c5",
+    "a9eda2b9b5dc3720",
+    "09aa0e13edc39794",
+    "c68604b2e934472d",
+    "c0519bf2316739a2",
+    "45b6b98d418bdd77",
+    "5a6a949e4bdd3bf3",
+    "7ddcfc028ac4fc45",
+    "80923be399f78200",
+    "3778a4bb569b5344",
+    "9a241afb966b6166",
+    "1089ff2ced1a3617",
+    "81738ccd16aad683",
+    "89ca3c82fe208b76",
+    "0aa5358d8bbf2334",
+    "a3b5292f8bf49a22",
+    "4c582fdc34605198",
+    "60962f7f82c268be",
+    "fa6ce2eeb661a392",
+    "7674c6d5856bcc15",
+    "43290fde49469e92",
+    "fc9a140fc4733635",
+    "288e893808ec6c72",
+    "5805549f29e64e8a",
+    "29a5a8b042e6867a",
+    "f7b2c9e169392bbd",
+    "90a697164e84f156",
+    "afb9b77028d1de54",
+    "c8505964dab88bcc",
+    "0797090c1b580270",
+    "f8255e95f6811c2d",
+    "b6746360c5aa3288",
+    "5aa501398568c739",
+    "ace22898d842a200",
+    "cbcf355b8c6aba70",
+    "9d1be3730f39a79a",
+    "68e19f1d4bea8cf1",
+    "455a574d21d5f177",
+    "2d080e74561c22a0",
+    "df2e063421a26968",
+    "662d21995c6b0d05",
+    "5d7ea2e843c8cbbb",
+    "fa31bf1c5538720c",
+    "e27b14f23aa96361",
+    "f5341844040dccf2",
+    "00a3eb93111d321b",
+    "45cf4bb06764f9bf",
+    "af1e41d806ad4d27",
+    "d0d74502cf6783d6",
+    "f48b8521b550f345",
+    "b4f490d64f36acc3"
+   ],
+   "groups": [
+    {
+     "members": [
+      80,
+      75,
+      99
+     ],
+     "representative": 99,
+     "nearest_other": 20,
+     "similarity": 0.13854
+    },
+    {
+     "members": [
+      69,
+      31
+     ],
+     "representative": 69,
+     "nearest_other": 3,
+     "similarity": 0.15437
+    },
+    {
+     "members": [
+      17,
+      1
+     ],
+     "representative": 1,
+     "nearest_other": 91,
+     "similarity": 0.12171
+    },
+    {
+     "members": [
+      56,
+      64
+     ],
+     "representative": 56,
+     "nearest_other": 40,
+     "similarity": 0.11287
+    },
+    {
+     "members": [
+      11,
+      48
+     ],
+     "representative": 11,
+     "nearest_other": 58,
+     "similarity": 0.11624
+    },
+    {
+     "members": [
+      27,
+      35
+     ],
+     "representative": 27,
+     "nearest_other": 63,
+     "similarity": 0.064
+    },
+    {
+     "members": [
+      71,
+      86
+     ],
+     "representative": 71,
+     "nearest_other": 96,
+     "similarity": 0.11087
+    },
+    {
+     "members": [
+      12,
+      94
+     ],
+     "representative": 12,
+     "nearest_other": 67,
+     "similarity": 0.1256
+    },
+    {
+     "members": [
+      62,
+      6,
+      47
+     ],
+     "representative": 6,
+     "nearest_other": 98,
+     "similarity": 0.12841
+    },
+    {
+     "members": [
+      14,
+      89
+     ],
+     "representative": 89,
+     "nearest_other": 67,
+     "similarity": 0.14491
+    },
+    {
+     "members": [
+      5,
+      40
+     ],
+     "representative": 40,
+     "nearest_other": 56,
+     "similarity": 0.11287
+    },
+    {
+     "members": [
+      7,
+      2
+     ],
+     "representative": 7,
+     "nearest_other": 31,
+     "similarity": 0.10559
+    },
+    {
+     "members": [
+      87,
+      73
+     ],
+     "representative": 87,
+     "nearest_other": 15,
+     "similarity": 0.12074
+    },
+    {
+     "members": [
+      59,
+      30
+     ],
+     "representative": 59,
+     "nearest_other": 3,
+     "similarity": 0.11468
+    },
+    {
+     "members": [
+      67,
+      18
+     ],
+     "representative": 18,
+     "nearest_other": 68,
+     "similarity": 0.12376
+    },
+    {
+     "members": [
+      53,
+      77
+     ],
+     "representative": 77,
+     "nearest_other": 74,
+     "similarity": 0.11014
+    },
+    {
+     "members": [
+      36,
+      92
+     ],
+     "representative": 92,
+     "nearest_other": 94,
+     "similarity": 0.11474
+    },
+    {
+     "members": [
+      26,
+      61
+     ],
+     "representative": 26,
+     "nearest_other": 85,
+     "similarity": 0.26094
+    },
+    {
+     "members": [
+      93,
+      78
+     ],
+     "representative": 93,
+     "nearest_other": 83,
+     "similarity": 0.11159
+    },
+    {
+     "members": [
+      84,
+      38
+     ],
+     "representative": 84,
+     "nearest_other": 13,
+     "similarity": 0.09099
+    }
+   ],
+   "noise": [
+    95,
+    4,
+    74,
+    49,
+    98,
+    25,
+    90,
+    33,
+    45,
+    24,
+    43,
+    55,
+    15,
+    20,
+    32,
+    54,
+    66,
+    23,
+    96,
+    28,
+    76,
+    41,
+    3,
+    29,
+    10,
+    22,
+    37,
+    21,
+    52,
+    60,
+    39,
+    58,
+    81,
+    65,
+    57,
+    9,
+    46,
+    63,
+    13,
+    88,
+    34,
+    0,
+    19,
+    44,
+    70,
+    50,
+    16,
+    85,
+    97,
+    91,
+    68,
+    72,
+    8,
+    42,
+    79,
+    82,
+    51,
+    83
+   ],
+   "threshold": 0.14
+  },
+  "all-vector": {
+   "ids": [
+    "1bc4ae164cc34687",
+    "0844ee6aaf5da2fd",
+    "e0530fa195e88a07",
+    "2aabbcb43e10259b",
+    "ab6dd653566ff2d2",
+    "6200216163ddf3a6",
+    "6a66cdef9a89a6a6",
+    "caae0d2c5ed818c6",
+    "6c460431d744741c",
+    "8289099c336273cc",
+    "ace4b6c2898dd1ee",
+    "b06247951805d21d",
+    "463ccf8f8d1b3934",
+    "321306a733b20f99",
+    "0e844e14c276a280",
+    "23e40e133c58c292",
+    "2ce3fa28f18c388a",
+    "ffccb7e013f911de",
+    "2a36aeaf2e72052b",
+    "4ce6623e0ec7e130",
+    "4ce5f7633cffc210",
+    "bd0cfc88103617d8",
+    "a56b0ab050e42056",
+    "fb002c816bc564be",
+    "3ca0312e88cfa888",
+    "53cf09714773e830",
+    "2fd53223e1490fc5",
+    "f115d448b6a97773",
+    "49e0590aa49b2410",
+    "f00d0f272edea185",
+    "b3f8d27c22a82c80",
+    "ab0295e90e487527",
+    "54a39e5a75699dd2",
+    "dfed2842332351b2",
+    "b31cf79f09fe98d3",
+    "22b8438d8c85453e",
+    "446c5c7b58c9e1e1",
+    "3a2da1d04bb83c72",
+    "bbb0166d525e1b80",
+    "ccae91db808a2855",
+    "d0df076af698314f",
+    "30730cf41686aaad",
+    "561c0755991a0e8c",
+    "16dcd8e22c71b0e4",
+    "af60772037080ff8",
+    "ee477c448d4cfb2d",
+    "66f334ff607b7225",
+    "dbab69e23f67503a",
+    "51ec05bd90d6709d",
+    "ea7a5f33beb751c5",
+    "a9eda2b9b5dc3720",
+    "09aa0e13edc39794",
+    "c68604b2e934472d",
+    "c0519bf2316739a2",
+    "45b6b98d418bdd77",
+    "5a6a949e4bdd3bf3",
+    "7ddcfc028ac4fc45",
+    "80923be399f78200",
+    "3778a4bb569b5344",
+    "9a241afb966b6166",
+    "1089ff2ced1a3617",
+    "81738ccd16aad683",
+    "89ca3c82fe208b76",
+    "0aa5358d8bbf2334",
+    "a3b5292f8bf49a22",
+    "4c582fdc34605198",
+    "60962f7f82c268be",
+    "fa6ce2eeb661a392",
+    "7674c6d5856bcc15",
+    "43290fde49469e92",
+    "fc9a140fc4733635",
+    "288e893808ec6c72",
+    "5805549f29e64e8a",
+    "29a5a8b042e6867a",
+    "f7b2c9e169392bbd",
+    "90a697164e84f156",
+    "afb9b77028d1de54",
+    "c8505964dab88bcc",
+    "0797090c1b580270",
+    "f8255e95f6811c2d",
+    "b6746360c5aa3288",
+    "5aa501398568c739",
+    "ace22898d842a200",
+    "cbcf355b8c6aba70",
+    "9d1be3730f39a79a",
+    "68e19f1d4bea8cf1",
+    "455a574d21d5f177",
+    "2d080e74561c22a0",
+    "df2e063421a26968",
+    "662d21995c6b0d05",
+    "5d7ea2e843c8cbbb",
+    "fa31bf1c5538720c",
+    "e27b14f23aa96361",
+    "f5341844040dccf2",
+    "00a3eb93111d321b",
+    "45cf4bb06764f9bf",
+    "af1e41d806ad4d27",
+    "d0d74502cf6783d6",
+    "f48b8521b550f345",
+    "b4f490d64f36acc3"
+   ],
+   "groups": [
+    {
+     "members": [
+      95,
+      25,
+      71,
+      55,
+      21,
+      13,
+      86,
+      82
+     ],
+     "representative": 86,
+     "nearest_other": 38,
+     "similarity": 0.91312
+    },
+    {
+     "members": [
+      4,
+      49,
+      98
+     ],
+     "representative": 98,
+     "nearest_other": 45,
+     "similarity": 0.92573
+    },
+    {
+     "members": [
+      74,
+      69,
+      15,
+      66,
+      34,
+      50
+     ],
+     "representative": 34,
+     "nearest_other": 31,
+     "similarity": 0.92755
+    },
+    {
+     "members": [
+      80,
+      75,
+      27,
+      35
+     ],
+     "representative": 80,
+     "nearest_other": 54,
+     "similarity": 0.92644
+    },
+    {
+     "members": [
+      17,
+      1,
+      90,
+      45,
+      31,
+      65
+     ],
+     "representative": 17,
+     "nearest_other": 91,
+     "similarity": 0.9183
+    },
+    {
+     "members": [
+      33,
+      43,
+      37,
+      88
+     ],
+     "representative": 43,
+     "nearest_other": 87,
+     "similarity": 0.89636
+    },
+    {
+     "members": [
+      56,
+      24,
+      5,
+      59,
+      3,
+      40,
+      52,
+      60
+     ],
+     "representative": 59,
+     "nearest_other": 30,
+     "similarity": 0.92421
+    },
+    {
+     "members": [
+      11,
+      96,
+      58,
+      84,
+      38,
+      48,
+      51
+     ],
+     "representative": 58,
+     "nearest_other": 21,
+     "similarity": 0.9118
+    },
+    {
+     "members": [
+      20,
+      32,
+      54,
+      12,
+      79,
+      83
+     ],
+     "representative": 32,
+     "nearest_other": 9,
+     "similarity": 0.9226
+    },
+    {
+     "members": [
+      62,
+      6,
+      23,
+      14
+     ],
+     "representative": 6,
+     "nearest_other": 98,
+     "similarity": 0.92378
+    },
+    {
+     "members": [
+      28,
+      7,
+      63,
+      78
+     ],
+     "representative": 78,
+     "nearest_other": 93,
+     "similarity": 0.94572
+    },
+    {
+     "members": [
+      76,
+      41,
+      87,
+      26,
+      61
+     ],
+     "representative": 26,
+     "nearest_other": 74,
+     "similarity": 0.91357
+    },
+    {
+     "members": [
+      89,
+      67,
+      64
+     ],
+     "representative": 67,
+     "nearest_other": 94,
+     "similarity": 0.93614
+    },
+    {
+     "members": [
+      53,
+      22,
+      19,
+      94
+     ],
+     "representative": 94,
+     "nearest_other": 67,
+     "similarity": 0.93614
+    },
+    {
+     "members": [
+      29,
+      81,
+      46,
+      36
+     ],
+     "representative": 46,
+     "nearest_other": 44,
+     "similarity": 0.91279
+    },
+    {
+     "members": [
+      10,
+      9,
+      85
+     ],
+     "representative": 85,
+     "nearest_other": 13,
+     "similarity": 0.9054
+    },
+    {
+     "members": [
+      73,
+      39,
+      57,
+      0,
+      42
+     ],
+     "representative": 42,
+     "nearest_other": 56,
+     "similarity": 0.91613
+    },
+    {
+     "members": [
+      18,
+      44,
+      68
+     ],
+     "representative": 18,
+     "nearest_other": 67,
+     "similarity": 0.90873
+    },
+    {
+     "members": [
+      70,
+      2
+     ],
+     "representative": 70,
+     "nearest_other": 31,
+     "similarity": 0.91947
+    },
+    {
+     "members": [
+      16,
+      91,
+      93
+     ],
+     "representative": 93,
+     "nearest_other": 78,
+     "similarity": 0.94572
+    },
+    {
+     "members": [
+      97,
+      8,
+      77
+     ],
+     "representative": 8,
+     "nearest_other": 87,
+     "similarity": 0.90089
+    },
+    {
+     "members": [
+      72,
+      30
+     ],
+     "representative": 30,
+     "nearest_other": 5,
+     "similarity": 0.93362
+    }
+   ],
+   "noise": [
+    47,
+    99,
+    92
+   ],
+   "threshold": 0.88
+  }
+ },
+ "search": {
+  "keyword": {
+   "扫码授权后进不去": [
+    {
+     "id": "2aabbcb43e10259b",
+     "score": 0.285714
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.285714
+    },
+    {
+     "id": "1bc4ae164cc34687",
+     "score": 0.142857
+    },
+    {
+     "id": "561c0755991a0e8c",
+     "score": 0.142857
+    },
+    {
+     "id": "80923be399f78200",
+     "score": 0.142857
+    }
+   ],
+   "换机后要求旧设备验证": [
+    {
+     "id": "a3b5292f8bf49a22",
+     "score": 0.222222
+    }
+   ],
+   "重设密码不生效": [
+    {
+     "id": "1089ff2ced1a3617",
+     "score": 0.333333
+    },
+    {
+     "id": "6200216163ddf3a6",
+     "score": 0.166667
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.166667
+    },
+    {
+     "id": "ccae91db808a2855",
+     "score": 0.166667
+    },
+    {
+     "id": "d0df076af698314f",
+     "score": 0.166667
+    }
+   ],
+   "直播晚高峰卡顿": [
+    {
+     "id": "8289099c336273cc",
+     "score": 0.333333
+    },
+    {
+     "id": "2a36aeaf2e72052b",
+     "score": 0.166667
+    },
+    {
+     "id": "f00d0f272edea185",
+     "score": 0.166667
+    },
+    {
+     "id": "446c5c7b58c9e1e1",
+     "score": 0.166667
+    },
+    {
+     "id": "af60772037080ff8",
+     "score": 0.166667
+    }
+   ],
+   "投屏以后停住": [
+    {
+     "id": "c0519bf2316739a2",
+     "score": 0.6
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.4
+    },
+    {
+     "id": "49e0590aa49b2410",
+     "score": 0.2
+    },
+    {
+     "id": "00a3eb93111d321b",
+     "score": 0.2
+    }
+   ],
+   "拖动进度条卡死": [
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.333333
+    },
+    {
+     "id": "a56b0ab050e42056",
+     "score": 0.333333
+    },
+    {
+     "id": "2fd53223e1490fc5",
+     "score": 0.166667
+    },
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.166667
+    },
+    {
+     "id": "68e19f1d4bea8cf1",
+     "score": 0.166667
+    }
+   ],
+   "锁屏下载中断": [
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.4
+    },
+    {
+     "id": "ab6dd653566ff2d2",
+     "score": 0.2
+    },
+    {
+     "id": "30730cf41686aaad",
+     "score": 0.2
+    },
+    {
+     "id": "ea7a5f33beb751c5",
+     "score": 0.2
+    },
+    {
+     "id": "80923be399f78200",
+     "score": 0.2
+    }
+   ],
+   "缓存过期太快": [
+    {
+     "id": "6c460431d744741c",
+     "score": 0.2
+    },
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.2
+    },
+    {
+     "id": "43290fde49469e92",
+     "score": 0.2
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.2
+    },
+    {
+     "id": "d0d74502cf6783d6",
+     "score": 0.2
+    }
+   ],
+   "无法选择存储卡": [
+    {
+     "id": "6c460431d744741c",
+     "score": 0.333333
+    },
+    {
+     "id": "7ddcfc028ac4fc45",
+     "score": 0.166667
+    }
+   ],
+   "重复付款退回差额": [
+    {
+     "id": "b06247951805d21d",
+     "score": 0.142857
+    },
+    {
+     "id": "53cf09714773e830",
+     "score": 0.142857
+    },
+    {
+     "id": "09aa0e13edc39794",
+     "score": 0.142857
+    },
+    {
+     "id": "ace22898d842a200",
+     "score": 0.142857
+    },
+    {
+     "id": "68e19f1d4bea8cf1",
+     "score": 0.142857
+    }
+   ],
+   "退课扣手续费": [
+    {
+     "id": "455a574d21d5f177",
+     "score": 0.6
+    },
+    {
+     "id": "288e893808ec6c72",
+     "score": 0.4
+    },
+    {
+     "id": "bd0cfc88103617d8",
+     "score": 0.2
+    },
+    {
+     "id": "af1e41d806ad4d27",
+     "score": 0.2
+    }
+   ],
+   "原支付渠道已注销": [
+    {
+     "id": "3778a4bb569b5344",
+     "score": 0.285714
+    },
+    {
+     "id": "b06247951805d21d",
+     "score": 0.142857
+    },
+    {
+     "id": "bd0cfc88103617d8",
+     "score": 0.142857
+    },
+    {
+     "id": "51ec05bd90d6709d",
+     "score": 0.142857
+    },
+    {
+     "id": "ace22898d842a200",
+     "score": 0.142857
+    }
+   ],
+   "预约开课提醒迟到": [
+    {
+     "id": "0797090c1b580270",
+     "score": 0.285714
+    },
+    {
+     "id": "f5341844040dccf2",
+     "score": 0.285714
+    },
+    {
+     "id": "321306a733b20f99",
+     "score": 0.142857
+    },
+    {
+     "id": "2ce3fa28f18c388a",
+     "score": 0.142857
+    },
+    {
+     "id": "49e0590aa49b2410",
+     "score": 0.142857
+    }
+   ],
+   "营销消息关不掉": [
+    {
+     "id": "af1e41d806ad4d27",
+     "score": 0.5
+    },
+    {
+     "id": "df2e063421a26968",
+     "score": 0.333333
+    },
+    {
+     "id": "0797090c1b580270",
+     "score": 0.166667
+    },
+    {
+     "id": "5d7ea2e843c8cbbb",
+     "score": 0.166667
+    }
+   ],
+   "作业变更没提醒": [
+    {
+     "id": "2ce3fa28f18c388a",
+     "score": 0.333333
+    },
+    {
+     "id": "0844ee6aaf5da2fd",
+     "score": 0.166667
+    },
+    {
+     "id": "ffccb7e013f911de",
+     "score": 0.166667
+    },
+    {
+     "id": "f00d0f272edea185",
+     "score": 0.166667
+    },
+    {
+     "id": "bbb0166d525e1b80",
+     "score": 0.166667
+    }
+   ],
+   "跨端进度不一致": [
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.166667
+    },
+    {
+     "id": "2fd53223e1490fc5",
+     "score": 0.166667
+    },
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.166667
+    },
+    {
+     "id": "68e19f1d4bea8cf1",
+     "score": 0.166667
+    }
+   ],
+   "完课状态回退": [],
+   "双语字幕重叠": [
+    {
+     "id": "b6746360c5aa3288",
+     "score": 0.4
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "score": 0.2
+    },
+    {
+     "id": "f115d448b6a97773",
+     "score": 0.2
+    },
+    {
+     "id": "54a39e5a75699dd2",
+     "score": 0.2
+    },
+    {
+     "id": "22b8438d8c85453e",
+     "score": 0.2
+    }
+   ],
+   "字幕时间偏移": [
+    {
+     "id": "0844ee6aaf5da2fd",
+     "score": 0.2
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "score": 0.2
+    },
+    {
+     "id": "54a39e5a75699dd2",
+     "score": 0.2
+    },
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.2
+    },
+    {
+     "id": "90a697164e84f156",
+     "score": 0.2
+    }
+   ],
+   "笔记导出缺图": [
+    {
+     "id": "6a66cdef9a89a6a6",
+     "score": 0.4
+    },
+    {
+     "id": "89ca3c82fe208b76",
+     "score": 0.4
+    },
+    {
+     "id": "ee477c448d4cfb2d",
+     "score": 0.2
+    },
+    {
+     "id": "dbab69e23f67503a",
+     "score": 0.2
+    },
+    {
+     "id": "f48b8521b550f345",
+     "score": 0.2
+    }
+   ]
+  },
+  "tfidf": {
+   "扫码授权后进不去": [
+    {
+     "id": "2aabbcb43e10259b",
+     "score": 0.232614
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.166416
+    },
+    {
+     "id": "80923be399f78200",
+     "score": 0.122082
+    }
+   ],
+   "换机后要求旧设备验证": [
+    {
+     "id": "a3b5292f8bf49a22",
+     "score": 0.207487
+    },
+    {
+     "id": "7ddcfc028ac4fc45",
+     "score": 0.159919
+    }
+   ],
+   "重设密码不生效": [
+    {
+     "id": "1089ff2ced1a3617",
+     "score": 0.172628
+    },
+    {
+     "id": "d0df076af698314f",
+     "score": 0.15932
+    },
+    {
+     "id": "6200216163ddf3a6",
+     "score": 0.130986
+    }
+   ],
+   "直播晚高峰卡顿": [
+    {
+     "id": "8289099c336273cc",
+     "score": 0.201776
+    },
+    {
+     "id": "446c5c7b58c9e1e1",
+     "score": 0.17147
+    }
+   ],
+   "投屏以后停住": [
+    {
+     "id": "c0519bf2316739a2",
+     "score": 0.396946
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.296915
+    },
+    {
+     "id": "00a3eb93111d321b",
+     "score": 0.182049
+    }
+   ],
+   "拖动进度条卡死": [
+    {
+     "id": "a56b0ab050e42056",
+     "score": 0.241786
+    },
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.215303
+    }
+   ],
+   "锁屏下载中断": [
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.185459
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.159636
+    }
+   ],
+   "缓存过期太快": [
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.172641
+    },
+    {
+     "id": "43290fde49469e92",
+     "score": 0.131115
+    }
+   ],
+   "无法选择存储卡": [
+    {
+     "id": "6c460431d744741c",
+     "score": 0.257307
+    }
+   ],
+   "重复付款退回差额": [
+    {
+     "id": "ace22898d842a200",
+     "score": 0.151856
+    },
+    {
+     "id": "53cf09714773e830",
+     "score": 0.139261
+    }
+   ],
+   "退课扣手续费": [
+    {
+     "id": "455a574d21d5f177",
+     "score": 0.316074
+    },
+    {
+     "id": "288e893808ec6c72",
+     "score": 0.306544
+    },
+    {
+     "id": "af1e41d806ad4d27",
+     "score": 0.140077
+    }
+   ],
+   "原支付渠道已注销": [
+    {
+     "id": "3778a4bb569b5344",
+     "score": 0.235676
+    },
+    {
+     "id": "b06247951805d21d",
+     "score": 0.153756
+    }
+   ],
+   "预约开课提醒迟到": [
+    {
+     "id": "0797090c1b580270",
+     "score": 0.237861
+    },
+    {
+     "id": "f5341844040dccf2",
+     "score": 0.233474
+    },
+    {
+     "id": "cbcf355b8c6aba70",
+     "score": 0.158457
+    }
+   ],
+   "营销消息关不掉": [
+    {
+     "id": "af1e41d806ad4d27",
+     "score": 0.293577
+    },
+    {
+     "id": "df2e063421a26968",
+     "score": 0.200305
+    }
+   ],
+   "作业变更没提醒": [
+    {
+     "id": "2ce3fa28f18c388a",
+     "score": 0.215585
+    },
+    {
+     "id": "fa31bf1c5538720c",
+     "score": 0.202798
+    },
+    {
+     "id": "0844ee6aaf5da2fd",
+     "score": 0.170949
+    },
+    {
+     "id": "ffccb7e013f911de",
+     "score": 0.166848
+    },
+    {
+     "id": "5d7ea2e843c8cbbb",
+     "score": 0.13426
+    }
+   ],
+   "跨端进度不一致": [],
+   "完课状态回退": [],
+   "双语字幕重叠": [
+    {
+     "id": "b6746360c5aa3288",
+     "score": 0.281897
+    },
+    {
+     "id": "22b8438d8c85453e",
+     "score": 0.199656
+    },
+    {
+     "id": "90a697164e84f156",
+     "score": 0.192863
+    },
+    {
+     "id": "f115d448b6a97773",
+     "score": 0.185486
+    },
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.163925
+    }
+   ],
+   "字幕时间偏移": [
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.163925
+    },
+    {
+     "id": "54a39e5a75699dd2",
+     "score": 0.15516
+    },
+    {
+     "id": "b4f490d64f36acc3",
+     "score": 0.146629
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "score": 0.146294
+    },
+    {
+     "id": "90a697164e84f156",
+     "score": 0.144647
+    }
+   ],
+   "笔记导出缺图": [
+    {
+     "id": "6a66cdef9a89a6a6",
+     "score": 0.332014
+    },
+    {
+     "id": "89ca3c82fe208b76",
+     "score": 0.298972
+    },
+    {
+     "id": "dbab69e23f67503a",
+     "score": 0.192075
+    },
+    {
+     "id": "ee477c448d4cfb2d",
+     "score": 0.172281
+    },
+    {
+     "id": "f48b8521b550f345",
+     "score": 0.140049
+    }
+   ]
+  },
+  "vector": {
+   "扫码授权后进不去": [
+    {
+     "id": "2aabbcb43e10259b",
+     "score": 0.925344
+    },
+    {
+     "id": "9a241afb966b6166",
+     "score": 0.914129
+    },
+    {
+     "id": "561c0755991a0e8c",
+     "score": 0.905001
+    },
+    {
+     "id": "1bc4ae164cc34687",
+     "score": 0.903126
+    },
+    {
+     "id": "43290fde49469e92",
+     "score": 0.902125
+    }
+   ],
+   "换机后要求旧设备验证": [
+    {
+     "id": "a3b5292f8bf49a22",
+     "score": 0.914023
+    },
+    {
+     "id": "7ddcfc028ac4fc45",
+     "score": 0.898991
+    },
+    {
+     "id": "29a5a8b042e6867a",
+     "score": 0.897764
+    },
+    {
+     "id": "ccae91db808a2855",
+     "score": 0.895507
+    },
+    {
+     "id": "561c0755991a0e8c",
+     "score": 0.886071
+    }
+   ],
+   "重设密码不生效": [
+    {
+     "id": "1089ff2ced1a3617",
+     "score": 0.903661
+    },
+    {
+     "id": "6200216163ddf3a6",
+     "score": 0.899864
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.897544
+    },
+    {
+     "id": "d0df076af698314f",
+     "score": 0.896095
+    },
+    {
+     "id": "c68604b2e934472d",
+     "score": 0.892885
+    }
+   ],
+   "直播晚高峰卡顿": [
+    {
+     "id": "af60772037080ff8",
+     "score": 0.903447
+    },
+    {
+     "id": "446c5c7b58c9e1e1",
+     "score": 0.902548
+    },
+    {
+     "id": "8289099c336273cc",
+     "score": 0.901689
+    },
+    {
+     "id": "2a36aeaf2e72052b",
+     "score": 0.899106
+    },
+    {
+     "id": "f00d0f272edea185",
+     "score": 0.89773
+    }
+   ],
+   "投屏以后停住": [
+    {
+     "id": "c0519bf2316739a2",
+     "score": 0.911314
+    },
+    {
+     "id": "00a3eb93111d321b",
+     "score": 0.909652
+    },
+    {
+     "id": "afb9b77028d1de54",
+     "score": 0.896488
+    },
+    {
+     "id": "fa6ce2eeb661a392",
+     "score": 0.89461
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.891973
+    }
+   ],
+   "拖动进度条卡死": [
+    {
+     "id": "a56b0ab050e42056",
+     "score": 0.914962
+    },
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.899213
+    },
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.886495
+    },
+    {
+     "id": "3ca0312e88cfa888",
+     "score": 0.880075
+    },
+    {
+     "id": "00a3eb93111d321b",
+     "score": 0.879624
+    }
+   ],
+   "锁屏下载中断": [
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.904097
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.896497
+    },
+    {
+     "id": "30730cf41686aaad",
+     "score": 0.89455
+    },
+    {
+     "id": "80923be399f78200",
+     "score": 0.883729
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "score": 0.881352
+    }
+   ],
+   "缓存过期太快": [
+    {
+     "id": "d0d74502cf6783d6",
+     "score": 0.918601
+    },
+    {
+     "id": "ace4b6c2898dd1ee",
+     "score": 0.89577
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.890895
+    },
+    {
+     "id": "43290fde49469e92",
+     "score": 0.890297
+    },
+    {
+     "id": "afb9b77028d1de54",
+     "score": 0.888689
+    }
+   ],
+   "无法选择存储卡": [
+    {
+     "id": "6c460431d744741c",
+     "score": 0.913765
+    },
+    {
+     "id": "e0530fa195e88a07",
+     "score": 0.907169
+    },
+    {
+     "id": "ea7a5f33beb751c5",
+     "score": 0.902734
+    },
+    {
+     "id": "3ca0312e88cfa888",
+     "score": 0.896037
+    },
+    {
+     "id": "caae0d2c5ed818c6",
+     "score": 0.895846
+    }
+   ],
+   "重复付款退回差额": [
+    {
+     "id": "ace22898d842a200",
+     "score": 0.905787
+    },
+    {
+     "id": "09aa0e13edc39794",
+     "score": 0.899698
+    },
+    {
+     "id": "5a6a949e4bdd3bf3",
+     "score": 0.89453
+    },
+    {
+     "id": "b06247951805d21d",
+     "score": 0.88788
+    },
+    {
+     "id": "53cf09714773e830",
+     "score": 0.882436
+    }
+   ],
+   "退课扣手续费": [
+    {
+     "id": "455a574d21d5f177",
+     "score": 0.927245
+    },
+    {
+     "id": "5a6a949e4bdd3bf3",
+     "score": 0.912303
+    },
+    {
+     "id": "321306a733b20f99",
+     "score": 0.912216
+    },
+    {
+     "id": "bd0cfc88103617d8",
+     "score": 0.9041
+    },
+    {
+     "id": "288e893808ec6c72",
+     "score": 0.902239
+    }
+   ],
+   "原支付渠道已注销": [
+    {
+     "id": "b06247951805d21d",
+     "score": 0.904219
+    },
+    {
+     "id": "3778a4bb569b5344",
+     "score": 0.896458
+    },
+    {
+     "id": "3ca0312e88cfa888",
+     "score": 0.887765
+    },
+    {
+     "id": "51ec05bd90d6709d",
+     "score": 0.878081
+    },
+    {
+     "id": "16dcd8e22c71b0e4",
+     "score": 0.874359
+    }
+   ],
+   "预约开课提醒迟到": [
+    {
+     "id": "0797090c1b580270",
+     "score": 0.921852
+    },
+    {
+     "id": "f5341844040dccf2",
+     "score": 0.918321
+    },
+    {
+     "id": "49e0590aa49b2410",
+     "score": 0.91388
+    },
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.907055
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "score": 0.895448
+    }
+   ],
+   "营销消息关不掉": [
+    {
+     "id": "df2e063421a26968",
+     "score": 0.890516
+    },
+    {
+     "id": "af1e41d806ad4d27",
+     "score": 0.886504
+    },
+    {
+     "id": "3a2da1d04bb83c72",
+     "score": 0.878508
+    },
+    {
+     "id": "dfed2842332351b2",
+     "score": 0.874882
+    },
+    {
+     "id": "16dcd8e22c71b0e4",
+     "score": 0.87272
+    }
+   ],
+   "作业变更没提醒": [
+    {
+     "id": "2ce3fa28f18c388a",
+     "score": 0.923947
+    },
+    {
+     "id": "ffccb7e013f911de",
+     "score": 0.920777
+    },
+    {
+     "id": "0844ee6aaf5da2fd",
+     "score": 0.913086
+    },
+    {
+     "id": "fa31bf1c5538720c",
+     "score": 0.913021
+    },
+    {
+     "id": "5d7ea2e843c8cbbb",
+     "score": 0.911368
+    }
+   ],
+   "跨端进度不一致": [
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.893616
+    },
+    {
+     "id": "2fd53223e1490fc5",
+     "score": 0.889781
+    },
+    {
+     "id": "ace4b6c2898dd1ee",
+     "score": 0.889622
+    },
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.882137
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.880287
+    }
+   ],
+   "完课状态回退": [
+    {
+     "id": "68e19f1d4bea8cf1",
+     "score": 0.898448
+    },
+    {
+     "id": "f5341844040dccf2",
+     "score": 0.89588
+    },
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.894127
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "score": 0.891092
+    },
+    {
+     "id": "455a574d21d5f177",
+     "score": 0.890342
+    }
+   ],
+   "双语字幕重叠": [
+    {
+     "id": "f115d448b6a97773",
+     "score": 0.908319
+    },
+    {
+     "id": "90a697164e84f156",
+     "score": 0.904113
+    },
+    {
+     "id": "b6746360c5aa3288",
+     "score": 0.893779
+    },
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.892654
+    },
+    {
+     "id": "22b8438d8c85453e",
+     "score": 0.889372
+    }
+   ],
+   "字幕时间偏移": [
+    {
+     "id": "f8255e95f6811c2d",
+     "score": 0.900622
+    },
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.899268
+    },
+    {
+     "id": "54a39e5a75699dd2",
+     "score": 0.898451
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "score": 0.881411
+    },
+    {
+     "id": "b6746360c5aa3288",
+     "score": 0.875639
+    }
+   ],
+   "笔记导出缺图": [
+    {
+     "id": "89ca3c82fe208b76",
+     "score": 0.928386
+    },
+    {
+     "id": "6a66cdef9a89a6a6",
+     "score": 0.923766
+    },
+    {
+     "id": "f48b8521b550f345",
+     "score": 0.899947
+    },
+    {
+     "id": "dbab69e23f67503a",
+     "score": 0.892201
+    },
+    {
+     "id": "ee477c448d4cfb2d",
+     "score": 0.884861
+    }
+   ]
+  },
+  "hybrid": {
+   "扫码授权后进不去": [
+    {
+     "id": "2aabbcb43e10259b",
+     "score": 0.537309
+    },
+    {
+     "id": "9a241afb966b6166",
+     "score": 0.454084
+    },
+    {
+     "id": "561c0755991a0e8c",
+     "score": 0.443125
+    },
+    {
+     "id": "1bc4ae164cc34687",
+     "score": 0.438449
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.423078
+    }
+   ],
+   "换机后要求旧设备验证": [
+    {
+     "id": "a3b5292f8bf49a22",
+     "score": 0.499081
+    },
+    {
+     "id": "7ddcfc028ac4fc45",
+     "score": 0.443347
+    },
+    {
+     "id": "29a5a8b042e6867a",
+     "score": 0.404305
+    },
+    {
+     "id": "ccae91db808a2855",
+     "score": 0.390419
+    },
+    {
+     "id": "561c0755991a0e8c",
+     "score": 0.380362
+    }
+   ],
+   "重设密码不生效": [
+    {
+     "id": "1089ff2ced1a3617",
+     "score": 0.459939
+    },
+    {
+     "id": "d0df076af698314f",
+     "score": 0.43561
+    },
+    {
+     "id": "6200216163ddf3a6",
+     "score": 0.435491
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.419865
+    },
+    {
+     "id": "c68604b2e934472d",
+     "score": 0.398892
+    }
+   ],
+   "直播晚高峰卡顿": [
+    {
+     "id": "8289099c336273cc",
+     "score": 0.465013
+    },
+    {
+     "id": "446c5c7b58c9e1e1",
+     "score": 0.456639
+    },
+    {
+     "id": "2a36aeaf2e72052b",
+     "score": 0.427467
+    },
+    {
+     "id": "af60772037080ff8",
+     "score": 0.426854
+    },
+    {
+     "id": "66f334ff607b7225",
+     "score": 0.412377
+    }
+   ],
+   "投屏以后停住": [
+    {
+     "id": "c0519bf2316739a2",
+     "score": 0.558349
+    },
+    {
+     "id": "00a3eb93111d321b",
+     "score": 0.478813
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.473051
+    },
+    {
+     "id": "afb9b77028d1de54",
+     "score": 0.407791
+    },
+    {
+     "id": "fa6ce2eeb661a392",
+     "score": 0.393435
+    }
+   ],
+   "拖动进度条卡死": [
+    {
+     "id": "a56b0ab050e42056",
+     "score": 0.513526
+    },
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.463309
+    },
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.392558
+    },
+    {
+     "id": "2fd53223e1490fc5",
+     "score": 0.355952
+    },
+    {
+     "id": "3ca0312e88cfa888",
+     "score": 0.344755
+    }
+   ],
+   "锁屏下载中断": [
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.465562
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.436765
+    },
+    {
+     "id": "30730cf41686aaad",
+     "score": 0.416699
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "score": 0.372915
+    },
+    {
+     "id": "80923be399f78200",
+     "score": 0.367229
+    }
+   ],
+   "缓存过期太快": [
+    {
+     "id": "d0d74502cf6783d6",
+     "score": 0.477675
+    },
+    {
+     "id": "43290fde49469e92",
+     "score": 0.410663
+    },
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.410642
+    },
+    {
+     "id": "c8505964dab88bcc",
+     "score": 0.393336
+    },
+    {
+     "id": "ace4b6c2898dd1ee",
+     "score": 0.38842
+    }
+   ],
+   "无法选择存储卡": [
+    {
+     "id": "6c460431d744741c",
+     "score": 0.515846
+    },
+    {
+     "id": "e0530fa195e88a07",
+     "score": 0.435906
+    },
+    {
+     "id": "ea7a5f33beb751c5",
+     "score": 0.404253
+    },
+    {
+     "id": "7ddcfc028ac4fc45",
+     "score": 0.393278
+    },
+    {
+     "id": "3ca0312e88cfa888",
+     "score": 0.385924
+    }
+   ],
+   "重复付款退回差额": [
+    {
+     "id": "ace22898d842a200",
+     "score": 0.458196
+    },
+    {
+     "id": "09aa0e13edc39794",
+     "score": 0.42558
+    },
+    {
+     "id": "b06247951805d21d",
+     "score": 0.393097
+    },
+    {
+     "id": "53cf09714773e830",
+     "score": 0.393076
+    },
+    {
+     "id": "5a6a949e4bdd3bf3",
+     "score": 0.386351
+    }
+   ],
+   "退课扣手续费": [
+    {
+     "id": "455a574d21d5f177",
+     "score": 0.571464
+    },
+    {
+     "id": "288e893808ec6c72",
+     "score": 0.503112
+    },
+    {
+     "id": "5a6a949e4bdd3bf3",
+     "score": 0.44475
+    },
+    {
+     "id": "321306a733b20f99",
+     "score": 0.439884
+    },
+    {
+     "id": "bd0cfc88103617d8",
+     "score": 0.418986
+    }
+   ],
+   "原支付渠道已注销": [
+    {
+     "id": "3778a4bb569b5344",
+     "score": 0.463278
+    },
+    {
+     "id": "b06247951805d21d",
+     "score": 0.454783
+    },
+    {
+     "id": "51ec05bd90d6709d",
+     "score": 0.373552
+    },
+    {
+     "id": "3ca0312e88cfa888",
+     "score": 0.368867
+    },
+    {
+     "id": "ace22898d842a200",
+     "score": 0.35419
+    }
+   ],
+   "预约开课提醒迟到": [
+    {
+     "id": "0797090c1b580270",
+     "score": 0.530067
+    },
+    {
+     "id": "f5341844040dccf2",
+     "score": 0.519349
+    },
+    {
+     "id": "49e0590aa49b2410",
+     "score": 0.453793
+    },
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.418638
+    },
+    {
+     "id": "cbcf355b8c6aba70",
+     "score": 0.418241
+    }
+   ],
+   "营销消息关不掉": [
+    {
+     "id": "af1e41d806ad4d27",
+     "score": 0.457661
+    },
+    {
+     "id": "df2e063421a26968",
+     "score": 0.435448
+    },
+    {
+     "id": "3a2da1d04bb83c72",
+     "score": 0.351259
+    },
+    {
+     "id": "dfed2842332351b2",
+     "score": 0.350379
+    },
+    {
+     "id": "60962f7f82c268be",
+     "score": 0.332773
+    }
+   ],
+   "作业变更没提醒": [
+    {
+     "id": "2ce3fa28f18c388a",
+     "score": 0.527717
+    },
+    {
+     "id": "ffccb7e013f911de",
+     "score": 0.502417
+    },
+    {
+     "id": "fa31bf1c5538720c",
+     "score": 0.494835
+    },
+    {
+     "id": "0844ee6aaf5da2fd",
+     "score": 0.483856
+    },
+    {
+     "id": "5d7ea2e843c8cbbb",
+     "score": 0.466548
+    }
+   ],
+   "跨端进度不一致": [
+    {
+     "id": "f7b2c9e169392bbd",
+     "score": 0.407531
+    },
+    {
+     "id": "2fd53223e1490fc5",
+     "score": 0.398003
+    },
+    {
+     "id": "4ce6623e0ec7e130",
+     "score": 0.381723
+    },
+    {
+     "id": "ace4b6c2898dd1ee",
+     "score": 0.368232
+    },
+    {
+     "id": "b3f8d27c22a82c80",
+     "score": 0.354095
+    }
+   ],
+   "完课状态回退": [
+    {
+     "id": "68e19f1d4bea8cf1",
+     "score": 0.402621
+    },
+    {
+     "id": "f5341844040dccf2",
+     "score": 0.382635
+    },
+    {
+     "id": "ab0295e90e487527",
+     "score": 0.377908
+    },
+    {
+     "id": "455a574d21d5f177",
+     "score": 0.371959
+    },
+    {
+     "id": "b31cf79f09fe98d3",
+     "score": 0.370468
+    }
+   ],
+   "双语字幕重叠": [
+    {
+     "id": "f115d448b6a97773",
+     "score": 0.476549
+    },
+    {
+     "id": "b6746360c5aa3288",
+     "score": 0.472489
+    },
+    {
+     "id": "90a697164e84f156",
+     "score": 0.468197
+    },
+    {
+     "id": "22b8438d8c85453e",
+     "score": 0.432248
+    },
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.428273
+    }
+   ],
+   "字幕时间偏移": [
+    {
+     "id": "45b6b98d418bdd77",
+     "score": 0.445472
+    },
+    {
+     "id": "f8255e95f6811c2d",
+     "score": 0.440279
+    },
+    {
+     "id": "54a39e5a75699dd2",
+     "score": 0.440278
+    },
+    {
+     "id": "4ce5f7633cffc210",
+     "score": 0.392871
+    },
+    {
+     "id": "90a697164e84f156",
+     "score": 0.376794
+    }
+   ],
+   "笔记导出缺图": [
+    {
+     "id": "89ca3c82fe208b76",
+     "score": 0.568444
+    },
+    {
+     "id": "6a66cdef9a89a6a6",
+     "score": 0.567998
+    },
+    {
+     "id": "f48b8521b550f345",
+     "score": 0.43888
+    },
+    {
+     "id": "dbab69e23f67503a",
+     "score": 0.436948
+    },
+    {
+     "id": "ee477c448d4cfb2d",
+     "score": 0.410937
+    }
+   ]
+  }
+ }
+}

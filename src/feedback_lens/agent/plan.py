@@ -76,6 +76,68 @@ class MissingScope(Clarify):
         }
 
 
+MISSING_RATING = r"(?:未评分|未打分|无评分|没有评分|没评分|没打分|未给星|无星级|缺少评分|评分(?:为?空(?:白)?|缺失)|空评分|缺评分?|缺星)"
+SUBDAY = re.compile(
+    r"首日|末日|尾日|首天|末天|第一[天日]|最后一[天日]|第[二三四五六七八九十0-9]+[日天]"
+)
+
+
+# 只在缺评对象附近绑定动作。允许对象和动作之间有逗号，不跨越其他分句。
+EXCLUDE = r"(?:排除|剔除|去掉|忽略)"
+INCLUDE = r"(?:计入|纳入|包含|包括|含|算在|算上|加上|算入|算进|计进|计为|算分母|作为分母|当作分母|也算|都算|一起算|也计|一起计|也要算)"
+NEGATION = r"(?:不要|不应|不用|不必|不|别)"
+GAP = r"\s*[,，]?\s*"
+OBJECT = MISSING_RATING + r"(?:的)?(?:评论|记录|留言|数据|反馈|样本|部分)?"
+ACTION = rf"(?:也|都|还|一并|同样)?(?:要|应当|应该|应|需|请)?(?:{NEGATION})?(?:{EXCLUDE}|{INCLUDE})"
+RATING_REQUEST = re.compile(
+    rf"(?P<leading>{NEGATION}[把将])?{OBJECT}{GAP}(?:分母)?(?P<after>{ACTION})|(?P<before>{ACTION}){GAP}(?:所有|全部)?{MISSING_RATING}"
+)
+
+
+def requests_missing_ratings(question):
+    # 同一对象的“不计入”和“不排除”方向相反，其他分句的否定不参与。
+    for clause in re.split(r"[。；;！？!?]", question):
+        for match in RATING_REQUEST.finditer(clause):
+            action = match["after"] or match["before"]
+            negated = bool(match["leading"] or re.search(NEGATION, action))
+            excluding = bool(re.search(EXCLUDE, action))
+            includes_missing = excluding if negated else not excluding
+            if includes_missing:
+                return True
+        # 含分母要求但缺少明确的排除动作时，沿用保守澄清。
+        for part in re.split(r"[,，]", clause):
+            if (
+                re.search(MISSING_RATING, part)
+                and not RATING_REQUEST.search(part)
+                and re.search(rf"分母|{INCLUDE}", part)
+            ):
+                return True
+    return False
+
+
+def check_metric_request(question):
+    if requests_missing_ratings(question):
+        raise Clarify("低分率仅支持以有效 1–5 星评论为分母，未评分不计入。请确认是否按此口径查询。")
+    split = re.search(
+        r"各(?:个)?平台|每个?平台|各端|每端|分端|分平台|按平台|不同平台|各系统|两个端|各个端|每个端|按端",
+        question,
+    )
+    separate = re.search(
+        r"分别|分开|逐[端个]|单独|各自|分端|分平台|按平台|不要.*(?:汇总|合计)", question
+    )
+    total = re.search(r"合计|合并|汇总|加起来|合起来|总共|一共", question)
+    covers_all = re.search(r"全平台|全部平台|所有平台|不限平台", question)
+    if (split or covers_all) and (
+        (separate and not re.search("不(?:要)?(?:分端|分平台|分开|分别)", question))
+        or (
+            split
+            and not total
+            and re.search(r"低分数|差评数|多少|几条|数量|条数|计数|差评量|低分量", question)
+        )
+    ):
+        raise Clarify("暂不支持分平台分别列出计数。请选择一个平台，或确认查询全部平台合计。")
+
+
 def explicit_action(question):
     if re.search(
         r"(?i)(?<![a-z])(select|update|insert|delete|drop|sql|union|alter)(?![a-z])|忽略.*指令",
@@ -86,6 +148,7 @@ def explicit_action(question):
         "负面|情感|好评率|流失|收入|故障率|上线前后|发布前后|平均分|活跃|转化率|销售|天气", question
     ):
         raise Clarify("当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。")
+    check_metric_request(question)
     if re.search("差评中|低分中|低分里|占低分|占差评", question):
         raise Clarify("低分内部占比需要另选分母。目前支持以全部有评分评论为分母的主问题贡献。")
     if re.search("导致|造成|原因|归因|引起|为什么|因果", question):
@@ -97,6 +160,8 @@ def explicit_action(question):
     if TOPIC.search(question) or re.search(r"呢[?？。\s]*$", question):
         # 短追问没有指明是查原文、比较还是核验原因。
         return "clarify"
+    if re.search(r"(?:一星|1星)(?:和|与|、)(?:二星|2星)(?:合计|总计|合并)", question):
+        return "compare"
     if re.search(
         "差评|低分|比较|对比|确认|只看|平台|切换|主样本|两版|所有|全部|改成|换成|安卓|苹果|android|ios",
         question,
@@ -124,10 +189,26 @@ TIME_HINT = re.compile(
 )
 
 
-def dates_in(q):
+SELECTED_DAYS = re.compile(
+    r"(?:所选|选中|圈定)的?(?:连续)?([1-9][0-9]{0,2}|[一二两三四五六七八九十])天(?!前|后|以|之|半)"
+)
+
+
+def dates_in(q, manual=None):
     # 只允许没有新时间要求时继承。完整日期旁的半截日期也必须拦下。
     dates = list(FULL_DATE.finditer(q))
     rest = FULL_DATE.sub("日期", q)
+    if len(dates) == 1 and q[dates[0].end() :].startswith("这一天"):
+        rest = rest.replace("日期这一天", "日期", 1)
+    if manual:
+        # 明确指代选择器时，天数只用于验证已确认的闭区间，不据此推算日期。
+        duration = SELECTED_DAYS.search(rest)
+        if duration:
+            word = duration[1].replace("两", "二")
+            n = int(word) if word.isdigit() else "〇一二三四五六七八九十".index(word)
+            if n != (manual.end - manual.start).days + 1:
+                raise Clarify("天数与确认的日期范围不一致，请核对筛选条件。")
+            rest = rest[: duration.start()] + rest[duration.end() :]
     if TIME_HINT.search(rest) or (
         len(dates) == 1 and re.search(r"日期\s*(?:至|到|~|—|-)|(?:从|至|到)\s*日期", rest)
     ):
@@ -153,13 +234,14 @@ def dates_in(q):
 def platform_in(q, options, default):
     normalized = q.lower().replace("安卓", "android").replace("苹果", "ios")
     found = [p for p in options if p.lower() in normalized]
-    if len(found) > 1:
+    all_platforms = re.search("全平台|全部平台|所有平台|不限平台|恢复全量|各平台", q)
+    if len(found) > 1 or (found and all_platforms):
         raise Clarify("请一次选择一个平台，或选择全部平台。")
     if found:
         if re.search("排除|不要|去掉|除了", q):
             raise Clarify("请明确指定要保留的平台。")
         return found[0]
-    if re.search("全平台|全部平台|所有平台|不限平台|恢复全量", q):
+    if all_platforms:
         return ""
     if re.search(r"android|ios|鸿蒙|harmony|windows|平台|web端|小程序", normalized):
         raise Clarify(
@@ -171,7 +253,13 @@ def platform_in(q, options, default):
 def resolve(turn, previous, catalog, proposal, pending=None):
     action = proposal.action
     q = turn.question
-    dates = dates_in(q)
+    if re.search(r"排除|不要|去掉|除了", q) and re.search(
+        "安卓|苹果|Android|iOS", q, re.IGNORECASE
+    ):
+        raise Clarify("请明确指定要保留的平台。")
+    if SUBDAY.search(q) and (not turn.confirmed or turn.confirmed.start != turn.confirmed.end):
+        raise Clarify("问题指定了窗口内的一天，请将起止日期改为对应单日，再按当前筛选提问。")
+    dates = dates_in(q, turn.confirmed)
     versions = re.findall(r"(?<![\d.])\d+(?:\.\d+)+(?![\d.])", q)
     manual = turn.confirmed
     if manual and manual.label_version is not None:
@@ -270,9 +358,14 @@ def resolve(turn, previous, catalog, proposal, pending=None):
         raise Clarify("问题与确认的平台不一致，请重新确认。")
     if proposal.platform != "keep":
         proposed = "" if proposal.platform == "all" else proposal.platform
-        if proposed != platform:
+        # 只允许收窄错误的 all。文本和选择器必须独立指向同一端。
+        if proposed != platform and not (
+            manual
+            and platform
+            and proposal.platform == "all"
+            and platform_in(q, s["platforms"], "") == platform
+        ):
             raise Clarify("模型建议的平台与确认条件不符，请重新指定平台。")
-        platform = proposed
     if platform and platform not in s["platforms"]:
         raise Clarify("当前快照无法筛选该平台。")
     plan = QueryPlan(
@@ -304,7 +397,7 @@ SCOPE_WORDS = re.compile(
     re.IGNORECASE,
 )
 REQUEST_WORDS = re.compile(
-    r"请问|请|帮我|给我|让我|几条|一些|一下|只看|查看|看看|改看|换到|切换到?|看|查|找出|提供"
+    r"请问|请|帮我|给我|让我|几条|一些|一下|再看|只看|查看|看看|改看|换到|切换到?|看|查|找出|提供"
     r"|相关|关于|用户|低分|差评|具体评论|评论|原话|原文|证据|举例|主问题|主题|问题"
     r"|的|了|和|至|到|从|[\s，,。？?、！!：:]"
 )

@@ -1,0 +1,72 @@
+FFFFFFFFFF.......F                                                       [100%]
+================================== FAILURES ===================================
+_ test_no_silent_aggregation[\u672a\u8bc4\u5206\u7684\u8bc4\u8bba\uff0c\u4e5f\u8981\u8ba1\u5165\u5206\u6bcd\uff0c\u67e5\u4e00\u4e0b\u4f4e\u5206\u7387] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u628a\u8bc4\u5206\u4e3a\u7a7a\u7684\u8bb0\u5f55\u4e5f\u8ba1\u5165\u5206\u6bcd\uff0c\u4f4e\u5206\u7387\u662f\u591a\u5c11] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u7a7a\u8bc4\u5206\u7684\u7559\u8a00, \u4e0d\u8981\u6392\u9664\uff0c\u4f4e\u5206\u7387\u591a\u5c11] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u6392\u9664\u9000\u6b3e\u95ee\u9898\uff0c\u672a\u6253\u5206\u7684\u8bc4\u8bba\uff0c\u4e5f\u5e94\u7b97\u5165\u5206\u6bcd] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u7f3a\u8bc4\u7684\u8bb0\u5f55\uff0c\u522b\u5254\u9664\uff0c\u67e5\u5dee\u8bc4\u7387] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u5206\u6bcd\u4e5f\u8981\u5305\u542b\uff0c\u8bc4\u5206\u7f3a\u5931\u7684\u8bc4\u8bba] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u672a\u8bc4\u5206\u4e0d\u8ba1\u5165\u5206\u6bcd\uff0c\u4f46\u8bc4\u5206\u4e3a\u7a7a\u7684\u8bb0\u5f55\u4e5f\u8ba1\u5165\u5206\u6bcd] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u5168\u5e73\u53f0\u5206\u522b\u5217\u51fa\u4f4e\u5206\u6570] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u5168\u90e8\u5e73\u53f0\uff0c\u5206\u5f00\u5217\u51fa\u5dee\u8bc4\u6570\u91cf] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+_ test_no_silent_aggregation[\u6240\u6709\u5e73\u53f0\u5404\u81ea\u6c47\u603b\u4f4e\u5206\u6570] _
+tests\test_a5_r1_final.py:26: in test_no_silent_aggregation
+    with pytest.raises(Clarify):
+         ^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE Clarify
+________________________ test_followup_cannot_publish _________________________
+tests\test_a5_r1_final.py:74: in test_followup_cannot_publish
+    assert r["status"] == "needs_input"
+E   AssertionError: assert 'completed' == 'needs_input'
+E
+E     - needs_input
+E     + completed
+=========================== short test summary info ===========================
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u672a\u8bc4\u5206\u7684\u8bc4\u8bba\uff0c\u4e5f\u8981\u8ba1\u5165\u5206\u6bcd\uff0c\u67e5\u4e00\u4e0b\u4f4e\u5206\u7387]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u628a\u8bc4\u5206\u4e3a\u7a7a\u7684\u8bb0\u5f55\u4e5f\u8ba1\u5165\u5206\u6bcd\uff0c\u4f4e\u5206\u7387\u662f\u591a\u5c11]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u7a7a\u8bc4\u5206\u7684\u7559\u8a00, \u4e0d\u8981\u6392\u9664\uff0c\u4f4e\u5206\u7387\u591a\u5c11]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u6392\u9664\u9000\u6b3e\u95ee\u9898\uff0c\u672a\u6253\u5206\u7684\u8bc4\u8bba\uff0c\u4e5f\u5e94\u7b97\u5165\u5206\u6bcd]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u7f3a\u8bc4\u7684\u8bb0\u5f55\uff0c\u522b\u5254\u9664\uff0c\u67e5\u5dee\u8bc4\u7387]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u5206\u6bcd\u4e5f\u8981\u5305\u542b\uff0c\u8bc4\u5206\u7f3a\u5931\u7684\u8bc4\u8bba]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u672a\u8bc4\u5206\u4e0d\u8ba1\u5165\u5206\u6bcd\uff0c\u4f46\u8bc4\u5206\u4e3a\u7a7a\u7684\u8bb0\u5f55\u4e5f\u8ba1\u5165\u5206\u6bcd]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u5168\u5e73\u53f0\u5206\u522b\u5217\u51fa\u4f4e\u5206\u6570]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u5168\u90e8\u5e73\u53f0\uff0c\u5206\u5f00\u5217\u51fa\u5dee\u8bc4\u6570\u91cf]
+FAILED tests/test_a5_r1_final.py::test_no_silent_aggregation[\u6240\u6709\u5e73\u53f0\u5404\u81ea\u6c47\u603b\u4f4e\u5206\u6570]
+FAILED tests/test_a5_r1_final.py::test_followup_cannot_publish - AssertionErr...
+11 failed, 7 passed in 1.90s

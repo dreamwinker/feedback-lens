@@ -1,0 +1,52 @@
+{
+ "id": "D15",
+ "turns": [
+  {
+   "allowed": [
+    "keep"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 345,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"keep\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 485,
+    "proposal": {
+     "action": "explain",
+     "platform": "keep"
+    },
+    "action": "explain",
+    "status": "needs_input",
+    "answer": "操作与问题不一致，请明确要查看原文、主问题贡献还是核验原因。",
+    "sql_templates": [],
+    "run_id": "02dd6e4daa174638a1c4d52404e18e85",
+    "session_id": "c1f671fe02214554ae011c1b354eee68",
+    "parent_id": null,
+    "question": "播放卡顿举例",
+    "tools": []
+   },
+   "ms": 519.99
+  }
+ ],
+ "ms": 521.05,
+ "tickets": {},
+ "receipts": []
+}

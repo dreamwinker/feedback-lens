@@ -164,6 +164,8 @@ def run_tools(conn, turn, session, planner, result, trace, active):
         lambda pair: pair[0].model_dump(mode="json"),
     )
     result.pop("choices")
+    if proposal.platform == "all" and plan.filters.platform:
+        result["platform_correction"] = "按用户问句和已确认筛选限定单一平台"
     scope = plan.to_scope()
     if action in ("evidence", "cause"):
         label = next(s["label"] for s in choices if s["id"] == plan.snapshot_id)

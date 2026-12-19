@@ -1,0 +1,50 @@
+FFFFF.......F                                                            [100%]
+================================== FAILURES ===================================
+___________________________ test_explicit_platform ____________________________
+tests\test_a5.py:24: in test_explicit_platform
+    assert r["proposal"]["platform"]=="all" and r["scope"]["platform"]=="iOS"
+                                                ^^^^^^^^^^
+E   KeyError: 'scope'
+_ test_confirmed_duration[\u6240\u9009\u8fde\u7eed\u4e09\u5929\u7684\u4f4e\u5206\u7387] _
+tests\test_a5.py:31: in test_confirmed_duration
+    assert ask(q)["status"]=="completed"
+E   AssertionError: assert 'needs_input' == 'completed'
+E
+E     - completed
+E     + needs_input
+_ test_confirmed_duration[\u9009\u4e2d\u76843\u5929\u5185\u5dee\u8bc4\u6709\u591a\u5c11] _
+tests\test_a5.py:31: in test_confirmed_duration
+    assert ask(q)["status"]=="completed"
+E   AssertionError: assert 'needs_input' == 'completed'
+E
+E     - completed
+E     + needs_input
+__ test_confirmed_duration[\u5708\u5b9a\u4e09\u5929\u7684\u4f4e\u5206\u6570] __
+tests\test_a5.py:31: in test_confirmed_duration
+    assert ask(q)["status"]=="completed"
+E   AssertionError: assert 'needs_input' == 'completed'
+E
+E     - completed
+E     + needs_input
+_ test_confirmed_duration[\u4e00\u661f\u4e0e\u4e8c\u661f\u5408\u8ba1\u5360\u6bd4] _
+tests\test_a5.py:31: in test_confirmed_duration
+    assert ask(q)["status"]=="completed"
+E   AssertionError: assert 'needs_input' == 'completed'
+E
+E     - completed
+E     + needs_input
+____________________________ test_day_and_evidence ____________________________
+tests\test_a5.py:38: in test_day_and_evidence
+    assert ask("2026年11月2日这一天低分率",days=1)["status"]=="completed"
+E   AssertionError: assert 'needs_input' == 'completed'
+E
+E     - completed
+E     + needs_input
+=========================== short test summary info ===========================
+FAILED tests/test_a5.py::test_explicit_platform - KeyError: 'scope'
+FAILED tests/test_a5.py::test_confirmed_duration[\u6240\u9009\u8fde\u7eed\u4e09\u5929\u7684\u4f4e\u5206\u7387]
+FAILED tests/test_a5.py::test_confirmed_duration[\u9009\u4e2d\u76843\u5929\u5185\u5dee\u8bc4\u6709\u591a\u5c11]
+FAILED tests/test_a5.py::test_confirmed_duration[\u5708\u5b9a\u4e09\u5929\u7684\u4f4e\u5206\u6570]
+FAILED tests/test_a5.py::test_confirmed_duration[\u4e00\u661f\u4e0e\u4e8c\u661f\u5408\u8ba1\u5360\u6bd4]
+FAILED tests/test_a5.py::test_day_and_evidence - AssertionError: assert 'need...
+6 failed, 7 passed in 6.59s

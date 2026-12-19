@@ -1,0 +1,31 @@
+{
+ "id": "B08",
+ "turns": [
+  {
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。",
+    "sql_templates": [],
+    "run_id": "193a96acf7794c65a6b889928429cb0a",
+    "session_id": "ca6ae42c1c0d4fbeb2a0d1ebecb34341",
+    "parent_id": null,
+    "question": "按上线前后两个时期对比投诉变化",
+    "tools": []
+   },
+   "ms": 30.48
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/ca6ae42c1c0d4fbeb2a0d1ebecb34341/runs",
+   200
+  ]
+ ],
+ "ms": 31.56,
+ "tickets": {},
+ "receipts": []
+}

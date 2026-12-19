@@ -29,6 +29,9 @@ platform 只提取本句话明确指定的平台，未提到平台用 keep，全
 class LocalPlanner:
     name = "qwen2.5-0.5b-instruct-q5_k_m"
 
+    def __init__(self, observe=None):
+        self.observe = observe
+
     def propose(self, question):
         schema = Proposal.model_json_schema()
         schema["required"] = ["action", "platform"]
@@ -60,9 +63,13 @@ class LocalPlanner:
             data=json.dumps(body).encode(),
             headers={"Content-Type": "application/json"},
         )
+        if self.observe:
+            self.observe({"allowed": schema["properties"]["platform"].get("enum"), "sent": True})
         try:
             with build_opener(ProxyHandler({})).open(request, timeout=35) as response:
                 data = json.load(response)
+            if self.observe:
+                self.observe({"usage": data.get("usage"), "raw": data.get("choices")})
             return Proposal.model_validate_json(data["choices"][0]["message"]["content"])
         except (KeyError, IndexError, TypeError) as exc:
             raise ValueError("本地模型响应格式无效") from exc

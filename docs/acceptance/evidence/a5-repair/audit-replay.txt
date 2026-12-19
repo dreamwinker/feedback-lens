@@ -1,0 +1,2 @@
+docs\acceptance\evidence\a5-repair\replay\rules {'api': 104, 'pre_guard': 4, 'action_edit': 0, 'platform_edit': 0, 'finished': 60, 'positions': 66, 'empty': 1, 'cause': 3, 'report': 12, 'ticket': 3}
+docs\acceptance\evidence\a5-repair\replay\qwen {'api': 104, '原错最终对': 18, 'raw_joint': 31, 'joint_n': 60, 'pre_guard': 4, 'action_edit': 23, 'platform_edit': 8, 'finished': 60, '原对最终对': 34, '原对最终错': 5, '原错最终错': 6, 'positions': 66, 'empty': 1, 'cause': 3, 'report': 12, 'ticket': 3}

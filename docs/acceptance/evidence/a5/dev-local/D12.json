@@ -1,0 +1,53 @@
+{
+ "id": "D12",
+ "turns": [
+  {
+   "allowed": [
+    "keep"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 344,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"keep\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 450,
+    "proposal": {
+     "action": "explain",
+     "platform": "keep"
+    },
+    "action": "clarify",
+    "correction": "未指定操作，请确认查询意图",
+    "status": "needs_input",
+    "answer": "请说明要比较低分率、拆解主问题，还是查看低分原文。",
+    "sql_templates": [],
+    "run_id": "2bd4183b7efa4a4f830f1b805b66b67e",
+    "session_id": "a65af29e4fc6440e96f3ce2e4267ac9a",
+    "parent_id": null,
+    "question": "退款呢？",
+    "tools": []
+   },
+   "ms": 515.66
+  }
+ ],
+ "ms": 516.72,
+ "tickets": {},
+ "receipts": []
+}

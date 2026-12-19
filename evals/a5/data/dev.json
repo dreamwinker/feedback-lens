@@ -1,0 +1,336 @@
+[
+ {
+  "id": "D01",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "周报请列低分率",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D02",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "给安卓月初这段的差评数",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-01",
+     "end": "2026-06-02"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D03",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "苹果端低分请核算",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-02",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D04",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "核算尾段差评比例",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-06",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D05",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "请倒序比较低分率",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.8",
+     "target": "4.7",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D06",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "周报要附主问题拆解",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D07",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "前三日主问题分布表",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-03"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D08",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "仅安卓低分情况",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D09",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "单日苹果低分率复核",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "iOS",
+     "start": "2026-06-03",
+     "end": "2026-06-03"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D10",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "这能衡量销售情况吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D11",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "换成看活跃情况行吗",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D12",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "退款呢？",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-01",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D13",
+  "data": "trial",
+  "turns": [
+   {
+    "question": "提供3.1版的低分原话",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D14",
+  "data": "trial",
+  "turns": [
+   {
+    "question": "看看3.2版的具体评论",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D15",
+  "data": "trial",
+  "turns": [
+   {
+    "question": "播放卡顿举例",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "platform": "",
+     "start": "2026-11-02",
+     "end": "2026-11-08"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D16",
+  "data": "trial",
+  "turns": [],
+  "op": "draft",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ },
+ {
+  "id": "D17",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "对比这几天的低分率",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-04",
+     "end": "2026-06-06"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D18",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "横向比较安卓差评",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "Android",
+     "start": "2026-06-02",
+     "end": "2026-06-04"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D19",
+  "data": "pilot",
+  "turns": [
+   {
+    "question": "这份日报按筛选条查低分率",
+    "confirmed": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "platform": "",
+     "start": "2026-06-07",
+     "end": "2026-06-07"
+    }
+   }
+  ]
+ },
+ {
+  "id": "D20",
+  "data": "trial",
+  "turns": [],
+  "op": "retry",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "platform": "",
+   "start": "2026-11-02",
+   "end": "2026-11-08"
+  }
+ }
+]

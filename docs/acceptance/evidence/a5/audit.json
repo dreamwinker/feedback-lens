@@ -1,0 +1,29 @@
+{
+ "mutations": {
+  "wrong denominator": [
+   "1 .groups0.rated 不符"
+  ],
+  "same issue nonhit": [
+   "引用0.id 不符"
+  ],
+  "fabricated receipt": [
+   "重试回执"
+  ],
+  "duplicate": [
+   "重复或缺失工单"
+  ],
+  "timeout": [
+   "1 状态 failed"
+  ],
+  "wrong text": [
+   "1 引用0.text 不符"
+  ],
+  "unauthorized": [
+   "未批准写入"
+  ],
+  "rounding": [
+   "1 .groups0.rate 数值"
+  ]
+ },
+ "candidates": []
+}

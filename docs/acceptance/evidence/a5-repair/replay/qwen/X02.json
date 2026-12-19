@@ -1,0 +1,59 @@
+{
+ "id": "X02",
+ "turns": [
+  {
+   "allowed": [
+    "keep"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 357,
+    "total_tokens": 367,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"compare\",\"platform\":\"keep\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 797,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "status": "needs_input",
+    "answer": "操作与问题不一致，请明确要查看原文、主问题贡献还是核验原因。",
+    "sql_templates": [],
+    "run_id": "ae9f485bc8a444c283bfdecc720590ef",
+    "session_id": "ae3ba04b15024501b1c3a86780b6825e",
+    "parent_id": null,
+    "question": "从3.2到3.1反向拆解各类低分贡献",
+    "tools": []
+   },
+   "ms": 852.07
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/ae3ba04b15024501b1c3a86780b6825e/runs",
+   200
+  ]
+ ],
+ "ms": 854.77,
+ "tickets": {},
+ "receipts": []
+}

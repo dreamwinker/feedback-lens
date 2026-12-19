@@ -1,0 +1,352 @@
+{
+ "id": "M01",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "start": "2026-06-01",
+     "end_exclusive": "2026-06-08",
+     "filters": {
+      "channel": "spring",
+      "platform": "Android"
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "platform": "Android"
+    },
+    "metrics": {
+     "query_id": "5e96f9e57b68",
+     "groups": [
+      {
+       "version": "4.7",
+       "rated": 64,
+       "low": 8,
+       "missing": 1,
+       "rate": 12.5
+      },
+      {
+       "version": "4.8",
+       "rated": 96,
+       "low": 27,
+       "missing": 3,
+       "rate": 28.12
+      }
+     ],
+     "delta": 15.62,
+     "issues": [
+      {
+       "issue": "未分类",
+       "counts": [
+        8,
+        27
+       ],
+       "shares": [
+        12.5,
+        28.12
+       ],
+       "delta": 15.62
+      }
+     ],
+     "summary": null,
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        12.5,
+        28.12
+       ],
+       "rated": [
+        64,
+        96
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "低分率从 4.7 版 8/64（12.5%） 到 4.8 版 27/96（28.12%），变化 +15.62 个百分点。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "platform": "Android",
+     "end_exclusive": "2026-06-08"
+    },
+    "run_id": "fd12ed7033b14bb2a95ae87b3168da8c",
+    "session_id": "83c883c85ebc48ec8d1eb42e52acf6b5",
+    "parent_id": null,
+    "question": "安卓分母和低分数各列一列",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "4.7",
+        "4.8"
+       ],
+       "start": "2026-06-01",
+       "end_exclusive": "2026-06-08",
+       "filters": {
+        "channel": "spring",
+        "platform": "Android"
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 6,
+      "summary": {
+       "query_id": "5e96f9e57b68",
+       "groups": [
+        {
+         "version": "4.7",
+         "rated": 64,
+         "low": 8,
+         "missing": 1,
+         "rate": 12.5
+        },
+        {
+         "version": "4.8",
+         "rated": 96,
+         "low": 27,
+         "missing": 3,
+         "rate": 28.12
+        }
+       ],
+       "delta": 15.62
+      }
+     }
+    ]
+   },
+   "ms": 51.7
+  },
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "start": "2026-06-01",
+     "end_exclusive": "2026-06-08",
+     "filters": {
+      "channel": "spring",
+      "platform": ""
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "platform": ""
+    },
+    "metrics": {
+     "query_id": "aefd7390b993",
+     "groups": [
+      {
+       "version": "4.7",
+       "rated": 120,
+       "low": 22,
+       "missing": 3,
+       "rate": 18.33
+      },
+      {
+       "version": "4.8",
+       "rated": 144,
+       "low": 33,
+       "missing": 7,
+       "rate": 22.92
+      }
+     ],
+     "delta": 4.58,
+     "issues": [
+      {
+       "issue": "未分类",
+       "counts": [
+        22,
+        33
+       ],
+       "shares": [
+        18.33,
+        22.92
+       ],
+       "delta": 4.58
+      }
+     ],
+     "summary": null,
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        12.5,
+        28.12
+       ],
+       "rated": [
+        64,
+        96
+       ]
+      },
+      {
+       "platform": "iOS",
+       "rates": [
+        25.0,
+        12.5
+       ],
+       "rated": [
+        56,
+        48
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "低分率从 4.7 版 22/120（18.33%） 到 4.8 版 33/144（22.92%），变化 +4.58 个百分点。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "4.7",
+     "target": "4.8",
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "platform": "",
+     "end_exclusive": "2026-06-08"
+    },
+    "run_id": "650e2a8b21d44abe82a7deb9658ef0c7",
+    "session_id": "83c883c85ebc48ec8d1eb42e52acf6b5",
+    "parent_id": "fd12ed7033b14bb2a95ae87b3168da8c",
+    "question": "合并回全平台再算一次低分率",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "4.7",
+        "4.8"
+       ],
+       "start": "2026-06-01",
+       "end_exclusive": "2026-06-08",
+       "filters": {
+        "channel": "spring",
+        "platform": ""
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 4,
+      "summary": {
+       "query_id": "aefd7390b993",
+       "groups": [
+        {
+         "version": "4.7",
+         "rated": 120,
+         "low": 22,
+         "missing": 3,
+         "rate": 18.33
+        },
+        {
+         "version": "4.8",
+         "rated": 144,
+         "low": 33,
+         "missing": 7,
+         "rate": 22.92
+        }
+       ],
+       "delta": 4.58
+      }
+     }
+    ]
+   },
+   "ms": 49.21
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/83c883c85ebc48ec8d1eb42e52acf6b5/runs",
+   200
+  ],
+  [
+   "POST",
+   "/sessions/83c883c85ebc48ec8d1eb42e52acf6b5/runs",
+   200
+  ]
+ ],
+ "ms": 102.97,
+ "tickets": {},
+ "receipts": []
+}

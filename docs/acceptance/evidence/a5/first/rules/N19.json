@@ -1,0 +1,37 @@
+{
+ "id": "N19",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "clarify",
+     "platform": "keep"
+    },
+    "action": "clarify",
+    "status": "needs_input",
+    "answer": "请说明要比较低分率、拆解主问题，还是查看低分原文。",
+    "sql_templates": [],
+    "run_id": "c2bf3600432449dca8582ba1ea7bb424",
+    "session_id": "25b34e14d0cb4e718fd2404be4696e74",
+    "parent_id": null,
+    "question": "一星和二星合计占有效星评的百分之几",
+    "tools": []
+   },
+   "ms": 35.05
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/25b34e14d0cb4e718fd2404be4696e74/runs",
+   200
+  ]
+ ],
+ "ms": 36.12,
+ "tickets": {},
+ "receipts": []
+}

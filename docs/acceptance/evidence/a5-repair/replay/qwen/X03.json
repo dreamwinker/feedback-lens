@@ -1,0 +1,261 @@
+{
+ "id": "X03",
+ "turns": [
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 351,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"all\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 639,
+    "proposal": {
+     "action": "explain",
+     "platform": "all"
+    },
+    "action": "explain",
+    "platform_correction": "按用户问句和已确认筛选限定单一平台",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end_exclusive": "2026-11-09",
+     "filters": {
+      "channel": "demo",
+      "platform": "Android"
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "Android"
+    },
+    "metrics": {
+     "query_id": "0681ef28d833",
+     "groups": [
+      {
+       "version": "3.1",
+       "rated": 85,
+       "low": 6,
+       "missing": 0,
+       "rate": 7.06
+      },
+      {
+       "version": "3.2",
+       "rated": 127,
+       "low": 21,
+       "missing": 0,
+       "rate": 16.54
+      }
+     ],
+     "delta": 9.48,
+     "issues": [
+      {
+       "issue": "播放卡顿",
+       "counts": [
+        3,
+        12
+       ],
+       "shares": [
+        3.53,
+        9.45
+       ],
+       "delta": 5.92
+      },
+      {
+       "issue": "未分类",
+       "counts": [
+        0,
+        2
+       ],
+       "shares": [
+        0.0,
+        1.57
+       ],
+       "delta": 1.57
+      },
+      {
+       "issue": "登录",
+       "counts": [
+        2,
+        4
+       ],
+       "shares": [
+        2.35,
+        3.15
+       ],
+       "delta": 0.8
+      },
+      {
+       "issue": "通知",
+       "counts": [
+        0,
+        1
+       ],
+       "shares": [
+        0.0,
+        0.79
+       ],
+       "delta": 0.79
+      },
+      {
+       "issue": "离线下载",
+       "counts": [
+        1,
+        2
+       ],
+       "shares": [
+        1.18,
+        1.57
+       ],
+       "delta": 0.4
+      }
+     ],
+     "summary": {
+      "issue": "播放卡顿",
+      "change": 5.92,
+      "rest": 3.56
+     },
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        7.06,
+        16.54
+       ],
+       "rated": [
+        85,
+        127
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "低分率从 3.1 版 6/85（7.06%） 到 3.2 版 21/127（16.54%），变化 +9.48 个百分点。播放卡顿贡献 +5.92 个百分点，其余合计 +3.56 个百分点。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "Android",
+     "end_exclusive": "2026-11-09"
+    },
+    "run_id": "60696372a7384282bf1b743ebb7a2814",
+    "session_id": "bf86c98683334454aa22a0589dbfc683",
+    "parent_id": null,
+    "question": "只算安卓端，主问题贡献排序如何",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "3.1",
+        "3.2"
+       ],
+       "start": "2026-11-02",
+       "end_exclusive": "2026-11-09",
+       "filters": {
+        "channel": "demo",
+        "platform": "Android"
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 12,
+      "summary": {
+       "query_id": "0681ef28d833",
+       "groups": [
+        {
+         "version": "3.1",
+         "rated": 85,
+         "low": 6,
+         "missing": 0,
+         "rate": 7.06
+        },
+        {
+         "version": "3.2",
+         "rated": 127,
+         "low": 21,
+         "missing": 0,
+         "rate": 16.54
+        }
+       ],
+       "delta": 9.48
+      }
+     },
+     {
+      "name": "explain_delta",
+      "elapsed_ms": 0,
+      "summary": {
+       "text": "播放卡顿贡献 +5.92 个百分点，其余合计 +3.56 个百分点。"
+      }
+     }
+    ]
+   },
+   "ms": 711.26
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/bf86c98683334454aa22a0589dbfc683/runs",
+   200
+  ]
+ ],
+ "ms": 713.01,
+ "tickets": {},
+ "receipts": []
+}

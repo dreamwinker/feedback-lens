@@ -1,0 +1,71 @@
+{
+ "files_before": 660,
+ "changes": [
+  "docs/A5-reproduce.md",
+  "docs/learning/A5.md",
+  "src/feedback_lens/agent/plan.py",
+  "src/feedback_lens/web/index.html",
+  "src/feedback_lens/web/static/chat.js"
+ ],
+ "confirmed": 51,
+ "week": [
+  {
+   "low": 22,
+   "rated": 120,
+   "missing": 3
+  },
+  {
+   "low": 33,
+   "rated": 144,
+   "missing": 7
+  }
+ ],
+ "first": [
+  {
+   "low": 7,
+   "rated": 19,
+   "missing": 0
+  },
+  {
+   "low": 6,
+   "rated": 22,
+   "missing": 1
+  }
+ ],
+ "last": [
+  {
+   "low": 3,
+   "rated": 15,
+   "missing": 2
+  },
+  {
+   "low": 6,
+   "rated": 21,
+   "missing": 0
+  }
+ ],
+ "android": [
+  {
+   "low": 8,
+   "rated": 64,
+   "missing": 1
+  },
+  {
+   "low": 27,
+   "rated": 96,
+   "missing": 3
+  }
+ ],
+ "ios": [
+  {
+   "low": 14,
+   "rated": 56,
+   "missing": 2
+  },
+  {
+   "low": 6,
+   "rated": 48,
+   "missing": 4
+  }
+ ]
+}

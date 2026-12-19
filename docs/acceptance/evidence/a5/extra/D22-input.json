@@ -1,0 +1,17 @@
+{
+ "id": "D22",
+ "data": "pilot",
+ "turns": [
+  {
+   "question": "两版差评率各是多少，我想对照内部目标",
+   "confirmed": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "platform": "",
+    "start": "2026-06-03",
+    "end": "2026-06-06"
+   }
+  }
+ ]
+}

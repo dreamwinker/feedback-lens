@@ -1,0 +1,92 @@
+{
+ "id": "N13",
+ "turns": [
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 357,
+    "total_tokens": 367,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"compare\",\"platform\":\"Android\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 568,
+    "proposal": {
+     "action": "compare",
+     "platform": "Android"
+    },
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "double",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-19 16:18:02"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "c5d6dc7d6ef347d19288a8f04fc57330",
+    "session_id": "1c828008cdef4eedade40f80b983f92c",
+    "parent_id": null,
+    "question": "圈定四天的安卓评价，两版各自一二星有几条",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请明确起止日期，例如 2026-11-02 至 2026-11-08。"
+      }
+     }
+    ]
+   },
+   "ms": 643.3
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/1c828008cdef4eedade40f80b983f92c/runs",
+   200
+  ]
+ ],
+ "ms": 644.21,
+ "tickets": {},
+ "receipts": []
+}

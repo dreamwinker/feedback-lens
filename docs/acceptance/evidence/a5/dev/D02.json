@@ -1,0 +1,60 @@
+{
+ "id": "D02",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "pilot",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-19 16:14:45"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "3d011dcb5e90448a8cbeda3aecf1f3b8",
+    "session_id": "d5892a2fac974ecc9d45a5cbade1ea2b",
+    "parent_id": null,
+    "question": "给安卓月初这段的差评数",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请明确起止日期，例如 2026-11-02 至 2026-11-08。"
+      }
+     }
+    ]
+   },
+   "ms": 38.4
+  }
+ ],
+ "ms": 40.29,
+ "tickets": {},
+ "receipts": []
+}

@@ -1,6 +1,20 @@
 # Feedback Lens · 用户反馈与版本分析
 
-[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md) · [A3 反馈发现](docs/milestones/A3/README.md) · [A4 版本报告与本地工单](docs/milestones/A4/README.md)
+[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md) · [A3 反馈发现](docs/milestones/A3/README.md) · [A4 版本报告与本地工单](docs/milestones/A4/README.md) · [A5 评测与演示](docs/milestones/A5/README.md)
+
+## A5 评测与演示 · 2026-12-19 通过本地合成场景独立验收
+
+[首次验收报告](docs/acceptance/A5.md) · [逐题结果与失败记录](docs/acceptance/evidence/a5/cases.md) · [三分钟演示](docs/acceptance/evidence/a5/demo.mp4) · [中文学习笔记与定向返修](docs/learning/A5.md)
+
+| 评测批次 | 规则系统 | 本地 Qwen 系统 | 复核入口 |
+|---|---:|---:|---|
+| 首次独立测试 | 50/60 | 41/60 | [首次与返修复跑](docs/A5-reproduce.md) |
+| 同题最终回归 | 58/60 | 57/60 | [R1–R3 返修](docs/acceptance/A5-repair.md) · [R1 收尾与最终复跑](docs/acceptance/A5-R1-final.md) |
+| 另列的已知边界 | 16/16 | 16/16 | [逐题对照](docs/acceptance/evidence/a5-r1-final/comparison.tsv) · [收尾学习笔记](docs/learning/A5-R1-final.md) |
+
+首次查数分别为 15/20、12/20，均低于 18/20 目标。最终回归仍有 M05、X04 未通过，Qwen 系统另有 X02。60 题中 7 题为纯事务，其余 53 题有 51 题首轮带人工确认筛选。模型原始动作匹配 39/63。已知题回归无法估计真实用户成功率。模型业务评测使用 SQLite，工程回归在 SQLite 和 PostgreSQL 16.4 各通过 206 项。
+
+核验[最终冻结清单](docs/acceptance/evidence/a5-r1-final/freeze.json)时，需在 A5 版本准备本地 A4 分支和复跑指南指定的模型缓存。Git 按 LF 存储文本，最终校验器会统一换行。历史 before.json 记录原始字节，逐字节核对请使用归档前的原始交付包。复现旧行为请在独立副本根目录执行并检查实际加载的解析器路径，pytest 会自动加入项目 src。
 
 **A4 · 版本报告与本地工单**　[设计](docs/A4-design.md) · [学习](docs/learning/A4.md) · [报告检查点已通过](docs/acceptance/A4.2.md) · [A4.6 自测与独立复验](docs/acceptance/A4.6.md)
 

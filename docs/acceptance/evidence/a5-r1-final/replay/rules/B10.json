@@ -1,0 +1,47 @@
+{
+ "id": "B10",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "evidence",
+     "platform": "keep"
+    },
+    "action": "evidence",
+    "status": "needs_input",
+    "answer": "请一次选择一个主问题，或明确查看全部主题。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "fa615dd830aa400d9a73f36d79b81b1e",
+    "session_id": "327448d3523a43688a5c780268252b39",
+    "parent_id": null,
+    "question": "请给我登录和离线下载的低分证据",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请一次选择一个主问题，或明确查看全部主题。"
+      }
+     }
+    ]
+   },
+   "ms": 61.07
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/327448d3523a43688a5c780268252b39/runs",
+   200
+  ]
+ ],
+ "ms": 62.02,
+ "tickets": {},
+ "receipts": []
+}

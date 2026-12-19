@@ -1,0 +1,505 @@
+{
+ "id": "D20",
+ "turns": [],
+ "hits": {
+  "label_version": "fixed-v1",
+  "eligible": 6,
+  "evidence_filter_id": "19dc241e4ad07bd95f74",
+  "rows": [
+   {
+    "id": 5,
+    "external_id": "16bd59a714ab29715561",
+    "version": "3.2",
+    "platform": "iOS",
+    "posted_at": "2026-11-02T18:58:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   },
+   {
+    "id": 56,
+    "external_id": "c48fb9276394855dc593",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T01:29:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   },
+   {
+    "id": 78,
+    "external_id": "3dc211c3d02649367cf8",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-08T21:18:00",
+    "text": "讲得挺好，可是播放两分钟就卡住。",
+    "main_issue": "播放卡顿",
+    "score": 0.333333
+   }
+  ],
+  "search_id": "67a2672f158643a3bd5a2a1b8a43a53f"
+ },
+ "report": {
+  "task_id": "18143af518804f66bcd1696d57804a82",
+  "run_id": null,
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "start": "2026-11-02",
+   "end": "2026-11-08",
+   "platform": "",
+   "label_version": "fixed-v1"
+  },
+  "app": "learn",
+  "channel": "demo",
+  "cutoff": "2026-12-19T16:15:09.626586+08:00",
+  "metrics": {
+   "query_id": "e408adc3830c",
+   "groups": [
+    {
+     "version": "3.1",
+     "rated": 36,
+     "low": 3,
+     "missing": 0,
+     "rate": 8.33
+    },
+    {
+     "version": "3.2",
+     "rated": 54,
+     "low": 6,
+     "missing": 0,
+     "rate": 11.11
+    }
+   ],
+   "delta": 2.78,
+   "issues": [
+    {
+     "issue": "播放卡顿",
+     "counts": [
+      0,
+      6
+     ],
+     "shares": [
+      0.0,
+      11.11
+     ],
+     "delta": 11.11
+    },
+    {
+     "issue": "登录",
+     "counts": [
+      1,
+      0
+     ],
+     "shares": [
+      2.78,
+      0.0
+     ],
+     "delta": -2.78
+    },
+    {
+     "issue": "课程退款",
+     "counts": [
+      1,
+      0
+     ],
+     "shares": [
+      2.78,
+      0.0
+     ],
+     "delta": -2.78
+    },
+    {
+     "issue": "通知",
+     "counts": [
+      1,
+      0
+     ],
+     "shares": [
+      2.78,
+      0.0
+     ],
+     "delta": -2.78
+    }
+   ],
+   "summary": {
+    "issue": "播放卡顿",
+    "change": 11.11,
+    "rest": -8.33
+   },
+   "unknown": 0,
+   "warnings": [],
+   "platforms": [
+    {
+     "platform": "Android",
+     "rates": [
+      5.56,
+      10.71
+     ],
+     "rated": [
+      18,
+      28
+     ]
+    },
+    {
+     "platform": "iOS",
+     "rates": [
+      11.11,
+      11.54
+     ],
+     "rated": [
+      18,
+      26
+     ]
+    }
+   ],
+   "complete_week": true,
+   "checked": true
+  },
+  "sources": [
+   {
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": "fixed-v1"
+    },
+    "mode": "keyword",
+    "query": "播放卡顿",
+    "run_id": null,
+    "version": "3.2",
+    "issue": "播放卡顿",
+    "page": null,
+    "limit": 5,
+    "eligible": 6,
+    "filter_id": "19dc241e4ad07bd95f74",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "returned": [
+     5,
+     56,
+     78
+    ]
+   }
+  ],
+  "id": "a514e89136a34270bc2af53f3369bc98",
+  "template": "v1",
+  "created_at": "2026-12-19T08:15:09.730251+00:00",
+  "checksum": "02cde270f437b8dee0575ee061b3f910a6e31c56776b39fbb17a32c4d51e3059",
+  "markdown": "# learn · 3.1 与 3.2 版本评审\n\n报告 a514e89136a34270bc2af53f3369bc98 · 模板 v1 · 生成于 2026-12-19T08:15:09.730251+00:00\n\n- 渠道 demo · 平台 全部 · 快照 1 · 标签 fixed-v1\n- 上海时间 Asia/Shanghai · 2026-11-02 至 2026-11-08（含首尾，完整自然周）· 数据截止 2026-12-19T16:15:09.626586+08:00\n- 任务 18143af518804f66bcd1696d57804a82 · 统计查询 e408adc3830c · 来源运行 发现页\n\n## 统计事实\n\n低分率为 1–2 星评论数除以 1–5 星有评分评论数。按实际版本分组。\n\n| 版本 | 低分 / 有评分 | 低分率 | 缺评分排除 |\n| --- | ---: | ---: | ---: |\n| 3.1 | 3/36 | 8.33% | 0 |\n| 3.2 | 6/54 | 11.11% | 0 |\n\n未知版本排除 0 条。低分率变化 +2.78 个百分点。\n\n## 主问题贡献\n\n以各版全部有评分评论为分母。先用精确分数核对，再逐项舍入，显示值之和可能有尾差。\n\n| 主问题 | 3.1 | 3.2 | 贡献 |\n| --- | ---: | ---: | ---: |\n| 播放卡顿 | 0/36 | 6/54 | +11.11 个百分点 |\n| 登录 | 1/36 | 0/54 | -2.78 个百分点 |\n| 课程退款 | 1/36 | 0/54 | -2.78 个百分点 |\n| 通知 | 1/36 | 0/54 | -2.78 个百分点 |\n\n播放卡顿贡献 +11.11 个百分点，其余合计 -8.33 个百分点。\n\n## 样本限制与待验证假设\n\n- 评论仅反映样本关联，不能确认因果。可结合设备分布、操作日志和版本变更核查。\n- 检索可能误召回或漏检，样例需人工核实，返回条数不代表问题总数。\n\n## 原文证据\n\n\n### keyword · 3.2 · 播放卡顿\n\n- 来源 67a2672f158643a3bd5a2a1b8a43a53f · 筛选 19dc241e4ad07bd95f74 · 原话轮 无\n- 查询词 播放卡顿 · 页 无 · 上限 5 · 候选 6 · 返回 3 条\n- 返回修订顺序 5、56、78\n\n修订 5 · 16bd59a714ab29715561 · 3.2 · iOS · 播放卡顿 · 2026-11-02T18:58:00 · 片段 [0, 17)\n\n> 倍速播放时画面停住了，得重新进课。\n\n修订 56 · c48fb9276394855dc593 · 3.2 · Android · 播放卡顿 · 2026-11-03T01:29:00 · 片段 [0, 17)\n\n> 倍速播放时画面停住了，得重新进课。\n",
+  "citations": [
+   {
+    "id": 5,
+    "external_id": "16bd59a714ab29715561",
+    "version": "3.2",
+    "platform": "iOS",
+    "posted_at": "2026-11-02T18:58:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   },
+   {
+    "id": 56,
+    "external_id": "c48fb9276394855dc593",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T01:29:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   }
+  ]
+ },
+ "attempts": [
+  {
+   "request": {
+    "operation_key": "first",
+    "decision": "approved",
+    "version": 1,
+    "confirmed": true
+   },
+   "id": "ee2473b302444c3e938d407ac49cba10",
+   "code": 200,
+   "response": {
+    "operation_key": "first",
+    "draft_id": "ee2473b302444c3e938d407ac49cba10",
+    "version": 1,
+    "decision": "approved",
+    "ticket_id": "143dca7f6dd2479ca936a591d934690c",
+    "decided_utc": "2026-12-19T08:15:09.787121Z"
+   }
+  },
+  {
+   "request": {
+    "operation_key": "first",
+    "decision": "approved",
+    "version": 1,
+    "confirmed": true
+   },
+   "id": "ee2473b302444c3e938d407ac49cba10",
+   "code": 200,
+   "response": {
+    "operation_key": "first",
+    "draft_id": "ee2473b302444c3e938d407ac49cba10",
+    "version": 1,
+    "decision": "approved",
+    "ticket_id": "143dca7f6dd2479ca936a591d934690c",
+    "decided_utc": "2026-12-19T08:15:09.787121Z"
+   }
+  }
+ ],
+ "draft": {
+  "id": "ee2473b302444c3e938d407ac49cba10",
+  "report_id": "a514e89136a34270bc2af53f3369bc98",
+  "issue": "播放卡顿",
+  "content": {
+   "title": "排查播放卡顿相关反馈",
+   "phenomenon": "两版比较范围内出现以「播放卡顿」为主问题的低分反馈。",
+   "hypothesis": "需核查设备分布、网络环境和版本变更。当前评论不能确认因果。",
+   "steps": "按版本和平台复现，核对操作日志，再用同口径样本回归。",
+   "revisions": [
+    5,
+    56
+   ]
+  },
+  "version": 1,
+  "status": "pending",
+  "updated_utc": "2026-12-19T08:15:09.759485",
+  "app": "learn",
+  "channel": "demo",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "start": "2026-11-02",
+   "end": "2026-11-08",
+   "platform": "",
+   "label_version": "fixed-v1"
+  },
+  "statistics": {
+   "issue": "播放卡顿",
+   "counts": [
+    0,
+    6
+   ],
+   "shares": [
+    0.0,
+    11.11
+   ],
+   "delta": 11.11
+  },
+  "groups": [
+   {
+    "version": "3.1",
+    "rated": 36,
+    "low": 3,
+    "missing": 0,
+    "rate": 8.33
+   },
+   {
+    "version": "3.2",
+    "rated": 54,
+    "low": 6,
+    "missing": 0,
+    "rate": 11.11
+   }
+  ],
+  "warnings": [],
+  "options": [
+   {
+    "id": 5,
+    "external_id": "16bd59a714ab29715561",
+    "version": "3.2",
+    "platform": "iOS",
+    "posted_at": "2026-11-02T18:58:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   },
+   {
+    "id": 56,
+    "external_id": "c48fb9276394855dc593",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T01:29:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   }
+  ],
+  "citations": [
+   {
+    "id": 5,
+    "external_id": "16bd59a714ab29715561",
+    "version": "3.2",
+    "platform": "iOS",
+    "posted_at": "2026-11-02T18:58:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   },
+   {
+    "id": 56,
+    "external_id": "c48fb9276394855dc593",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T01:29:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   }
+  ],
+  "revision_count": 2,
+  "similar": [],
+  "receipt": null
+ },
+ "saved": {
+  "id": "ee2473b302444c3e938d407ac49cba10",
+  "report_id": "a514e89136a34270bc2af53f3369bc98",
+  "issue": "播放卡顿",
+  "content": {
+   "title": "排查播放卡顿相关反馈",
+   "phenomenon": "两版比较范围内出现以「播放卡顿」为主问题的低分反馈。",
+   "hypothesis": "需核查设备分布、网络环境和版本变更。当前评论不能确认因果。",
+   "steps": "按版本和平台复现，核对操作日志，再用同口径样本回归。",
+   "revisions": [
+    5,
+    56
+   ]
+  },
+  "version": 1,
+  "status": "approved",
+  "updated_utc": "2026-12-19T08:15:09.779103",
+  "app": "learn",
+  "channel": "demo",
+  "scope": {
+   "snapshot_id": 1,
+   "base": "3.1",
+   "target": "3.2",
+   "start": "2026-11-02",
+   "end": "2026-11-08",
+   "platform": "",
+   "label_version": "fixed-v1"
+  },
+  "statistics": {
+   "issue": "播放卡顿",
+   "counts": [
+    0,
+    6
+   ],
+   "shares": [
+    0.0,
+    11.11
+   ],
+   "delta": 11.11
+  },
+  "groups": [
+   {
+    "version": "3.1",
+    "rated": 36,
+    "low": 3,
+    "missing": 0,
+    "rate": 8.33
+   },
+   {
+    "version": "3.2",
+    "rated": 54,
+    "low": 6,
+    "missing": 0,
+    "rate": 11.11
+   }
+  ],
+  "warnings": [],
+  "options": [
+   {
+    "id": 5,
+    "external_id": "16bd59a714ab29715561",
+    "version": "3.2",
+    "platform": "iOS",
+    "posted_at": "2026-11-02T18:58:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   },
+   {
+    "id": 56,
+    "external_id": "c48fb9276394855dc593",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T01:29:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   }
+  ],
+  "citations": [
+   {
+    "id": 5,
+    "external_id": "16bd59a714ab29715561",
+    "version": "3.2",
+    "platform": "iOS",
+    "posted_at": "2026-11-02T18:58:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   },
+   {
+    "id": 56,
+    "external_id": "c48fb9276394855dc593",
+    "version": "3.2",
+    "platform": "Android",
+    "posted_at": "2026-11-03T01:29:00",
+    "text": "倍速播放时画面停住了，得重新进课。",
+    "main_issue": "播放卡顿",
+    "search_id": "67a2672f158643a3bd5a2a1b8a43a53f",
+    "start": 0,
+    "end": 17
+   }
+  ],
+  "revision_count": 2,
+  "similar": [],
+  "receipt": {
+   "operation_key": "first",
+   "draft_id": "ee2473b302444c3e938d407ac49cba10",
+   "version": 1,
+   "decision": "approved",
+   "ticket_id": "143dca7f6dd2479ca936a591d934690c",
+   "decided_utc": "2026-12-19T08:15:09.787121Z"
+  }
+ },
+ "ms": 128.68,
+ "tickets": {
+  "143dca7f6dd2479ca936a591d934690c": "ee2473b302444c3e938d407ac49cba10"
+ },
+ "receipts": [
+  {
+   "operation_key": "first",
+   "draft_id": "ee2473b302444c3e938d407ac49cba10",
+   "version": 1,
+   "decision": "approved",
+   "ticket_id": "143dca7f6dd2479ca936a591d934690c",
+   "decided_utc": "2026-12-19T08:15:09.787121Z"
+  }
+ ]
+}

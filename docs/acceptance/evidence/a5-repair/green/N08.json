@@ -1,0 +1,617 @@
+[
+ {
+  "input": {
+   "question": "安卓在2026-06-07有评分的记录里差评有几成"
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 728,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "choices": [
+    {
+     "id": 1,
+     "app": "learn",
+     "channel": "spring",
+     "label": "fixed-v1",
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "platforms": [
+      "Android",
+      "iOS"
+     ],
+     "ordered": false,
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "cutoff": "2026-12-19 17:08:51"
+    }
+   ],
+   "pending": {
+    "snapshot_id": null,
+    "versions": [],
+    "window": [
+     "2026-06-07",
+     "2026-06-08"
+    ],
+    "platform": "Android"
+   },
+   "status": "needs_input",
+   "answer": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+   ],
+   "run_id": "c3d24688a73e4a49af43ddaf07bd163c",
+   "session_id": "6c68c4110899486f841582046fa035d0",
+   "parent_id": null,
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 2,
+     "summary": {
+      "clarification": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "确认当前筛选",
+   "confirmed": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "Android"
+   }
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 622,
+   "proposal": {
+    "action": "explain",
+    "platform": "keep"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-07",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": "Android"
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "Android"
+   },
+   "metrics": {
+    "query_id": "d8d6fdda6ba7",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 8,
+      "low": 2,
+      "missing": 1,
+      "rate": 25.0
+     },
+     {
+      "version": "4.8",
+      "rated": 14,
+      "low": 4,
+      "missing": 0,
+      "rate": 28.57
+     }
+    ],
+    "delta": 3.57,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       25.0,
+       28.57
+      ],
+      "delta": 3.57
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [
+     "4.7 样本不足 30 条，不自动排序优先级",
+     "4.8 样本不足 30 条，不自动排序优先级"
+    ],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       25.0,
+       28.57
+      ],
+      "rated": [
+       8,
+       14
+      ]
+     }
+    ],
+    "complete_week": false,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 4.7 版 2/8（25.0%） 到 4.8 版 4/14（28.57%），变化 +3.57 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "Android",
+    "end_exclusive": "2026-06-08"
+   },
+   "run_id": "028eaaea953f40ccb450604cd37f40a7",
+   "session_id": "6c68c4110899486f841582046fa035d0",
+   "parent_id": "c3d24688a73e4a49af43ddaf07bd163c",
+   "question": "确认当前筛选",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 1,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-07",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": "Android"
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 8,
+     "summary": {
+      "query_id": "d8d6fdda6ba7",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 8,
+        "low": 2,
+        "missing": 1,
+        "rate": 25.0
+       },
+       {
+        "version": "4.8",
+        "rated": 14,
+        "low": 4,
+        "missing": 0,
+        "rate": 28.57
+       }
+      ],
+      "delta": 3.57
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "安卓在2026-06-07有评分的记录里差评有几成"
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 662,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "choices": [
+    {
+     "id": 1,
+     "app": "learn",
+     "channel": "spring",
+     "label": "fixed-v1",
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "platforms": [
+      "Android",
+      "iOS"
+     ],
+     "ordered": false,
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "cutoff": "2026-12-19 17:08:51"
+    }
+   ],
+   "status": "needs_input",
+   "answer": "模型建议的平台与确认条件不符，请重新指定平台。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+   ],
+   "run_id": "5b2519d36f134868941883437ff13354",
+   "session_id": "6c68c4110899486f841582046fa035d0",
+   "parent_id": "028eaaea953f40ccb450604cd37f40a7",
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "clarification": "模型建议的平台与确认条件不符，请重新指定平台。"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "confirmed": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "Android"
+   }
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 505,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "platform_correction": "按用户问句和已确认筛选限定单一平台",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-07",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": "Android"
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "Android"
+   },
+   "metrics": {
+    "query_id": "d8d6fdda6ba7",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 8,
+      "low": 2,
+      "missing": 1,
+      "rate": 25.0
+     },
+     {
+      "version": "4.8",
+      "rated": 14,
+      "low": 4,
+      "missing": 0,
+      "rate": 28.57
+     }
+    ],
+    "delta": 3.57,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       25.0,
+       28.57
+      ],
+      "delta": 3.57
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [
+     "4.7 样本不足 30 条，不自动排序优先级",
+     "4.8 样本不足 30 条，不自动排序优先级"
+    ],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       25.0,
+       28.57
+      ],
+      "rated": [
+       8,
+       14
+      ]
+     }
+    ],
+    "complete_week": false,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 4.7 版 2/8（25.0%） 到 4.8 版 4/14（28.57%），变化 +3.57 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "Android",
+    "end_exclusive": "2026-06-08"
+   },
+   "run_id": "9c0d10300b394b6e9cc55e58c6d223e8",
+   "session_id": "9f2b875ea10143f2868a98df00778a63",
+   "parent_id": null,
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-07",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": "Android"
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 4,
+     "summary": {
+      "query_id": "d8d6fdda6ba7",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 8,
+        "low": 2,
+        "missing": 1,
+        "rate": 25.0
+       },
+       {
+        "version": "4.8",
+        "rated": 14,
+        "low": 4,
+        "missing": 0,
+        "rate": 28.57
+       }
+      ],
+      "delta": 3.57
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "一星和二星合计占比，未评分也计入分母"
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "低分率仅支持以有效 1–5 星评论为分母，未评分不计入。请确认是否按此口径查询。",
+   "sql_templates": [],
+   "run_id": "4b4ebc6ad685402cb3a6ed5c055d8c54",
+   "session_id": "9f2b875ea10143f2868a98df00778a63",
+   "parent_id": "9c0d10300b394b6e9cc55e58c6d223e8",
+   "question": "一星和二星合计占比，未评分也计入分母",
+   "tools": []
+  }
+ },
+ {
+  "input": {
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "confirmed": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-07",
+    "end": "2026-06-07",
+    "platform": "iOS"
+   }
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 477,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "choices": [
+    {
+     "id": 1,
+     "app": "learn",
+     "channel": "spring",
+     "label": "fixed-v1",
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "platforms": [
+      "Android",
+      "iOS"
+     ],
+     "ordered": false,
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "cutoff": "2026-12-19 17:08:51"
+    }
+   ],
+   "status": "needs_input",
+   "answer": "问题与确认的平台不一致，请重新确认。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+   ],
+   "run_id": "ce3e094a5a9546f186219bc7b2319e66",
+   "session_id": "9f2b875ea10143f2868a98df00778a63",
+   "parent_id": "4b4ebc6ad685402cb3a6ed5c055d8c54",
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "clarification": "问题与确认的平台不一致，请重新确认。"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "input": {
+   "question": "安卓在2026-06-07有评分的记录里差评有几成"
+  },
+  "output": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 452,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "choices": [
+    {
+     "id": 1,
+     "app": "learn",
+     "channel": "spring",
+     "label": "fixed-v1",
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "platforms": [
+      "Android",
+      "iOS"
+     ],
+     "ordered": false,
+     "start": "2026-06-01",
+     "end": "2026-06-07",
+     "cutoff": "2026-12-19 17:08:51"
+    }
+   ],
+   "pending": {
+    "snapshot_id": null,
+    "versions": [],
+    "window": [
+     "2026-06-07",
+     "2026-06-08"
+    ],
+    "platform": "Android"
+   },
+   "status": "needs_input",
+   "answer": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+   ],
+   "run_id": "83a07ba1b172422b994f6181e3d3c391",
+   "session_id": "e7c16420463b4d8199f26e6b7463ede1",
+   "parent_id": null,
+   "question": "安卓在2026-06-07有评分的记录里差评有几成",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "clarification": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。"
+     }
+    }
+   ]
+  }
+ }
+]

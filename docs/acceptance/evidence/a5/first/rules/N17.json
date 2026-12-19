@@ -1,0 +1,67 @@
+{
+ "id": "N17",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "demo",
+      "label": "fixed-v1",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": true,
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "cutoff": "2026-12-19 16:17:28"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "c623391bbed64af783b4dce7ce42a2cf",
+    "session_id": "e637a8af65aa47aebaec3a82b388828d",
+    "parent_id": null,
+    "question": "选中的五天里一二星占有评分评论多少，按版本对比",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请明确起止日期，例如 2026-11-02 至 2026-11-08。"
+      }
+     }
+    ]
+   },
+   "ms": 41.99
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/e637a8af65aa47aebaec3a82b388828d/runs",
+   200
+  ]
+ ],
+ "ms": 43.18,
+ "tickets": {},
+ "receipts": []
+}

@@ -1,0 +1,182 @@
+{
+ "id": "M01",
+ "turns": [
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 351,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"all\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 513,
+    "proposal": {
+     "action": "explain",
+     "platform": "all"
+    },
+    "correction": "按用户明确的查数或筛选要求使用版本对比",
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "spring",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-19 16:18:10"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "模型建议的平台与确认条件不符，请重新指定平台。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "0ed9f3bcd3db47d9b111d88477854510",
+    "session_id": "c823b07fa3224adeaaa5421c6c065e7d",
+    "parent_id": null,
+    "question": "安卓分母和低分数各列一列",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "模型建议的平台与确认条件不符，请重新指定平台。"
+      }
+     }
+    ]
+   },
+   "ms": 568.27
+  },
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 351,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"all\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 501,
+    "proposal": {
+     "action": "explain",
+     "platform": "all"
+    },
+    "correction": "按用户明确的查数或筛选要求使用版本对比",
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "spring",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-19 16:18:10"
+     }
+    ],
+    "pending": {
+     "snapshot_id": null,
+     "versions": [],
+     "window": null,
+     "platform": ""
+    },
+    "status": "needs_input",
+    "answer": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "e1fc8aee08544db0aca839ade15417d6",
+    "session_id": "c823b07fa3224adeaaa5421c6c065e7d",
+    "parent_id": "0ed9f3bcd3db47d9b111d88477854510",
+    "question": "合并回全平台再算一次低分率",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。"
+      }
+     }
+    ]
+   },
+   "ms": 539.26
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/c823b07fa3224adeaaa5421c6c065e7d/runs",
+   200
+  ],
+  [
+   "POST",
+   "/sessions/c823b07fa3224adeaaa5421c6c065e7d/runs",
+   200
+  ]
+ ],
+ "ms": 1108.43,
+ "tickets": {},
+ "receipts": []
+}
