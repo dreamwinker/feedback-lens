@@ -1,0 +1,4 @@
+tests/test_a4_reports.py::test_rollback FAILED
+E   Failed: DID NOT RAISE RuntimeError
+FAILED tests/test_a4_reports.py::test_rollback - Failed: DID NOT RAISE Runtim...
+================== 1 failed, 143 passed in 170.50s (0:02:50) ==================

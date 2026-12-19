@@ -1,0 +1,27 @@
+Selected lines from compose-test.ps1
+postgres (PostgreSQL) 16.4
+No new upgrade operations detected.
+tests/test_a4_reports.py::test_numbers PASSED
+tests/test_a4_reports.py::test_run_and_reference PASSED
+tests/test_a4_reports.py::test_multi_and_empty PASSED
+tests/test_a4_reports.py::test_missing_and_invalid_inputs PASSED
+tests/test_a4_reports.py::test_page_and_replacement PASSED
+tests/test_a4_reports.py::test_published_scope PASSED
+tests/test_a4_reports.py::test_one_empty_denominator_and_redaction PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[denominator] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[contribution] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[source] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[text] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[offset] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[version] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[issue] PASSED
+tests/test_a4_reports.py::test_rollback PASSED
+tests/test_a4_reports.py::test_safe_markdown PASSED
+tests/test_a4_reports.py::test_read_integrity PASSED
+tests/test_a4_reports.py::test_actual_revision_guard PASSED
+tests/test_a4_reports.py::test_same_day_same_platform_wrong_topic_or_version PASSED
+tests/test_ranges.py::test_84_ranges CSV vs HTTP: 84/84 ranges matched
+======================= 144 passed in 157.77s (0:02:37) =======================
+Container lens-test-6fee27fed6494916adffdd25dfa38b51-db-1 Removed
+Volume lens-test-6fee27fed6494916adffdd25dfa38b51_lens_pg Removed
+Network lens-test-6fee27fed6494916adffdd25dfa38b51_default Removed

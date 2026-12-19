@@ -1,0 +1,10 @@
+25acbc6da1ff4ec3a617fdc89adfa98d completed
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 293, in <module>
+    main()
+  File "D:\AIpd\feedback-lens\scripts\browser_demo.py", line 272, in main
+    walkthrough(page, args.out,db)
+  File "D:\AIpd\feedback-lens\scripts\browser_a46.py", line 31, in walkthrough
+    page=context.new_page(viewport={"width":1280,"height":920})
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: BrowserContext.new_page() got an unexpected keyword argument 'viewport'

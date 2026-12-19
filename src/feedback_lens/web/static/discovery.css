@@ -18,6 +18,8 @@ nav a:hover {color:#9ce1d2}
 #transition {background:#edf8f4;padding:12px;border-left:3px solid var(--teal);margin-top:12px}
 .row select {width:auto}
 .row input {width:min(330px,100%)}
+#hits input[type=checkbox] {width:auto;height:auto}
+#chosen,#hits {overflow-wrap:anywhere}
 #query {flex:1;min-width:200px}
 #groups article input {max-width:100%}
 #caution {margin:8px 0;color:#864e1b}

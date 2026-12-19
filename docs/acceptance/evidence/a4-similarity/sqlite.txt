@@ -1,0 +1,16 @@
+..........................................same connections 10 HTTP [200, 200, 200, 200, 200, 200, 200, 200, 200, 200] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '5d882f3924f94ec883a5898ff64d2822', 'version': 1, 'decision': 'approved', 'ticket_id': 'fdd365fa509e4dc5aa941187339a1dd1', 'decided_utc': '2026-12-19T03:51:59.647495Z'}]
+.different connections 10 HTTP [409, 409, 409, 200, 409, 409, 409, 409, 409, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'key3', 'draft_id': '41779906260d4bacac9d468e160ae31f', 'version': 1, 'decision': 'approved', 'ticket_id': '73fe6240541243d7846058b9a5973fa1', 'decided_utc': '2026-12-19T03:52:00.590984Z'}]
+.mixed connections 3 HTTP [409, 409, 200] decisions/tickets (2, 1) receipts [{'operation_key': 'key2', 'draft_id': 'd576f2f87ec4433484ab5ee4b1924a23', 'version': 1, 'decision': 'linked', 'ticket_id': '615df5376be64d9d86e9c146841d666a', 'decided_utc': '2026-12-19T03:52:01.486522Z'}]
+.cross connections 2 HTTP [200, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '38e3ae03e74947eb86d3bbe625968db5', 'version': 1, 'decision': 'approved', 'ticket_id': '4d222b05c7d04086a86aa988a3347b21', 'decided_utc': '2026-12-19T03:52:02.283444Z'}]
+.edit connections 2 HTTP [409, 200] decisions/tickets (0, 0) receipts []
+.edit-approve connections 2 HTTP [200, 409] decisions/tickets (0, 0) receipts []
+...Default matrix {'播放卡顿': {'播放卡顿': None}, '未分类': {'未分类': None}, '课程退款': {'课程退款': None}, '登录': {'登录': None}, '离线下载': {'离线下载': None}, '通知': {'通知': None}}
+.Edited cross-topic 0.5662
+..stale rejected before and after {'task_id': 'bdc9850df33c4b6b8c5f672590a6ce96', 'status': 'completed', 'attempts': 2, 'updated_utc': '2026-12-19T03:52:09.673356', 'error': None, 'report_id': '3f2c710f08334d8f88f3eddc47228e83', 'created_utc': '2026-12-19T03:52:09.441723', 'scope': {'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', 'end': '2026-11-08', 'platform': '', 'label_version': 'fixed-v1'}}
+....Unchanged A3 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'review_revisions': 500, 'runs': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+No new upgrade operations detected.
+Unchanged A4.2 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'report_evidence': 1, 'report_tasks': 2, 'reports': 2, 'review_revisions': 500, 'runs': 1, 'search_results': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+Old run and published scope matched; denominator and numerator verified from CSV.
+...................................................................CSV vs HTTP: 84/84 ranges matched
+..........................................
+166 passed in 102.92s (0:01:42)

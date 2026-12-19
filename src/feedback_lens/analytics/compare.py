@@ -5,7 +5,7 @@ from fractions import Fraction
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from sqlalchemy import and_, case, func, or_, select
 
-from feedback_lens.ingest.parse import SHANGHAI, digest
+from feedback_lens.ingest.parse import SHANGHAI, digest, require_no_contact
 from feedback_lens.storage.schema import (
     analyses,
     assignments,
@@ -272,6 +272,7 @@ def compare(conn, scope):
 
 
 def evidence(conn, scope, version="", issue="", page=1):
+    require_no_contact(issue)
     version = version.strip()
     if version and version not in scope.versions:
         raise ValueError("版本超出对比范围")

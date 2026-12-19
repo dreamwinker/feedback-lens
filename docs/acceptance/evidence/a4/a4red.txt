@@ -1,0 +1,29 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+________________________________ test_numbers _________________________________
+tests\test_a4_reports.py:25: in test_numbers
+    r=report(c,s)
+      ^^^^^^^^^^^
+tests\test_a4_reports.py:19: in report
+    assert response.status_code==200,response.text
+E   AssertionError: {"detail":"Not Found"}
+E   assert 404 == 200
+E    +  where 404 = <Response [404 Not Found]>.status_code
+___________________________ test_run_and_reference ____________________________
+tests\test_a4_reports.py:58: in test_run_and_reference
+    assert r["metrics"]==original["metrics"]
+           ^^^^^^^^^^^^
+E   KeyError: 'metrics'
+____________________________ test_multi_and_empty _____________________________
+tests\test_a4_reports.py:83: in test_multi_and_empty
+    r=report(c,s,pick(empty))
+                 ^^^^^^^^^^^
+tests\test_a4_reports.py:74: in pick
+    return dict(search_id=result["search_id"],revisions=[q["id"] for q in result["rows"]])
+                          ^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'search_id'
+=========================== short test summary info ===========================
+FAILED tests/test_a4_reports.py::test_numbers - AssertionError: {"detail":"No...
+FAILED tests/test_a4_reports.py::test_run_and_reference - KeyError: 'metrics'
+FAILED tests/test_a4_reports.py::test_multi_and_empty - KeyError: 'search_id'
+3 failed in 2.17s

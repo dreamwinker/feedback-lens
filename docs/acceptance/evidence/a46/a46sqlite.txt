@@ -1,0 +1,14 @@
+..........................................same connections 10 HTTP [200, 200, 200, 200, 200, 200, 200, 200, 200, 200] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': 'c2e6940a3a704836a07fc76a313db514', 'version': 1, 'decision': 'approved', 'ticket_id': 'c706784af993430abf0534b5236fb82b', 'decided_utc': '2026-12-18T09:45:39.049088Z'}]
+.different connections 10 HTTP [409, 409, 200, 409, 409, 409, 409, 409, 409, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'key2', 'draft_id': '5d724a64465f4480ae603ad11c3036a2', 'version': 1, 'decision': 'approved', 'ticket_id': '79540c957e8c400fa432aa51dc210ba7', 'decided_utc': '2026-12-18T09:45:39.972934Z'}]
+.mixed connections 3 HTTP [409, 409, 200] decisions/tickets (2, 1) receipts [{'operation_key': 'key2', 'draft_id': '857a2dac0a2e4c048b83b0bb38296e97', 'version': 1, 'decision': 'linked', 'ticket_id': '8fc6b22483014ac3b035c74843598421', 'decided_utc': '2026-12-18T09:45:41.135993Z'}]
+.cross connections 2 HTTP [200, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '217626f17a6944919787f317818e5a8c', 'version': 1, 'decision': 'approved', 'ticket_id': 'f707a8ffbf5f482cac2d571918df4946', 'decided_utc': '2026-12-18T09:45:41.865142Z'}]
+.edit connections 2 HTTP [409, 200] decisions/tickets (0, 0) receipts []
+.edit-approve connections 2 HTTP [200, 409] decisions/tickets (0, 0) receipts []
+...stale rejected before and after {'task_id': 'f883a8d2f26d439f80d8f8f499f7fc72', 'status': 'completed', 'attempts': 2, 'updated_utc': '2026-12-18T09:45:46.282030', 'error': None, 'report_id': '3d606b33929c440db2075fd83e529721', 'created_utc': '2026-12-18T09:45:46.185011', 'scope': {'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', 'end': '2026-11-08', 'platform': '', 'label_version': 'fixed-v1'}}
+....Unchanged A3 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'review_revisions': 500, 'runs': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+No new upgrade operations detected.
+Unchanged A4.2 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'report_evidence': 1, 'report_tasks': 2, 'reports': 2, 'review_revisions': 500, 'runs': 1, 'search_results': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+Old run and published scope matched; denominator and numerator verified from CSV.
+...................................................................CSV vs HTTP: 84/84 ranges matched
+..........................................
+163 passed in 103.28s (0:01:43)

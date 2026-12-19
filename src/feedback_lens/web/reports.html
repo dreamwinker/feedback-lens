@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本评审 · Feedback Lens</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/discovery.css">
+<style>
+@media(max-width:600px){nav{flex-wrap:wrap;height:auto;padding:10px 0}nav .active{padding:4px;margin:0}}
+main{max-width:980px;overflow-wrap:anywhere;padding:24px 0}
+main a{color:var(--teal);font-weight:600}
+blockquote{border-left:3px solid var(--teal);margin:10px 0 20px;padding:10px 16px;background:#f2f7f8;white-space:pre-wrap}
+details{margin:12px 0}
+summary{cursor:pointer}
+td,th{white-space:normal}
+.scroll{overflow:auto}
+</style>
+</head>
+<body>
+<header><nav><a class="brand" href="/">Feedback Lens</a><a href="/discovery">反馈发现</a><a class="active" href="/reports">报告历史</a><a href="/tickets">本地工单箱</a></nav></header>
+<main>
+{% if not r %}
+<h1>报告历史</h1>
+{% if tasks %}
+<section class="panel">
+<h2>后台任务</h2>
+<p>排队中表示尚未领取。若长时间未开始，请确认已在同一数据库启动 python -m feedback_lens.worker。</p>
+{% for job in tasks %}
+<article id="job-{{job.task_id}}" data-job="{{job.task_id}}" data-state="{{job.status}}">
+<p>{{job.scope.base}} → {{job.scope.target}} · {{job.scope.platform or '全部平台'}} · {{job.scope.start}} 至 {{job.scope.end}} · 快照 #{{job.scope.snapshot_id}} · {{job.scope.label_version}}</p>
+<small>{{job.task_id}}</small>　<span role="status"></span> <a hidden>打开报告</a> <button class="outline" hidden>取消</button>
+</article>
+{% endfor %}
+</section>
+<script>
+const names={queued:"排队中",running:"执行中",completed:"已完成",failed:"失败",cancelled:"已取消"};
+for (const row of document.querySelectorAll("[data-job]")) {
+  const url="/reports/tasks/"+row.dataset.job;
+  const message=row.querySelector("span"), link=row.querySelector("a"), cancel=row.querySelector("button");
+  let timer;
+  async function refresh() {
+    clearTimeout(timer);
+    try {
+      const res=await fetch(url);
+      if (!res.ok) throw Error();
+      const job=await res.json();
+      message.textContent=names[job.status]+" · 已领取 "+job.attempts+" 次 "+(job.error||"");
+      row.dataset.state=job.status;
+      link.hidden=!job.report_id;
+      if (job.report_id) link.href="/reports/"+job.report_id+"/view";
+      cancel.hidden=!["queued","running"].includes(job.status);
+      if (!cancel.hidden) timer=setTimeout(refresh,1200);
+    } catch {
+      message.textContent="读取状态失败，稍后重试";
+      timer=setTimeout(refresh,3000);
+    }
+  }
+  cancel.onclick=async()=>{try {await fetch(url+"/cancel",{method:"POST",headers:{"X-Lens-Confirm":"1"}});} finally {refresh();}};
+  refresh();
+}
+</script>
+{% endif %}
+{% for item in history %}
+<article class="panel">
+<a href="/reports/{{item.id}}/view">{{item.app}} / {{item.channel}}　{{item.scope.base}} → {{item.scope.target}} · {{item.scope.platform or '全部平台'}}</a>
+<p>{{item.scope.start}} 至 {{item.scope.end}} · 标签 {{item.scope.label_version}}</p>
+<small>{{item.created_at}} · {{item.id}}</small>
+</article>
+{% else %}<p>暂无报告。可从对话完成轮或反馈发现页生成。</p>{% endfor %}
+{% else %}
+{% set m=r.metrics %}{% set s=r.scope %}
+{% macro delta(n) %}{{'%+.2f 个百分点'|format(n) if n is not none else '不可计算'}}{% endmacro %}
+<div class="row"><h1>{{r.app}} · {{s.base}} 与 {{s.target}} 版本评审</h1><span class="fill"></span>
+<a id="download" href="/reports/{{r.id}}/markdown">下载 Markdown</a><button id="verify">按原口径复算</button></div>
+<div id="notice" role="status"></div>
+<section class="panel">
+<strong>{{r.channel}} · {{s.platform or '全部平台'}} · {{s.start}} 至 {{s.end}}（含首尾，上海时间，{{'完整自然周' if m.complete_week else '非单个完整自然周'}}）</strong>
+<p>快照 #{{s.snapshot_id}} · 标签 {{s.label_version}} · 数据截止 {{r.cutoff}}</p>
+<details><summary>报告编号与来源</summary>报告 {{r.id}} · 模板 {{r.template}} · {{r.created_at}}<br>任务 {{r.task_id}} · 查询 {{m.query_id}} · 运行 {{r.run_id or '发现页'}}</details>
+<div class="stats">
+{% for g in m.groups %}<div>{{g.version}} · 低分 / 有评分<strong>{{g.low}} / {{g.rated}}</strong>{{'%.2f%%'|format(g.rate) if g.rate is not none else '不可计算'}} · 缺评分排除 {{g.missing}}</div>{% endfor %}
+<div>低分率变化<strong>{{delta(m.delta)}}</strong>未知版本排除 {{m.unknown}}</div></div>
+<p>按实际版本分组，低分率为 1–2 星评论数除以 1–5 星有评分评论数。</p>
+<div id="caution">{% if r.app=='learn' and r.channel=='lab' %}演示批次仅含低分样例，不能据此估算产品低分率。{% endif %}{{m.warnings|join(' · ')}}</div>
+</section>
+<section class="panel">
+<h2>主问题贡献</h2>
+{% if m.issues %}<form id="newDraft" class="row">
+<label>选择主题 <select id="draftIssue">{% for item in m.issues %}<option>{{item.issue}}</option>{% endfor %}</select></label>
+<button>创建需求草稿</button><span role="status" id="draftError"></span>
+</form>{% endif %}
+<p>{{'各项按未舍入值核对，显示值之和可能有尾差。' if m.checked else '分母不足，贡献不可计算。'}}</p>
+<div class="scroll"><table><thead><tr><th>主问题</th><th>{{s.base}}</th><th>{{s.target}}</th><th>贡献</th></tr></thead><tbody>
+{% for row in m.issues %}<tr><td>{{row.issue}}</td>{% for n in row.counts %}<td>{{n}}/{{m.groups[loop.index0].rated}}</td>{% endfor %}<td>{{delta(row.delta)}}</td></tr>{% endfor %}
+</tbody></table></div>
+{% if m.summary %}<p>{{m.summary.issue}}贡献 {{delta(m.summary.change)}}，其余合计 {{delta(m.summary.rest)}}。</p>{% endif %}
+<p>评论仅反映样本关联，不能确认因果。可结合设备分布、操作日志和版本变更核查。</p>
+</section>
+<section class="panel">
+<h2>原文证据</h2>
+<p>检索可能误召回或漏检，样例需人工核实，返回条数不代表问题总数。</p>
+{% for source in r.sources %}
+<h3>{{source.mode}} · {{source.version or '两版'}} · {{source.issue or '全部主题'}} · 候选 {{source.eligible}} · 返回 {{source.returned|length}} 条</h3>
+<details><summary>查看检索范围和修订顺序</summary>
+来源 {{source.search_id}} · 筛选 {{source.filter_id}} · 原话轮 {{source.run_id or '无'}}<br>
+查询词 {{source.query or '无'}} · 页 {{source.page or '无'}} · 上限 {{source.limit}} · 修订 {{source.returned|join('、') or '无'}}</details>
+{% if not source.returned %}<p>本次筛选或检索没有可引用样例，不能据此排除该问题。</p>{% endif %}
+{% for q in r.citations if q.search_id==source.search_id %}
+<small><a class="revision" href="/topics/revision/{{q.id}}?{{s|urlencode}}" target="_blank" rel="noopener">修订 #{{q.id}}（原始记录）</a> · {{q.external_id}} · {{q.version}} · {{q.platform or '未知平台'}} · {{q.main_issue}} · {{q.posted_at}} · 片段 [{{q.start}}, {{q.end}})</small>
+<blockquote>{{q.text}}</blockquote>
+{% endfor %}
+{% else %}<p>本报告未检索或未选入原文，仅提供统计。</p>{% endfor %}
+</section>
+<script>
+document.getElementById("newDraft")?.addEventListener("submit", async e=>{
+  e.preventDefault();
+  const button=e.currentTarget.querySelector("button");
+  button.disabled=true;
+  try {
+    const response=await fetch("/reports/{{r.id}}/drafts",{method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({issue:document.getElementById("draftIssue").value})});
+    const data=await response.json();
+    if(!response.ok) throw Error(data.detail);
+    location.assign("/drafts/"+data.id+"/view");
+  } catch(error) {
+    document.getElementById("draftError").textContent=error.message;
+    button.disabled=false;
+  }
+});
+document.getElementById("verify").onclick=async()=>{
+  const notice=document.getElementById("notice");
+  notice.textContent="正在复算…";
+  try {
+    const response=await fetch("/reports/{{r.id}}/verify");
+    const result=await response.json();
+    notice.textContent=result.verified ? "统计与原文核对一致，历史报告未改变。" : result.detail;
+  } catch { notice.textContent="复算失败，请检查本地服务。"; }
+};
+</script>
+{% endif %}
+</main>
+</body>
+</html>

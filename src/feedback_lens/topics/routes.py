@@ -8,6 +8,7 @@ from sqlalchemy import select
 
 from feedback_lens.analytics.compare import Scope
 from feedback_lens.ingest.service import confirm
+from feedback_lens.reports.sources import remember
 from feedback_lens.storage.db import ROOT
 from feedback_lens.storage.schema import analyses
 
@@ -75,8 +76,9 @@ def routes(db):
         version: str = "",
         issue: str = "",
     ):
-        with db.connect() as conn:
-            return search(conn, scope, q, mode, version, issue)
+        with db.begin() as conn:
+            result = search(conn, scope, q, mode, version, issue)
+            return remember(conn, scope, result, version, issue, mode=mode, query=q)
 
     @router.get("/revision/{revision}")
     def get_revision(revision: int, scope: Annotated[Scope, Query()]):

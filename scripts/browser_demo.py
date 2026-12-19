@@ -240,6 +240,8 @@ def run(page, out):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--a3", action="store_true")
+    parser.add_argument("--a4", action="store_true")
+    parser.add_argument("--a46", action="store_true")
     parser.add_argument("--out", type=Path, default=ROOT / "work/browser")
     args = parser.parse_args()
     args.out.mkdir(exist_ok=True, parents=True)
@@ -264,7 +266,15 @@ def main():
             with sync_playwright() as p:
                 browser = p.chromium.launch(channel="chrome", headless=True)
                 page = browser.new_page(viewport={"width": 1440, "height": 1000})
-                if args.a3:
+                if args.a46:
+                    from browser_a46 import walkthrough
+
+                    walkthrough(page, args.out, db)
+                elif args.a4:
+                    from browser_a4 import walkthrough
+
+                    walkthrough(page, args.out)
+                elif args.a3:
                     from browser_a3 import walkthrough
 
                     walkthrough(page, args.out)

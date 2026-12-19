@@ -1,0 +1,3 @@
+No new upgrade operations detected.
+Unchanged A3 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'review_revisions': 500, 'runs': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+Old run and published scope matched; denominator and numerator verified from CSV.

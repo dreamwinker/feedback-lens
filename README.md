@@ -1,8 +1,12 @@
 # Feedback Lens · 用户反馈与版本分析
 
-[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md)
+[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md) · [A3 反馈发现](docs/milestones/A3/README.md) · [A4 版本报告与本地工单](docs/milestones/A4/README.md)
 
-**当前版本 A3 · 反馈发现，待独立验收。** 从未分类低分评论找相似组，按自然语言检索原文，逐条审核后发布新标签。可以在同一导入快照上切换新旧标签，核对应用两版的数量和贡献。
+**A4 · 版本报告与本地工单**　[设计](docs/A4-design.md) · [学习](docs/learning/A4.md) · [报告检查点已通过](docs/acceptance/A4.2.md) · [A4.6 自测与独立复验](docs/acceptance/A4.6.md)
+
+从对话完成轮或反馈发现页生成报告。在发现页更新范围，可先检索并加入引用，生成后可在报告历史查看、复算和下载 Markdown。已有数据库先执行下方 demo.ps1 迁移。支持同步和后台两种方式。A4 功能已通过独立验收。[默认模板查重](docs/acceptance/A4-similarity.md)原问题已复验通过。[尾部标点补修](docs/acceptance/A4-tail.md)已完成开发自测，限本地合成样本。
+
+**A3 反馈发现已通过独立验收。** 从未分类低分评论找相似组，按自然语言检索原文，逐条审核后发布新标签。可以在同一导入快照上切换新旧标签，核对应用两版的数量和贡献。
 
 [三分钟演示与 A3 实测](docs/acceptance/A3-2026-12-17.md) · [A3 中文学习文档](docs/learning/A3.md) · [数据与版本设计](docs/A3-design.md) · [语料说明](data/a3/README.md)
 
@@ -37,6 +41,21 @@ py -3.12 -m venv .venv
 & $py -m feedback_lens.seed
 & $py -m uvicorn feedback_lens.api:create_app --factory --host 127.0.0.1 --port 8765
 ```
+
+## A4 从原文到本地工单
+
+1. 在[发现页](http://127.0.0.1:8765/discovery)选择 learn/demo、3.1 对 3.2、11 月 2 日至 8 日。更新范围。选 3.2、播放卡顿、关键词检索，输入“播放卡顿”，点“加入所选原文”。再按版本与主题取样并加入。两个来源允许引用同一修订。
+2. “生成报告”直接返回。“后台生成”先入队，允许关页。在[报告历史](http://127.0.0.1:8765/reports)查看排队、执行、取消和结果。后台任务需要在 Web 完成迁移后，另开一个 PowerShell 窗口启动 Worker。两个窗口都不设 LENS_DATABASE_URL 时使用同一份默认 SQLite。改用 PostgreSQL 时在两边设置完全相同的本地连接地址。
+3. 在报告选择主题，创建草稿，核对报告数字与原文，再改标题、现象、假设、验收步骤或引用，保存后重新检查相似项。同应用同主题会提示。文本比较排除默认模板，双方没有足够的自填内容时不显示相似分。发现联系方式请删去后重试，历史报告未自动清理，分享前须人工检查。
+4. 勾选确认后选择批准新建、关联或拒绝。只写[本地工单箱](http://127.0.0.1:8765/tickets)。没收到回执时先查看草稿状态，或在原页按原决定重试。换一个草稿重新批准可能创建另一张单。
+
+```powershell
+Set-Location D:\AIpd\feedback-lens
+$env:PYTHONPATH = 'src'
+& .\.venv\Scripts\python.exe -m feedback_lens.worker
+```
+
+按 Ctrl+C 停止。加 `--once` 最多领取一次。一直排队时检查 Worker 和数据库地址。领取后进程中断，运行中的 Worker 可在 60 秒租期到期后接管。任务失败请先检查引用和输入，再新建任务。仅限本机可信操作，确认框不提供身份认证。
 
 ## A3 反馈发现与审核
 

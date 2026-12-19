@@ -22,6 +22,9 @@ function setWaiting(waiting) {
 }
 function displayTurn(run) {
   lastTurn = run;
+  $("turnReport").hidden = !["completed","insufficient_data"].includes(run.status);
+  $("turnReport").textContent = run.reference ? "生成追问报告（沿用引用）" :
+    run.evidence ? "生成本轮报告（含原话页）" : "生成本轮统计报告";
   $("answer").textContent = run.answer || "已取消本轮查询。";
   $("bindScope").hidden = run.status !== "needs_input";
   const lines = (run.tools || []).map(t => t.name+" "+t.elapsed_ms+" ms");
@@ -61,6 +64,7 @@ function displayTurn(run) {
 }
 async function askQuestion(question, confirmed) {
   if (busy || !question.trim()) return;
+  $("turnReport").hidden = true;
   setWaiting(true);
   invalidate();
   status();
@@ -116,6 +120,18 @@ $("cancelRun").onclick = async () => {
     if (busy) $("answer").textContent = error.message;
   } finally {
     $("cancelRun").disabled = false;
+  }
+};
+$("turnReport").onclick = async () => {
+  const run = lastTurn;
+  $("turnReport").disabled = true;
+  try {
+    const r = await post("/reports",JSON.stringify({run_id:run.run_id}),{"Content-Type":"application/json"});
+    if (lastTurn === run) location.assign("/reports/"+r.id+"/view");
+  } catch (error) {
+    status(error.message);
+  } finally {
+    $("turnReport").disabled = false;
   }
 };
 if (!catalog.length) $("chat").hidden = true;

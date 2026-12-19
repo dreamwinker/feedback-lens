@@ -1,0 +1,41 @@
+{
+  "task_id": "a2f271e7f5934506ad4631cf9a4cd05b",
+  "report": "http://127.0.0.1:8766/reports/728a0499bdd2464d84aedcb9651fdeae/view",
+  "different_revisions": 13,
+  "source_links": 15,
+  "responses": [
+    {
+      "operation_key": "6fb29918-da42-4a02-9755-65c9837a8e72",
+      "draft_id": "e78dd141b6be4da8a7939cab2ebd6a55",
+      "version": 2,
+      "decision": "approved",
+      "ticket_id": "bb9f66be3fe944aea48a37b8e273c104",
+      "decided_utc": "2026-12-19T08:05:33.089355Z"
+    },
+    {
+      "operation_key": "6fb29918-da42-4a02-9755-65c9837a8e72",
+      "draft_id": "e78dd141b6be4da8a7939cab2ebd6a55",
+      "version": 2,
+      "decision": "approved",
+      "ticket_id": "bb9f66be3fe944aea48a37b8e273c104",
+      "decided_utc": "2026-12-19T08:05:33.089355Z"
+    }
+  ],
+  "errors": [],
+  "linked": {
+    "operation_key": "67fd79d2-1994-4751-83c7-9b5df4a7ed8f",
+    "draft_id": "0c15f18d81b147398d7c27a1831994f4",
+    "version": 1,
+    "decision": "linked",
+    "ticket_id": "bb9f66be3fe944aea48a37b8e273c104",
+    "decided_utc": "2026-12-19T08:05:33.637822Z"
+  },
+  "rejected": {
+    "operation_key": "9e7f1e52-0c10-4374-bfca-69669d8c729b",
+    "draft_id": "bfe956ef42d8472ab4e6687b7d50d1bf",
+    "version": 1,
+    "decision": "rejected",
+    "ticket_id": null,
+    "decided_utc": "2026-12-19T08:05:34.017067Z"
+  }
+}

@@ -118,3 +118,93 @@ analyses = Table(
     Column("decision", JSON),
     CheckConstraint("status IN ('pending','published','rejected')"),
 )
+
+search_results = Table(
+    "search_results",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("snapshot_id", ForeignKey("snapshots.id"), nullable=False),
+    Column("payload", JSON, nullable=False),
+    Column("created_utc", DateTime, nullable=False),
+)
+report_tasks = Table(
+    "report_tasks",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("snapshot_id", ForeignKey("snapshots.id"), nullable=False),
+    Column("run_id", ForeignKey("runs.id")),
+    Column("inputs", JSON, nullable=False),
+    Column("status", String(16), nullable=False),
+    Column("created_utc", DateTime, nullable=False),
+    CheckConstraint("status IN ('queued','completed')"),
+)
+reports = Table(
+    "reports",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("task_id", ForeignKey("report_tasks.id"), unique=True, nullable=False),
+    Column("data", JSON, nullable=False),
+    Column("markdown", Text, nullable=False),
+)
+report_evidence = Table(
+    "report_evidence",
+    metadata,
+    Column("report_id", ForeignKey("reports.id"), primary_key=True),
+    Column("position", Integer, primary_key=True),
+    Column("search_id", ForeignKey("search_results.id"), nullable=False),
+    Column("revision_id", ForeignKey("review_revisions.id"), nullable=False),
+    Column("detail", JSON, nullable=False),
+    UniqueConstraint("report_id", "search_id", "revision_id"),
+)
+
+drafts = Table(
+    "drafts",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("report_id", ForeignKey("reports.id"), nullable=False),
+    Column("issue", String(80), nullable=False),
+    Column("content", JSON, nullable=False),
+    Column("version", Integer, nullable=False),
+    Column("status", String(16), nullable=False),
+    Column("updated_utc", DateTime, nullable=False),
+    CheckConstraint("version >= 1"),
+    CheckConstraint("status IN ('pending','approved','rejected','linked')"),
+)
+tickets = Table(
+    "tickets",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("draft_id", ForeignKey("drafts.id"), unique=True, nullable=False),
+    Column("app", ForeignKey("apps.id"), nullable=False),
+    Column("created_utc", DateTime, nullable=False),
+)
+decisions = Table(
+    "draft_decisions",
+    metadata,
+    Column("operation_key", String(80), primary_key=True),
+    Column("draft_id", ForeignKey("drafts.id"), unique=True, nullable=False),
+    Column("summary", String(64), nullable=False),
+    Column("decision", String(16), nullable=False),
+    Column("ticket_id", ForeignKey("tickets.id")),
+    Column("receipt", JSON, nullable=False),
+    CheckConstraint(
+        "(decision='rejected' AND ticket_id IS NULL) OR (decision IN ('approved','linked') AND ticket_id IS NOT NULL)"
+    ),
+)
+
+# 仅异步任务有执行记录。旧 report_tasks 保留原有的报告生成标志。
+jobs = Table(
+    "report_jobs",
+    metadata,
+    Column("task_id", ForeignKey("report_tasks.id"), primary_key=True),
+    Column("status", String(16), nullable=False),
+    Column("token", String(32)),
+    Column("lease_until", DateTime),
+    Column("attempts", Integer, nullable=False),
+    Column("updated_utc", DateTime, nullable=False),
+    Column("error", Text),
+    CheckConstraint("status IN ('queued','running','completed','failed','cancelled')"),
+    CheckConstraint(
+        "(status='running' AND token IS NOT NULL AND lease_until IS NOT NULL) OR (status!='running' AND token IS NULL AND lease_until IS NULL)"
+    ),
+)

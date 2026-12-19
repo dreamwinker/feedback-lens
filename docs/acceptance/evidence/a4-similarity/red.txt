@@ -1,0 +1,24 @@
+FFFF
+================================== FAILURES ===================================
+_____________________________ test_local_decision _____________________________
+tests\test_a4_tickets.py:159: in test_local_decision
+    assert other["similar"][0]["same_issue"] and other["similar"][0]["score"] is None
+E   assert (True and 1.0 is None)
+_____________________________ test_default_matrix _____________________________
+tests\test_a4_tickets.py:327: in test_default_matrix
+    assert not draft(c,r,other)["similar"]
+E   AssertionError: assert not [{'id': '0015829c04514f1ea043b5660175874f', 'title': '排查播放卡顿相关反馈', 'issue': '播放卡顿', 'same_issue': False, ...}]
+_____________________________ test_business_text ______________________________
+tests\test_a4_tickets.py:355: in test_business_text
+    assert not other["similar"]
+E   AssertionError: assert not [{'id': 'c3248bfe2b694e61bce107434616c777', 'title': '断网后课程视频无法恢复播放', 'issue': '播放卡顿', 'same_issue': False, ...}]
+________________________ test_manual_link_independent _________________________
+tests\test_a4_tickets.py:374: in test_manual_link_independent
+    assert not d["similar"]
+E   AssertionError: assert not [{'id': 'd1d1ecfe1d69442692b66b8d8e64d807', 'title': '排查播放卡顿相关反馈', 'issue': '播放卡顿', 'same_issue': False, ...}]
+=========================== short test summary info ===========================
+FAILED tests/test_a4_tickets.py::test_local_decision - assert (True and 1.0 i...
+FAILED tests/test_a4_tickets.py::test_default_matrix - AssertionError: assert...
+FAILED tests/test_a4_tickets.py::test_business_text - AssertionError: assert ...
+FAILED tests/test_a4_tickets.py::test_manual_link_independent - AssertionErro...
+4 failed, 12 deselected in 4.15s

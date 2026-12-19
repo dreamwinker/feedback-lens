@@ -6,7 +6,7 @@ from uuid import uuid4
 from sqlalchemy import insert, select, update
 
 from feedback_lens.analytics.compare import Scope, compare, label_for, selected
-from feedback_lens.ingest.parse import digest
+from feedback_lens.ingest.parse import digest, require_no_contact
 from feedback_lens.storage.schema import analyses, assignments, items
 
 from .discovery import discover
@@ -31,6 +31,7 @@ def records(conn, scope, *, version="", issue="", revision=None):
 
 
 def search(conn, scope, query, mode, version="", issue=""):
+    require_no_contact(issue)
     rows = records(conn, scope, version=version, issue=issue)
     label = label_for(conn, scope)
     ranked = rank(query, [r["text"] for r in rows], mode)
@@ -93,6 +94,8 @@ def decide(conn, run_id, decision, edits):
         raise ValueError("本次分析已经审核")
     if decision not in ("published", "rejected") or bool(edits) != (decision == "published"):
         raise ValueError("发布需选择原文；拒绝不能携带修改")
+    for edit in edits:
+        require_no_contact(edit.issue)
     changes = {edit.revision: edit.issue for edit in edits}
     if len(changes) != len(edits) or not changes.keys() <= set(record["proposal"]["ids"]):
         raise ValueError("修订重复或超出候选范围")

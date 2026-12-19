@@ -1,0 +1,207 @@
+ Network lens-test-dfa56b501d1145709839961f39a14d4f_default Creating
+ Volume lens-test-dfa56b501d1145709839961f39a14d4f_lens_pg Creating
+ Volume lens-test-dfa56b501d1145709839961f39a14d4f_lens_pg Created
+ Network lens-test-dfa56b501d1145709839961f39a14d4f_default Created
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Creating
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Created
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Starting
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Started
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - accepting connections
+postgres (PostgreSQL) 16.4
+No new upgrade operations detected.
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 163 items
+
+tests/test_a3_data.py::test_manifest_and_qrels PASSED
+tests/test_a3_data.py::test_split_guard[a-\u4e0d\u540c\u53e5\u5b50] PASSED
+tests/test_a3_data.py::test_split_guard[b-\u624b\u673a\u5b66\u4e60\u8fdb\u5ea6\u6ca1\u4e86\uff01] PASSED
+tests/test_a3_data.py::test_split_guard[b-\u624b\u673a\u5b66\u4e60\u8fdb\u5ea6\u6ca1\u5566] PASSED
+tests/test_a3_discovery.py::test_unclassified_only_and_singletons PASSED
+tests/test_a3_discovery.py::test_no_forced_group PASSED
+tests/test_a3_review.py::test_review_snapshots_and_split_merge PASSED
+tests/test_a3_review.py::test_rejection_is_final PASSED
+tests/test_a3_review.py::test_search_scoped_then_ranked PASSED
+tests/test_a3_review.py::test_partial_publish_copies_other_platform PASSED
+tests/test_a3_review.py::test_a2_never_silently_drops_requested_label PASSED
+tests/test_a3_score.py::test_scoring_denominators PASSED
+tests/test_a3_score.py::test_unfilled_annotations_cannot_be_scored PASSED
+tests/test_a3_score.py::test_frozen_ids_and_questions PASSED
+tests/test_a3_search.py::test_rank_never_fills_missing_slots PASSED
+tests/test_a3_search.py::test_real_encoder PASSED
+tests/test_a3_text.py::test_baselines PASSED
+tests/test_a3_text.py::test_weighting PASSED
+tests/test_a4_reports.py::test_numbers PASSED
+tests/test_a4_reports.py::test_run_and_reference PASSED
+tests/test_a4_reports.py::test_multi_and_empty PASSED
+tests/test_a4_reports.py::test_missing_and_invalid_inputs PASSED
+tests/test_a4_reports.py::test_page_and_replacement PASSED
+tests/test_a4_reports.py::test_published_scope PASSED
+tests/test_a4_reports.py::test_one_empty_denominator_and_redaction PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[denominator] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[contribution] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[source] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[text] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[offset] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[version] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[issue] PASSED
+tests/test_a4_reports.py::test_rollback PASSED
+tests/test_a4_reports.py::test_safe_markdown PASSED
+tests/test_a4_reports.py::test_read_integrity PASSED
+tests/test_a4_reports.py::test_actual_revision_guard PASSED
+tests/test_a4_reports.py::test_same_day_same_platform_wrong_topic_or_version PASSED
+tests/test_a4_tickets.py::test_contact[\u6838\u5bf9 demo@example.org] PASSED
+tests/test_a4_tickets.py::test_contact[\u6838\u5bf9 13800000000] PASSED
+tests/test_a4_tickets.py::test_edit PASSED
+tests/test_a4_tickets.py::test_local_decision PASSED
+tests/test_a4_tickets.py::test_approval_rollback PASSED
+tests/test_a4_tickets.py::test_race[same] same connections 10 HTTP [200, 200, 200, 200, 200, 200, 200, 200, 200, 200] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '4caf09f1235b40d49489b07043a1d3c0', 'version': 1, 'decision': 'approved', 'ticket_id': '7a1dc24ff7f942749f26dcb35cee8c69', 'decided_utc': '2026-12-18T09:46:20.584575Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[different] different connections 10 HTTP [200, 409, 409, 409, 409, 409, 409, 409, 409, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'key0', 'draft_id': '873ea260385742da8df2b294ac7001f2', 'version': 1, 'decision': 'approved', 'ticket_id': 'b9c7d3de10264e5b87403dff4139fe5c', 'decided_utc': '2026-12-18T09:46:23.004422Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[mixed] mixed connections 3 HTTP [200, 409, 409] decisions/tickets (2, 2) receipts [{'operation_key': 'key0', 'draft_id': '0e48a4997cd94d4cad700fd5de9f72da', 'version': 1, 'decision': 'approved', 'ticket_id': 'f8369d5ee59346d68232c90f3fcd67b3', 'decided_utc': '2026-12-18T09:46:25.152253Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[cross] cross connections 2 HTTP [200, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '24573acd69c44fb6af90801c99c7117b', 'version': 1, 'decision': 'approved', 'ticket_id': '49aa978987f84fe29b8e60faac7df208', 'decided_utc': '2026-12-18T09:46:27.144862Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[edit] edit connections 2 HTTP [200, 409] decisions/tickets (0, 0) receipts []
+PASSED
+tests/test_a4_tickets.py::test_race[edit-approve] edit-approve connections 2 HTTP [200, 409] decisions/tickets (0, 0) receipts []
+PASSED
+tests/test_a4_tickets.py::test_other_app_and_unrelated PASSED
+tests/test_a4_tickets.py::test_lab_and_statistics_only PASSED
+tests/test_a4_worker.py::test_takeover stale rejected before and after {'task_id': '2c682625b6584605abde377640908554', 'status': 'completed', 'attempts': 2, 'updated_utc': '2026-12-18T09:46:35.397008', 'error': None, 'report_id': '12f64db0523340fea285f52f5df4ff14', 'created_utc': '2026-12-18T09:46:35.215876', 'scope': {'snapshot_id': 1, 'base': '3.1', 'target': '3.2', 'start': '2026-11-02', 'end': '2026-11-08', 'platform': '', 'label_version': 'fixed-v1'}}
+PASSED
+tests/test_a4_worker.py::test_cancel[True] PASSED
+tests/test_a4_worker.py::test_cancel[False] PASSED
+tests/test_a4_worker.py::test_worker_rollback PASSED
+tests/test_a4_worker.py::test_incremental_upgrade Unchanged A3 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'review_revisions': 500, 'runs': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+No new upgrade operations detected.
+Unchanged A4.2 rows: {'apps': 1, 'assignments': 148, 'import_batches': 1, 'releases': 2, 'report_evidence': 1, 'report_tasks': 2, 'reports': 2, 'review_revisions': 500, 'runs': 1, 'search_results': 1, 'sessions': 1, 'snapshot_items': 500, 'snapshots': 1, 'tool_calls': 2, 'topic_analyses': 1}
+Old run and published scope matched; denominator and numerator verified from CSV.
+PASSED
+tests/test_a4_worker.py::test_competing_workers PASSED
+tests/test_agent.py::test_conversation PASSED
+tests/test_agent.py::test_midnight_adapter PASSED
+tests/test_agent.py::test_evidence_filter_id PASSED
+tests/test_agent.py::test_unsafe_or_missing_conditions PASSED
+tests/test_agent.py::test_manual_confirmation_and_failed_model PASSED
+tests/test_agent.py::test_cancel_during_inference PASSED
+tests/test_agent.py::test_model_cannot_expand_platform_or_replace_scope PASSED
+tests/test_agent.py::test_ambiguous_history_needs_snapshot PASSED
+tests/test_agent.py::test_partial_slots_never_execute_until_complete PASSED
+tests/test_api.py::test_import_api PASSED
+tests/test_api.py::test_validation PASSED
+tests/test_api.py::test_revised_evidence_uses_historical_labels PASSED
+tests/test_compare.py::test_fixed_and_secondary_tags PASSED
+tests/test_compare.py::test_android_evidence PASSED
+tests/test_compare.py::test_half_open_and_zero PASSED
+tests/test_compare.py::test_missing_label_stops_output PASSED
+tests/test_compare.py::test_counterexamples[volume-0] PASSED
+tests/test_compare.py::test_counterexamples[mix-9] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R3-refund] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R3-login] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R3-cross] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R3-version] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R3-unknown] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R3-same] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-payment] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-rewrite] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-mixed] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-unknown-mixed] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-synonym] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-all] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R4-unspecified] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R5-month] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R5-slash] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R5-relative] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R5-partial] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R5-full] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R5-inherit] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-first] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-first-ios] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-switch] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-switch-back] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-explicit] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-short] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-reset] PASSED
+tests/test_dialogue_repair.py::test_dialogue_scope[R6-full-platform] PASSED
+tests/test_dialogue_repair.py::test_cause_revalidates_parent[label] PASSED
+tests/test_dialogue_repair.py::test_cause_revalidates_parent[filter] PASSED
+tests/test_dialogue_repair.py::test_cause_revalidates_parent[row] PASSED
+tests/test_dialogue_repair.py::test_cause_revalidates_parent[revision] PASSED
+tests/test_dialogue_repair.py::test_cause_revalidates_parent[query] PASSED
+tests/test_dialogue_repair.py::test_snapshot_change_recomputes_evidence PASSED
+tests/test_dialogue_repair.py::test_other_time_hints[2026\u5e7412\u6708] PASSED
+tests/test_dialogue_repair.py::test_other_time_hints[2026-12-01 \u81f3 12/07] PASSED
+tests/test_dialogue_repair.py::test_other_time_hints[\u4e0b\u5468] PASSED
+tests/test_dialogue_repair.py::test_other_time_hints[\u8fd17\u5929] PASSED
+tests/test_dialogue_repair.py::test_other_time_hints[2026\u5e74] PASSED
+tests/test_dialogue_repair.py::test_pending_survives_invalid_turn PASSED
+tests/test_dialogue_repair.py::test_explicit_week_replaces_empty_window PASSED
+tests/test_dialogue_repair.py::test_clearing_version_keeps_topic_and_platform PASSED
+tests/test_ingest.py::test_reproducible PASSED
+tests/test_ingest.py::test_replay PASSED
+tests/test_ingest.py::test_edges PASSED
+tests/test_ingest.py::test_revision_and_stale_preview PASSED
+tests/test_ingest.py::test_mapped_and_separate_sources PASSED
+tests/test_ingest.py::test_rollback PASSED
+tests/test_ranges.py::test_84_ranges CSV vs HTTP: 84/84 ranges matched
+PASSED
+tests/test_repair.py::test_unknown_before_time_and_platform[/compare] PASSED
+tests/test_repair.py::test_unknown_before_time_and_platform[/evidence] PASSED
+tests/test_repair.py::test_whitespace PASSED
+tests/test_repair.py::test_normalize_then_validate[ 3.1 ] PASSED
+tests/test_repair.py::test_normalize_then_validate[   ] PASSED
+tests/test_repair.py::test_empty_window PASSED
+tests/test_repair.py::test_missing_rating PASSED
+tests/test_repair.py::test_import_states[conflict] PASSED
+tests/test_repair.py::test_import_states[invalid] PASSED
+tests/test_repair.py::test_import_states[replay] PASSED
+tests/test_repair.py::test_import_states[subset] PASSED
+tests/test_repair.py::test_import_states[mixed] PASSED
+tests/test_repair.py::test_exact_handoff_version PASSED
+tests/test_repair.py::test_direct_conflict_submit PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-upgrade] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-history] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-mixed] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-change] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-flow] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-omitted] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-clear] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-cause] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R4a-cross] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5a-relative] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5a-future] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5a-vague] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5a-week] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5a-inherit] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-days] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-and] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-list] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-space] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-conflict] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-range] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-to] PASSED
+tests/test_scope_semantics.py::test_scope_semantics[R5b-empty] PASSED
+tests/test_scope_semantics.py::test_clarification_keeps_last_valid_filter PASSED
+tests/test_scope_semantics.py::test_ambiguous_window_requires_confirmation[\u5206\u522b\u6bd4\u8f83 2026-11-02 \u81f3 2026-11-08 \u7684\u5dee\u8bc4] PASSED
+tests/test_scope_semantics.py::test_ambiguous_window_requires_confirmation[\u6bd4\u8f83\u4e24\u5929\u524d\u7684\u5dee\u8bc4] PASSED
+tests/test_scope_semantics.py::test_ambiguous_window_requires_confirmation[\u6bd4\u8f83 2026-11-02 \u6216 2026-11-08 \u7684\u5dee\u8bc4] PASSED
+tests/test_trace.py::test_all_quotes_match_independent_csv PASSED
+
+======================= 163 passed in 218.91s (0:03:38) =======================
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Stopping
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Stopped
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Removing
+ Container lens-test-dfa56b501d1145709839961f39a14d4f-db-1 Removed
+ Volume lens-test-dfa56b501d1145709839961f39a14d4f_lens_pg Removing
+ Network lens-test-dfa56b501d1145709839961f39a14d4f_default Removing
+ Volume lens-test-dfa56b501d1145709839961f39a14d4f_lens_pg Removed
+ Network lens-test-dfa56b501d1145709839961f39a14d4f_default Removed

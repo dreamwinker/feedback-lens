@@ -29,6 +29,11 @@ def redact(text):
     return EMAIL.sub("[邮箱]", PHONE.sub("[手机]", text))
 
 
+def require_no_contact(text):
+    if redact(text) != text:
+        raise ValueError("请删除联系方式（手机或邮箱），修改后再提交。")
+
+
 def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, default=str).encode()).hexdigest()
 

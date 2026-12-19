@@ -8,7 +8,7 @@
 <script src="/static/discovery.js" defer></script>
 </head>
 <body>
-<header><nav><a class="brand" href="/">Feedback Lens</a><a href="/">版本对比</a><span class="active">反馈发现</span>
+<header><nav><a class="brand" href="/">Feedback Lens</a><a href="/">版本对比</a><span class="active">反馈发现</span><a href="/reports">报告历史</a>
 <span class="fill"></span><span class="local">●　仅本机</span></nav></header>
 <main>
 <div class="title"><h1>反馈发现</h1><span class="pill">1–2 星原文</span><span class="fill"></span><button id="load" class="outline">载入合成演示</button></div>
@@ -35,7 +35,13 @@
 <select id="mode" aria-label="检索方式"><option value="tfidf">TF-IDF</option><option value="keyword">关键词</option><option value="vector">E5 向量</option><option value="hybrid">融合</option></select>
 <select id="version" aria-label="原文版本"></select>
 <select id="issue" aria-label="主题"></select><button>检索</button></form>
+<button id="sample" type="button">仅按版本与主题取样（第一页）</button>
 <div id="hits"></div>
+</section>
+<section class="panel">
+<div class="row"><h2>版本报告</h2><span class="fill"></span><button class="outline" id="queueReport">后台生成</button><button id="buildReport">生成统计报告</button></div>
+<p>可多次检索，将选中的原文加入报告。更换比较范围会清空选择。</p>
+<div id="chosen" aria-live="polite"></div>
 </section>
 <section class="panel">
 <div class="row"><h2>发现与审核</h2><span class="fill"></span>

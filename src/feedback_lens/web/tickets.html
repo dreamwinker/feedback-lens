@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地工单箱 · Feedback Lens</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/discovery.css">
+<style>
+main{max-width:980px;padding:24px 0;overflow-wrap:anywhere}
+main a{color:var(--teal);font-weight:600}
+textarea,#editor input[type=text]{width:100%;padding:9px;font:inherit;border:1px solid #cfdade;border-radius:7px;color:var(--ink)}
+textarea{resize:vertical}
+label{display:block;margin:10px 0}
+input[type=checkbox]{height:auto;width:auto;margin-right:7px}
+blockquote{border-left:3px solid var(--teal);background:#f2f7f8;margin:8px 0;padding:10px}
+.item{display:block;padding:15px 0;border-bottom:1px solid var(--line)}
+fieldset{padding:0;border:0;min-width:0}
+#decision select{max-width:100%}
+#rejectDraft{background:var(--rust)}
+#feedback{color:var(--rust);padding:8px 0}
+@media(max-width:600px){nav{flex-wrap:wrap;height:auto;padding:10px 0}nav .active{margin:0;padding:5px}}
+</style></head>
+<body>
+<header><nav><a class="brand" href="/">Feedback Lens</a><a href="/reports">报告历史</a><a href="/tickets" class="active">本地工单箱</a></nav></header>
+{% set states={'pending':'待评审','approved':'已批准新建','linked':'已关联','rejected':'已拒绝'} %}
+<main>
+{% if not d %}
+<h1>本地工单箱</h1>
+<section class="panel"><h2>正式工单</h2>
+{% for item in rows if item.ticket_id %}
+<a class="item ticket" href="/drafts/{{item.id}}/view">{{item.content.title}}<br><small>工单 {{item.ticket_id}}</small></a>
+{% else %}<p>暂无正式工单。批准后仅保存在本机。</p>{% endfor %}
+</section>
+<section class="panel"><h2>草稿与决定</h2>
+{% for item in rows %}
+<a class="item draft" href="/drafts/{{item.id}}/view">{{states[item.status]}} · {{item.content.title}}<br><small>第 {{item.version}} 版 · {{item.updated_utc}} UTC · {{item.id}}</small></a>
+{% else %}<p>从报告的主问题贡献处选择一个主题开始。</p>{% endfor %}
+</section>
+{% else %}
+{% set pending=d.status=='pending' %}
+<div class="row"><h1>{{'本地工单' if d.status=='approved' else '需求草稿'}} · {{d.issue}}</h1><span class="pill">{{states[d.status]}} · 第 {{d.version}} 版</span><span class="fill"></span><a href="/reports/{{d.report_id}}/view">回到来源报告</a></div>
+{% if d.receipt %}
+<section class="panel" id="receipt"><h2>决定回执 · {{states[d.status]}}</h2>
+<p>{{d.receipt.decided_utc}} · 操作键 {{d.receipt.operation_key}}</p>
+{% if d.receipt.ticket_id %}本地工单 <strong id="ticketId">{{d.receipt.ticket_id}}</strong>{% else %}未创建工单{% endif %}
+{% for did in related %}<p><a href="/drafts/{{did}}/view">关联草稿 {{did}}</a></p>{% endfor %}
+</section>
+{% endif %}
+<section class="panel">
+<h2>报告核验数据</h2>
+<p>{{d.app}} / {{d.channel}} · {{d.scope.start}} 至 {{d.scope.end}} · {{d.scope.platform or '全部平台'}} · 标签 {{d.scope.label_version}}</p>
+<div class="stats">{% for group in d.groups %}<div>{{group.version}} · 主题低分 / 有评分<strong>{{d.statistics.counts[loop.index0]}} / {{group.rated}}</strong></div>{% endfor %}
+<div>低分率贡献<strong>{{'%+.2f 个百分点'|format(d.statistics.delta) if d.statistics.delta is not none else '不可计算'}}</strong></div></div>
+<p>已保存 {{d.revision_count}} 条不同修订，保留 {{d.citations|length}} 个来源关联。评论样本不能证明因果或推算全部用户故障率。</p>
+<div id="caution">{{d.warnings|join(' · ')}}</div>
+</section>
+<section class="panel"><h2>草稿文字</h2><p>以下为模板建议或人工编辑内容，需人工核实。请勿填写联系方式。</p>
+<form id="editor"><fieldset {% if not pending %}disabled{% endif %}>
+<label>标题<input type="text" required id="title" maxlength="180" value="{{d.content.title}}"></label>
+{% for key,name in [('phenomenon','问题现象'),('hypothesis','待验证假设'),('steps','建议验收步骤')] %}
+<label>{{name}}<textarea id="{{key}}" required rows="2" maxlength="{{1200 if key=='hypothesis' else 2000}}">{{d.content[key]}}</textarea></label>
+{% endfor %}
+<h3>同主题原文</h3>
+{% for revision,group in d.options|groupby('id') if pending or revision in d.content.revisions %}
+<label><input type="checkbox" value="{{revision}}" {% if revision in d.content.revisions %}checked{% endif %}>修订 #{{revision}} · {{group[0].version}} · {{group[0].platform or '未知平台'}}
+<blockquote>{{group[0].text}}</blockquote>
+<small>来源 {{group|map(attribute='search_id')|join('、')}}</small></label>
+{% else %}<p>无可引用样例，保留统计事实。</p>{% endfor %}
+{% if pending %}<button id="saveDraft">保存并重新查重</button>{% endif %}
+</fieldset></form></section>
+{% if pending %}
+<section class="panel">
+<h2>相似工单</h2><p>仅提示同一应用的相似内容，人工决定是否关联。</p>
+{% for match in d.similar %}
+<p>{{match.title}} · {{'同主题' if match.same_issue else '跨主题文本相似'}}（{{match.issue}}）
+{% if match.score is none %} · 缺少可比较的自填文字{% else %} · 自填文本相似度 {{match.score}}{% endif %}
+<br><small>{{match.id}}</small></p>
+{% else %}<p>未找到疑似重复项。</p>{% endfor %}
+<form id="decision"><fieldset>
+<label>关联目标 <select id="target"><option value="">暂未选择</option>{% for match in d.similar %}<option value="{{match.id}}">{{match.title}} · {{match.id}}</option>{% endfor %}</select></label>
+<label><input type="checkbox" id="confirm">我已核对第 {{d.version}} 版草稿与证据，确认下方操作仅作用于本地系统。</label>
+<div class="row"><button value="approved" id="approve">批准新建</button><button value="linked" id="link" class="outline">关联已有工单</button><button value="rejected" id="rejectDraft">拒绝</button></div>
+</fieldset></form>
+<p id="feedback" role="alert"></p>
+<button id="retry" hidden>按原决定重试</button> <a href="/drafts/{{d.id}}/view">重新读取状态</a>
+</section>
+<script src="/static/tickets.js" data-id="{{d.id}}" data-version="{{d.version}}"></script>
+{% endif %}
+{% endif %}
+</main></body></html>

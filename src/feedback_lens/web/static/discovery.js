@@ -41,7 +41,30 @@ async function task(fn) {
     document.querySelector("main").inert = false;
   }
 }
+const sources = new Map();
+function updateSelection() {
+  $("chosen").replaceChildren();
+  for (const [key, item] of sources) {
+    const row = el("p",item.title+" · "+(item.revisions.map(id=>"#"+id).join("、") || "无命中")+" ");
+    const remove = el("button","移除");
+    remove.onclick = () => { sources.delete(key); updateSelection(); };
+    row.append(remove);
+    $("chosen").append(row);
+  }
+  $("buildReport").textContent = sources.size ? "生成报告（"+sources.size+" 组来源）" : "生成统计报告";
+}
+$("buildReport").onclick = () => build(false);
+$("queueReport").onclick = () => build(true);
+function build(background) {
+  return task(async()=>{
+    const selected = Array.from(sources,([search_id,item])=>({search_id,revisions:item.revisions}));
+    const r = await api(background ? "/reports/tasks" : "/reports",{scope,sources:selected});
+    location.assign(background ? "/reports#job-"+r.task_id : "/reports/"+r.id+"/view");
+  });
+}
 function clearResults() {
+  sources.clear();
+  updateSelection();
   scope = review = null;
   $("workspace").hidden = $("review").hidden = $("transition").hidden = true;
   $("hits").replaceChildren();
@@ -82,7 +105,7 @@ async function refresh() {
   clearResults();
   const input = {snapshot_id:Number($("snap").value)};
   for (const k of fields) input[k] = $(k).value;
-  if ($("label").value) input.label_version = $("label").value;
+  input.label_version = $("label").value || catalog.find(s=>s.id===input.snapshot_id).label;
   const m = await api("/compare",input);
   scope = input;
   $("workspace").hidden = false;
@@ -121,23 +144,44 @@ function quote(r) {
   div.append(cite,el("small",r.version+" · "+(r.platform||"未知平台")+" · "+r.main_issue),el("div",r.text));
   return div;
 }
-$("searchForm").onsubmit=e=>{
-  e.preventDefault();
+$("searchForm").onsubmit=e=>{ e.preventDefault(); lookup(false); };
+$("sample").onclick=()=>lookup(true);
+function lookup(sample) {
   task(async()=>{
     $("hits").replaceChildren();
     const params=new URLSearchParams({q:$("query").value,mode:$("mode").value,
       version:$("version").value,issue:$("issue").value});
-    const result=await api("/topics/search?"+params,scope);
+    const url=sample ? "/evidence?save=true&"+new URLSearchParams({
+      version:$("version").value,issue:$("issue").value}) : "/topics/search?"+params;
+    const result=await api(url,scope);
+    const title=[sample ? "筛选取样 · 第 1 页" : params.get("mode")+" · "+params.get("q"),
+      params.get("version")||"两版",params.get("issue")||"全部主题"].join(" · ");
+    const checks=[];
     $("hits").append(el("p",result.rows.length ?
-      "范围内 "+result.eligible+" 条 · 返回 "+result.rows.length+" 条 · "+result.evidence_filter_id :
+      "范围内 "+(result.eligible ?? result.total)+" 条 · 返回 "+result.rows.length+" 条 · "+result.evidence_filter_id :
       "当前范围未找到足够相关的原文，请核对筛选条件。"));
     for (const row of result.rows) {
       const item=el("article","");
-      item.append(quote(row),el("small","匹配分 "+row.score.toFixed(3)));
+      const label=el("label",sample ? "选入" : "选入 · 匹配分 "+row.score.toFixed(3));
+      const box=el("input","");
+      box.type="checkbox";
+      box.checked=true;
+      label.prepend(box);
+      checks.push(box);
+      item.append(quote(row),label);
       $("hits").append(item);
     }
+    const add=el("button",checks.length ? "加入所选原文" : "记录本次无命中");
+    add.onclick=()=>{
+      const revisions=result.rows.filter((r,i)=>checks[i].checked).map(r=>r.id);
+      if (checks.length && !revisions.length) return note("请勾选原文",true);
+      sources.set(result.search_id,{title,revisions});
+      updateSelection();
+      note("已更新报告来源。");
+    };
+    $("hits").append(el("p",title),add);
   });
-};
+}
 $("searchForm").oninput=()=>$("hits").replaceChildren();
 function render(run) {
   review=run;
@@ -214,7 +258,7 @@ $("restore").onclick=()=>task(async()=>{
   if(!id) return "请先选择一条历史记录。";
   const run=await api("/topics/analysis/"+id);
   for(const k of fields) $(k).value=run.scope[k];
-  $("label").value=run.scope.label_version || "";
+  $("label").value=run.scope.label_version===catalog.find(s=>s.id===run.scope.snapshot_id).label ? "" : run.scope.label_version || "";
   $("method").value=run.method;
   await refresh();
   $("history").value=id;
