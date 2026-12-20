@@ -19,8 +19,10 @@ from .plan import (
     MissingScope,
     Proposal,
     QueryPlan,
+    check_platform_exclusion,
     evidence_filters,
     explicit_action,
+    parse_request,
     resolve,
 )
 
@@ -99,6 +101,33 @@ def run_tools(conn, turn, session, planner, result, trace, active):
     state = dict(session.plan or {})
     saved = state.pop("evidence_filter", None)
     pending = state.pop("pending", None)
+    from .ratings import AnalysisScope, answer, from_pair
+
+    choices = catalog(conn)
+    intent = parse_request(turn.question, (item["channel"] for item in choices))
+    analysis = None
+    if state.get("kind") == "ratings.v1":
+        analysis = AnalysisScope.model_validate(state["scope"])
+        state = {}
+        if (
+            analysis.mode == "pair"
+            and analysis.start
+            and analysis.end
+            and not analysis.label_version
+            and not analysis.release
+        ):
+            from feedback_lens.analytics.compare import Scope
+
+            previous_scope = Scope(
+                snapshot_id=analysis.snapshot_id,
+                base=analysis.versions[0],
+                target=analysis.versions[1],
+                start=analysis.start,
+                end=analysis.end,
+                platform=analysis.platform,
+            )
+            if not turn.confirmed and not turn.analysis and intent.route == "low":
+                turn = turn.model_copy(update={"confirmed": previous_scope})
     previous = QueryPlan.model_validate(state) if state else None
     parent_id = session.last_run_id
 
@@ -121,6 +150,19 @@ def run_tools(conn, turn, session, planner, result, trace, active):
             step["elapsed_ms"] = round((perf_counter() - started) * 1000)
 
     q = turn.question
+    if turn.analysis and intent.route not in ("low", "ratings"):
+        raise Clarify("请在分析页明确星级、评分分布或已发布的意见条件。")
+    if turn.analysis or intent.route == "ratings":
+        scope = turn.analysis or (
+            from_pair(turn.confirmed)
+            if turn.confirmed
+            else (
+                analysis.model_copy(update={"stars": [], "intent": "", "topic": "", "flag": ""})
+                if analysis
+                else (from_pair(previous.to_scope()) if previous else None)
+            )
+        )
+        return answer(conn, q, scope, call, result, intent)
     guard = explicit_action(q)
     started = perf_counter()
     try:
@@ -134,7 +176,7 @@ def run_tools(conn, turn, session, planner, result, trace, active):
     result["proposal"] = proposal.model_dump()
     check_active()
     action = proposal.action
-    if guard == "compare" and action != "compare":
+    if guard == "compare" and intent.low_action == "compare" and action != "compare":
         # 显式查询低分率或确认筛选时，只允许基础查数，保留原提议供复核。
         result["correction"] = "按用户明确的查数或筛选要求使用版本对比"
         proposal = proposal.model_copy(update={"action": "compare"})
@@ -146,6 +188,12 @@ def run_tools(conn, turn, session, planner, result, trace, active):
         result.update(action="clarify", correction="未指定操作，请确认查询意图")
     if guard == "clarify" or action == "clarify" or (not guard and planner.name == "offline-rules"):
         raise Clarify("请说明要比较低分率、拆解主问题，还是查看低分原文。")
+    if not intent.low_action or action != intent.low_action:
+        raise Clarify("请明确查询低分合计、原文或范围。语义与质量条件请在评论分析页选择。")
+    if intent.route == "scope" and analysis:
+        raise Clarify("请确认切换后要查询低分率还是指定星级。")
+    if parent_id and intent.route in ("scope", "cause") and previous:
+        check_lineage(conn, parent_id, session.id)
     parent = {}
     if parent_id and (action == "cause" or not previous or not saved):
         parent = conn.scalar(select(runs.c.result).where(runs.c.id == parent_id)) or {}
@@ -156,7 +204,6 @@ def run_tools(conn, turn, session, planner, result, trace, active):
         saved = parent.get("evidence", {}).get("filter")
     if not previous and not pending:
         pending = parent.get("pending")
-    choices = catalog(conn)
     result["choices"] = choices
     plan, version = call(
         "resolve_scope",
@@ -187,6 +234,10 @@ def run_tools(conn, turn, session, planner, result, trace, active):
         status="completed",
         answer=describe(metrics),
     )
+    if "类别" in q or "分类" in q:
+        result["answer"] += "低分主问题：" + "、".join(
+            f"{x['issue']} {sum(x['counts'])} 条" for x in metrics["issues"]
+        )
     if metrics["delta"] is None:
         result["status"] = "insufficient_data"
         return
@@ -224,6 +275,33 @@ def get_run(conn, rid):
         "question": row.question,
         "tools": [dict(t) for t in trace.mappings()],
     }
+
+
+def check_lineage(conn, parent_id, session_id):
+    """沿依赖链找到可独立解释的低分查询，不把旧错轮作为范围或引用来源。"""
+    visited = set()
+    while parent_id:
+        if parent_id in visited:
+            raise Clarify("无效的会话引用。")
+        visited.add(parent_id)
+        row = conn.execute(select(runs).where(runs.c.id == parent_id)).one_or_none()
+        if not row or row.session_id != session_id:
+            raise Clarify("找不到有效的来源轮。")
+        parent_id = row.parent_id
+        if row.status not in ("completed", "insufficient_data"):
+            continue
+        body = row.result or {}
+        channel = (body.get("plan") or {}).get("filters", {}).get("channel", "")
+        check_platform_exclusion(row.question)
+        prior = parse_request(row.question, [channel])
+        if (
+            not prior.low_action
+            or prior.low_action != body.get("action")
+            or (body.get("plan") or {}).get("metric") != "low_rating_rate"
+        ):
+            raise Clarify("原查询无法确认低分口径，请重新明确查询低分或原文。")
+        if prior.route not in ("scope", "cause"):
+            return
 
 
 def execute(db, sid, turn, planner, rid=None):
@@ -321,7 +399,7 @@ def execute(db, sid, turn, planner, rid=None):
                 state = dict(result["plan"])
                 if "evidence" in result:
                     state["evidence_filter"] = result["evidence"]["filter"]
-                elif saved_filter and saved_filter["snapshot_id"] == state["snapshot_id"]:
+                elif saved_filter and saved_filter["snapshot_id"] == state.get("snapshot_id"):
                     state["evidence_filter"] = saved_filter
                 c.execute(update(sessions).where(sessions.c.id == sid).values(plan=state))
         return get_run(c, rid)

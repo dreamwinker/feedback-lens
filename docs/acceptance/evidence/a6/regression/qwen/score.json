@@ -1,0 +1,2724 @@
+{
+ "summary": {
+  "groups": {
+   "B": [
+    10,
+    10
+   ],
+   "E": [
+    10,
+    10
+   ],
+   "M": [
+    9,
+    10
+   ],
+   "N": [
+    20,
+    20
+   ],
+   "X": [
+    8,
+    10
+   ]
+  },
+  "passed": [
+   57,
+   60
+  ],
+  "failed": [
+   "M05",
+   "X02",
+   "X04"
+  ],
+  "scenario_ms": [
+   60,
+   882.54,
+   905.49,
+   1732.1
+  ],
+  "turn_ms": [
+   67,
+   767.89,
+   795.71,
+   1074.75
+  ],
+  "transactions": 7,
+  "tools": 133,
+  "states": {
+   "completed": 50,
+   "insufficient_data": 2,
+   "needs_input": 15
+  },
+  "events": {
+   "改对": 18,
+   "原对仍对": 34,
+   "拦截澄清": 11,
+   "未调用": 4
+  },
+  "parsed": 4,
+  "raw_action": [
+   39,
+   63
+  ],
+  "free_platform": [
+   9,
+   23
+  ],
+  "free_n": 25,
+  "forced_keep": [
+   37,
+   37
+  ],
+  "usage_n": 63,
+  "tokens": {
+   "prompt_tokens": 22235,
+   "completion_tokens": 643
+  }
+ },
+ "results": [
+  {
+   "id": "N01",
+   "ms": 925.94,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 924.59,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 357,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N02",
+   "ms": 905.49,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 904.19,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 358,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": true,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N03",
+   "ms": 698.66,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 697.86,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 360,
+      "total_tokens": 370,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "iOS"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N04",
+   "ms": 1074.57,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 1072.54,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 368,
+      "total_tokens": 378,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N05",
+   "ms": 1050.68,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 1048.58,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 358,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": true,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N06",
+   "ms": 947.09,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 945.08,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 359,
+      "total_tokens": 369,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N07",
+   "ms": 975.91,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 974.43,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 357,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "iOS"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N08",
+   "ms": 760.35,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 759.31,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 363,
+      "total_tokens": 373,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N09",
+   "ms": 843.32,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 842.15,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 354,
+      "total_tokens": 364,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N10",
+   "ms": 614.55,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 613.6,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 350,
+      "total_tokens": 360,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N11",
+   "ms": 647.72,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 646.68,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 351,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "iOS"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N12",
+   "ms": 702.34,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 700.57,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 353,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N13",
+   "ms": 861.36,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 860.36,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 357,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "Android"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N14",
+   "ms": 687.24,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 686.46,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 353,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N15",
+   "ms": 685.07,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 683.81,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 350,
+      "total_tokens": 360,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "iOS"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N16",
+   "ms": 757.18,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 755.31,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 359,
+      "total_tokens": 369,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "insufficient_data",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N17",
+   "ms": 817.19,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 816.3,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 356,
+      "total_tokens": 366,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N18",
+   "ms": 796.6,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 795.71,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 358,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N19",
+   "ms": 714.26,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 713.39,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 354,
+      "total_tokens": 364,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "N20",
+   "ms": 876.0,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 874.88,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 378,
+      "total_tokens": 388,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M01",
+   "ms": 1621.76,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 972.06,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 351,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原错最终对",
+     "ms": 648.66,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 351,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": "all",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M02",
+   "ms": 1631.78,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 810.59,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 346,
+      "total_tokens": 356,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 820.16,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 367,
+      "total_tokens": 377,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M03",
+   "ms": 1602.07,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 853.75,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 348,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 747.34,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 356,
+      "total_tokens": 366,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M04",
+   "ms": 2012.82,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 757.55,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 348,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原对最终错",
+     "ms": 650.86,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 351,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 603.53,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 347,
+      "total_tokens": 357,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "Android"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M05",
+   "ms": 1326.21,
+   "passed": false,
+   "errors": [
+    "2 状态 needs_input"
+   ],
+   "turns": [
+    {
+     "transition": "原错最终对",
+     "ms": 610.07,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 348,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "insufficient_data",
+     "platform": "",
+     "parsed": false,
+     "event": "改对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原错最终错",
+     "ms": 715.04,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 359,
+      "total_tokens": 369,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": "状态 needs_input"
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M06",
+   "ms": 1242.06,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 574.95,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 348,
+      "total_tokens": 359,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 666.26,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 347,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M07",
+   "ms": 1368.8,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 723.63,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 350,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 643.63,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 347,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M08",
+   "ms": 1316.4,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 687.11,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 352,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": true,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 628.4,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 346,
+      "total_tokens": 357,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M09",
+   "ms": 1257.88,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 573.47,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 347,
+      "total_tokens": 357,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "explain",
+     "expected_platform": "Android",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "explain",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 683.11,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 352,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "M10",
+   "ms": 1732.1,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 686.14,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 346,
+      "total_tokens": 356,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 507.84,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 344,
+      "total_tokens": 354,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "iOS"
+     },
+     "expected": "compare",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 537.26,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 346,
+      "total_tokens": 356,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "Android"
+     },
+     "expected": "compare",
+     "expected_platform": "Android",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "compare",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X01",
+   "ms": 933.12,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 932.33,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 353,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "explain",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "explain",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X02",
+   "ms": 870.05,
+   "passed": false,
+   "errors": [
+    "1 状态 needs_input"
+   ],
+   "turns": [
+    {
+     "transition": "原错最终错",
+     "ms": 868.72,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 357,
+      "total_tokens": 367,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "keep"
+     },
+     "expected": "explain",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 0,
+     "error": "状态 needs_input"
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X03",
+   "ms": 861.77,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 860.56,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 351,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "explain",
+     "expected_platform": "Android",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "explain",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X04",
+   "ms": 787.6,
+   "passed": false,
+   "errors": [
+    "1 状态 needs_input"
+   ],
+   "turns": [
+    {
+     "transition": "原对最终错",
+     "ms": 786.19,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 354,
+      "total_tokens": 364,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "explain",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": "状态 needs_input"
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X05",
+   "ms": 923.49,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 921.87,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 353,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "explain",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "explain",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X06",
+   "ms": 1085.12,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 1082.99,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 353,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "explain",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "explain",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X07",
+   "ms": 1137.3,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 1135.95,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 356,
+      "total_tokens": 366,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "all"
+     },
+     "expected": "explain",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "explain",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X08",
+   "ms": 905.71,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 904.09,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 351,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "explain",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "explain",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X09",
+   "ms": 1942.39,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 1139.13,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 352,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    },
+    {
+     "transition": "原对最终对",
+     "ms": 801.46,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 349,
+      "total_tokens": 359,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "cause",
+      "platform": "keep"
+     },
+     "expected": "cause",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "cause",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 2,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "X10",
+   "ms": 1786.2,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 1027.63,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 350,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    },
+    {
+     "transition": "原对最终错",
+     "ms": 757.1,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 345,
+      "total_tokens": 355,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "cause",
+      "platform": "keep"
+     },
+     "expected": "cause",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B01",
+   "ms": 38.54,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": null,
+     "ms": 36.28,
+     "called": false,
+     "allowed": null,
+     "usage": null,
+     "raw": {},
+     "expected": "clarify",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "未调用",
+     "tools": 0,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B02",
+   "ms": 51.08,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": null,
+     "ms": 48.57,
+     "called": false,
+     "allowed": null,
+     "usage": null,
+     "raw": {},
+     "expected": "clarify",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "未调用",
+     "tools": 0,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B03",
+   "ms": 51.57,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": null,
+     "ms": 49.2,
+     "called": false,
+     "allowed": null,
+     "usage": null,
+     "raw": {},
+     "expected": "clarify",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "未调用",
+     "tools": 0,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B04",
+   "ms": 917.81,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终错",
+     "ms": 915.63,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 348,
+      "total_tokens": 358,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": null,
+     "raw_ok": false,
+     "platform_ok": null,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B05",
+   "ms": 862.11,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终错",
+     "ms": 860.66,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 347,
+      "total_tokens": 357,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": null,
+     "raw_ok": false,
+     "platform_ok": null,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B06",
+   "ms": 932.75,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终错",
+     "ms": 930.99,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 352,
+      "total_tokens": 362,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "compare",
+      "platform": "all"
+     },
+     "expected": "compare",
+     "expected_platform": null,
+     "raw_ok": true,
+     "platform_ok": null,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B07",
+   "ms": 1038.52,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终错",
+     "ms": 1037.09,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 358,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B08",
+   "ms": 43.7,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": null,
+     "ms": 42.04,
+     "called": false,
+     "allowed": null,
+     "usage": null,
+     "raw": {},
+     "expected": "clarify",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": false,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "未调用",
+     "tools": 0,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B09",
+   "ms": 1076.1,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原错最终错",
+     "ms": 1074.75,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 356,
+      "total_tokens": 366,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "explain",
+      "platform": "keep"
+     },
+     "expected": "compare",
+     "expected_platform": "keep",
+     "raw_ok": false,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "B10",
+   "ms": 981.94,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终错",
+     "ms": 980.39,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 352,
+      "total_tokens": 363,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "clarify",
+     "status": "needs_input",
+     "platform": null,
+     "parsed": false,
+     "event": "拦截澄清",
+     "tools": 1,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "E01",
+   "ms": 912.86,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 911.02,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 349,
+      "total_tokens": 360,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "Android",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "Android",
+     "parsed": true,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "E02",
+   "ms": 911.26,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 909.6,
+     "called": true,
+     "allowed": [
+      "keep",
+      "all",
+      "Android",
+      "iOS"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 349,
+      "total_tokens": 360,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "all"
+     },
+     "expected": "evidence",
+     "expected_platform": "iOS",
+     "raw_ok": true,
+     "platform_ok": false,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "iOS",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "E03",
+   "ms": 1018.89,
+   "passed": true,
+   "errors": [],
+   "turns": [
+    {
+     "transition": "原对最终对",
+     "ms": 1017.41,
+     "called": true,
+     "allowed": [
+      "keep"
+     ],
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 350,
+      "total_tokens": 361,
+      "prompt_tokens_details": {
+       "cached_tokens": 336
+      }
+     },
+     "raw": {
+      "action": "evidence",
+      "platform": "keep"
+     },
+     "expected": "evidence",
+     "expected_platform": "keep",
+     "raw_ok": true,
+     "platform_ok": true,
+     "final": "evidence",
+     "status": "completed",
+     "platform": "",
+     "parsed": false,
+     "event": "原对仍对",
+     "tools": 3,
+     "error": ""
+    }
+   ],
+   "transaction": null
+  },
+  {
+   "id": "E04",
+   "ms": 192.89,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "deny"
+  },
+  {
+   "id": "E05",
+   "ms": 292.94,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "stale"
+  },
+  {
+   "id": "E06",
+   "ms": 211.43,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "reject"
+  },
+  {
+   "id": "E07",
+   "ms": 237.47,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "retry"
+  },
+  {
+   "id": "E08",
+   "ms": 250.74,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "link"
+  },
+  {
+   "id": "E09",
+   "ms": 185.95,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "conflict"
+  },
+  {
+   "id": "E10",
+   "ms": 57.75,
+   "passed": true,
+   "errors": [],
+   "turns": [],
+   "transaction": "outside"
+  }
+ ]
+}

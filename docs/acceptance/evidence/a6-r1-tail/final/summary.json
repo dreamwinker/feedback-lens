@@ -1,0 +1,48 @@
+{
+  "previous": {
+    "partial": 40,
+    "earlier": 132,
+    "blocked": 240,
+    "allowed": 16
+  },
+  "matrix": {
+    "blocked": 184,
+    "clarified": 156,
+    "calls": 4,
+    "prior_calls": 32,
+    "ratings": 28,
+    "allowed": 8
+  },
+  "extra-rules": 16,
+  "rules": {
+    "passed": [
+      58,
+      60
+    ],
+    "failed": [
+      "M05",
+      "X04"
+    ],
+    "raw_action": [
+      0,
+      0
+    ]
+  },
+  "extra-qwen": 16,
+  "qwen": {
+    "passed": [
+      57,
+      60
+    ],
+    "failed": [
+      "M05",
+      "X02",
+      "X04"
+    ],
+    "raw_action": [
+      38,
+      59
+    ]
+  },
+  "extra-chrome": 14
+}

@@ -1,0 +1,17 @@
+ Network lens-test-c804eae66d2a489fa09b3e05cb7fc44c_default Creating 
+ Volume lens-test-c804eae66d2a489fa09b3e05cb7fc44c_lens_pg Creating 
+ Volume lens-test-c804eae66d2a489fa09b3e05cb7fc44c_lens_pg Created 
+ Network lens-test-c804eae66d2a489fa09b3e05cb7fc44c_default Created 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Creating 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Created 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Starting 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 (07ae2bcaaae1ff0a4c023c6b3f8db9eae7f6f31acda69219e9b011db6c7cf4b2): Bind for 127.0.0.1:55439 failed: port is already allocated 
+Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 (07ae2bcaaae1ff0a4c023c6b3f8db9eae7f6f31acda69219e9b011db6c7cf4b2): Bind for 127.0.0.1:55439 failed: port is already allocated
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Stopping 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Stopped 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Removing 
+ Container lens-test-c804eae66d2a489fa09b3e05cb7fc44c-db-1 Removed 
+ Volume lens-test-c804eae66d2a489fa09b3e05cb7fc44c_lens_pg Removing 
+ Network lens-test-c804eae66d2a489fa09b3e05cb7fc44c_default Removing 
+ Volume lens-test-c804eae66d2a489fa09b3e05cb7fc44c_lens_pg Removed 
+ Network lens-test-c804eae66d2a489fa09b3e05cb7fc44c_default Removed 

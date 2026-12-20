@@ -1,0 +1,18 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+____________________ test_unbound_score_expressions[False] ____________________
+tests\test_a6_repair.py:458: in test_unbound_score_expressions
+    assert all(x["passed"] for x in rows), [x["question"] for x in rows if not x["passed"]]
+E   AssertionError: ['只看评分为0', '只看评分是6', '只看评级为2', '只看打了2的评价', '只看5颗', '只看评分在2到4之间', ...]
+E   assert False
+E    +  where False = all(<generator object test_unbound_score_expressions.<locals>.<genexpr> at 0x000001379F202400>)
+____________________ test_unbound_score_expressions[True] _____________________
+tests\test_a6_repair.py:458: in test_unbound_score_expressions
+    assert all(x["passed"] for x in rows), [x["question"] for x in rows if not x["passed"]]
+E   AssertionError: ['只看评分为0', '只看评分是6', '只看评级为2', '只看打了2的评价', '只看5颗', '只看评分在2到4之间', ...]
+E   assert False
+E    +  where False = all(<generator object test_unbound_score_expressions.<locals>.<genexpr> at 0x000001379F3275E0>)
+=========================== short test summary info ===========================
+FAILED tests/test_a6_repair.py::test_unbound_score_expressions[False] - Asser...
+FAILED tests/test_a6_repair.py::test_unbound_score_expressions[True] - Assert...
+2 failed, 21 deselected in 14.85s

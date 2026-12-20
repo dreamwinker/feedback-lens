@@ -1,0 +1,74 @@
+{
+  "sqlite-rules": {
+    "cases": 64,
+    "queries_with_model": 0,
+    "prior_calls": 0,
+    "clarified": 36
+  },
+  "sqlite-qwen": {
+    "cases": 64,
+    "queries_with_model": 6,
+    "prior_calls": 22,
+    "clarified": 36
+  },
+  "postgresql-rules": {
+    "cases": 64,
+    "queries_with_model": 0,
+    "prior_calls": 0,
+    "clarified": 36
+  },
+  "postgresql-qwen": {
+    "cases": 64,
+    "queries_with_model": 6,
+    "prior_calls": 22,
+    "clarified": 36
+  },
+  "matrix": {
+    "main": 72,
+    "legal": 16,
+    "blocked": 240,
+    "additional": 156,
+    "analysis": 28,
+    "previous": 132,
+    "partial": 40,
+    "browser": 24
+  },
+  "extra-rules": 16,
+  "rules": {
+    "passed": [
+      58,
+      60
+    ],
+    "failed": [
+      "M05",
+      "X04"
+    ],
+    "raw_action": [
+      0,
+      0
+    ]
+  },
+  "extra-qwen": 16,
+  "qwen": {
+    "passed": [
+      57,
+      60
+    ],
+    "failed": [
+      "M05",
+      "X02",
+      "X04"
+    ],
+    "raw_action": [
+      39,
+      63
+    ]
+  },
+  "extra-chrome": 14,
+  "history_hits": [
+    2,
+    4,
+    3,
+    4
+  ]
+}

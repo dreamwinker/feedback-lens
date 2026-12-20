@@ -1,0 +1,24 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+____________________________ test_contract[False] _____________________________
+tests\test_a6_r1.py:137: in test_contract
+    assert all(x["ok"] for x in rows), [x["q"] for x in rows if not x["ok"]]
+E   AssertionError: ['只看满分评价', '只看未打星的评价', '只看去除差评的评价', '只看正文包含差评的评价', '只看1星比2星多多少', '只看评分为 4 或 5 的评论', ...]
+E   assert False
+E    +  where False = all(<generator object test_contract.<locals>.<genexpr> at 0x000002ACA7B3FE00>)
+_____________________________ test_contract[True] _____________________________
+tests\test_a6_r1.py:137: in test_contract
+    assert all(x["ok"] for x in rows), [x["q"] for x in rows if not x["ok"]]
+E   AssertionError: ['只看满分评价', '只看未打星的评价', '只看去除差评的评价', '只看正文包含差评的评价', '只看1星比2星多多少', '只看评分为 4 或 5 的评论', ...]
+E   assert False
+E    +  where False = all(<generator object test_contract.<locals>.<genexpr> at 0x000002ACA7A40EE0>)
+______________________________ test_legacy_chain ______________________________
+tests\test_a6_r1.py:163: in test_legacy_chain
+    assert all(codes == [400, 400] and a == b for codes, a, b in checks)
+E   assert False
+E    +  where False = all(<generator object test_legacy_chain.<locals>.<genexpr> at 0x000002ACA7B67140>)
+=========================== short test summary info ===========================
+FAILED tests/test_a6_r1.py::test_contract[False] - AssertionError: ['只看满分...
+FAILED tests/test_a6_r1.py::test_contract[True] - AssertionError: ['只看满分...
+FAILED tests/test_a6_r1.py::test_legacy_chain - assert False
+3 failed in 49.08s

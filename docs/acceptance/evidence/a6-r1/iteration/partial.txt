@@ -1,0 +1,10 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____________________________ test_partial_filters _____________________________
+tests\test_a6_r1.py:205: in test_partial_filters
+    assert all(x["ok"] for x in results)
+E   assert False
+E    +  where False = all(<generator object test_partial_filters.<locals>.<genexpr> at 0x0000027695459F20>)
+=========================== short test summary info ===========================
+FAILED tests/test_a6_r1.py::test_partial_filters - assert False
+1 failed, 3 deselected in 6.67s

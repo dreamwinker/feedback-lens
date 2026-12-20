@@ -5,8 +5,8 @@ from fastapi.encoders import jsonable_encoder
 from pydantic import BaseModel, ConfigDict, Field, PositiveInt
 from sqlalchemy import insert, select
 
-from feedback_lens.agent.plan import QueryPlan
-from feedback_lens.agent.runner import get_run
+from feedback_lens.agent.plan import QueryPlan, check_platform_exclusion, parse_request
+from feedback_lens.agent.runner import check_lineage, get_run
 from feedback_lens.analytics.compare import Scope, evidence, label_for
 from feedback_lens.ingest.parse import digest, redact, require_no_contact
 from feedback_lens.storage.schema import search_results
@@ -64,8 +64,20 @@ def remember(conn, scope, result, version, issue, *, mode, query="", run_id=None
 
 def from_run(conn, rid):
     turn = get_run(conn, rid)
+    channel = (turn.get("plan") or {}).get("filters", {}).get("channel", "")
+    check_platform_exclusion(turn["question"])
+    intent = parse_request(turn["question"], [channel])
+    if (
+        not intent.low_action
+        or intent.low_action != turn.get("action")
+        or turn.get("kind", "low.v1") != "low.v1"
+        or (turn.get("plan") or {}).get("metric") != "low_rating_rate"
+    ):
+        raise ValueError("只有已完成的低分计划可生成报告")
     if turn["status"] not in ("completed", "insufficient_data"):
         raise ValueError("请先完成统计查询")
+    if intent.route in ("scope", "cause"):
+        check_lineage(conn, turn["parent_id"], turn["session_id"])
     ref = turn.get("reference")
     if turn.get("action") == "cause" and not ref:
         raise ValueError("追问来源缺失")
@@ -74,7 +86,8 @@ def from_run(conn, rid):
             raise ValueError("引用轮不匹配")
         original = get_run(conn, ref["run_id"])
         if (
-            original["status"] != "completed"
+            parse_request(original["question"]).route != "evidence"
+            or original["status"] != "completed"
             or original["session_id"] != turn["session_id"]
             or original["scope"] != turn["scope"]
             or original["plan"] != turn["plan"]

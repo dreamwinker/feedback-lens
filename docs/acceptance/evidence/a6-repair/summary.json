@@ -1,0 +1,99 @@
+{
+  "sqlite-rules": {
+    "queries": 22,
+    "additional_clarifications": 11,
+    "report_rejections": 66,
+    "model_requests": 0,
+    "clarifications": 10
+  },
+  "sqlite-local": {
+    "queries": 22,
+    "additional_clarifications": 11,
+    "report_rejections": 66,
+    "model_requests": 0,
+    "clarifications": 10
+  },
+  "postgresql-rules": {
+    "queries": 22,
+    "additional_clarifications": 11,
+    "report_rejections": 66,
+    "model_requests": 0,
+    "clarifications": 10
+  },
+  "postgresql-local": {
+    "queries": 22,
+    "additional_clarifications": 11,
+    "report_rejections": 66,
+    "model_requests": 0,
+    "clarifications": 10
+  },
+  "extra-rules": 16,
+  "rules": {
+    "passed": [
+      58,
+      60
+    ],
+    "failed": [
+      "M05",
+      "X04"
+    ],
+    "raw_action": [
+      0,
+      0
+    ],
+    "sample": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "coverage": 0.75,
+      "undecided": 6
+    }
+  },
+  "extra-qwen": 16,
+  "qwen": {
+    "passed": [
+      57,
+      60
+    ],
+    "failed": [
+      "M05",
+      "X02",
+      "X04"
+    ],
+    "raw_action": [
+      39,
+      63
+    ],
+    "sample": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 14,
+      "precision": 0.0,
+      "recall": 0.0,
+      "coverage": 0.4583,
+      "undecided": 13
+    }
+  },
+  "extra-chrome": 14,
+  "open_rules": 26,
+  "open_local": {
+    "hits": 7,
+    "status": {
+      "done": 29,
+      "failed": 7
+    }
+  },
+  "merged": [
+    2,
+    4,
+    3,
+    4
+  ],
+  "pages": 108,
+  "unchanged": {
+    "injection_cases": 54,
+    "audit_unique": 3000
+  }
+}

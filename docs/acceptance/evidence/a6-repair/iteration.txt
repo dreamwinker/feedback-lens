@@ -1,0 +1,12 @@
+.s...........................F.....................                      [100%]
+================================== FAILURES ===================================
+______________________________ test_scope_guards ______________________________
+tests\test_a5_repair.py:42: in test_scope_guards
+    assert r["status"] == "needs_input" and hint in r["answer"]
+E   AssertionError: assert ('needs_input' == 'needs_input'
+E     
+E       needs_input and '1–5' in '请分开查询有评分与无评分评论。')
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_a6_repair.py:23: 需设置 A6_LOCAL 并启动本机模型
+FAILED tests/test_a5_repair.py::test_scope_guards - AssertionError: assert ('...
+1 failed, 49 passed, 1 skipped in 33.01s

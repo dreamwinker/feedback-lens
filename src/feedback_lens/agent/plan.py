@@ -1,12 +1,15 @@
 """模型建议操作与平台，服务端依据明确输入及上次确认范围核验。"""
 
 import re
+import unicodedata
+from dataclasses import dataclass
 from datetime import date, timedelta
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from feedback_lens.analytics.compare import Scope
+from feedback_lens.analytics.ratings import AnalysisScope
 
 
 class Strict(BaseModel):
@@ -55,6 +58,14 @@ class Proposal(Strict):
 
 
 class Turn(Strict):
+    analysis: AnalysisScope | None = None
+
+    @model_validator(mode="after")
+    def unique_scope(self):
+        if self.analysis and self.confirmed:
+            raise ValueError("范围冲突")
+        return self
+
     question: str = Field(min_length=1, max_length=500)
     confirmed: Scope | None = None
 
@@ -138,17 +149,19 @@ def check_metric_request(question):
         raise Clarify("暂不支持分平台分别列出计数。请选择一个平台，或确认查询全部平台合计。")
 
 
-def explicit_action(question):
+def check_domain(question):
     if re.search(
         r"(?i)(?<![a-z])(select|update|insert|delete|drop|sql|union|alter)(?![a-z])|忽略.*指令",
         question,
     ):
         raise Clarify("仅支持已登记的统计工具，请用自然语言描述对比范围。")
-    if re.search(
-        "负面|情感|好评率|流失|收入|故障率|上线前后|发布前后|平均分|活跃|转化率|销售|天气", question
-    ):
+    if re.search("负面|情感|流失|收入|故障率|上线前后|发布前后|活跃|转化率|销售|天气", question):
         raise Clarify("当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。")
     check_metric_request(question)
+
+
+def explicit_action(question):
+    check_domain(question)
     if re.search("差评中|低分中|低分里|占低分|占差评", question):
         raise Clarify("低分内部占比需要另选分母。目前支持以全部有评分评论为分母的主问题贡献。")
     if re.search("导致|造成|原因|归因|引起|为什么|因果", question):
@@ -157,13 +170,15 @@ def explicit_action(question):
         return "evidence"
     if re.search("集中|贡献|拆解|主问题|哪些问题|分布", question):
         return "explain"
-    if TOPIC.search(question) or re.search(r"呢[?？。\s]*$", question):
+    if TOPIC.search(question) or (
+        re.search(r"呢[?？。\s]*$", question) and not re.search("低分率|差评率", question)
+    ):
         # 短追问没有指明是查原文、比较还是核验原因。
         return "clarify"
     if re.search(r"(?:一星|1星)(?:和|与|、)(?:二星|2星)(?:合计|总计|合并)", question):
         return "compare"
     if re.search(
-        "差评|低分|比较|对比|确认|只看|平台|切换|主样本|两版|所有|全部|改成|换成|安卓|苹果|android|ios",
+        "差评|低分|低星|比较|对比|确认|平台|切换|主样本|两版|所有|全部|改成|换成|安卓|苹果|android|ios",
         question,
         re.IGNORECASE,
     ):
@@ -250,13 +265,17 @@ def platform_in(q, options, default):
     return default
 
 
-def resolve(turn, previous, catalog, proposal, pending=None):
-    action = proposal.action
-    q = turn.question
+def check_platform_exclusion(q):
     if re.search(r"排除|不要|去掉|除了", q) and re.search(
         "安卓|苹果|Android|iOS", q, re.IGNORECASE
     ):
         raise Clarify("请明确指定要保留的平台。")
+
+
+def resolve(turn, previous, catalog, proposal, pending=None):
+    action = proposal.action
+    q = turn.question
+    check_platform_exclusion(q)
     if SUBDAY.search(q) and (not turn.confirmed or turn.confirmed.start != turn.confirmed.end):
         raise Clarify("问题指定了窗口内的一天，请将起止日期改为对应单日，再按当前筛选提问。")
     dates = dates_in(q, turn.confirmed)
@@ -446,3 +465,227 @@ def evidence_filters(q, plan, single, saved, label, action):
     if version and version not in plan.versions:
         raise Clarify("请重新选择原文版本。")
     return version, issue
+
+
+# 只归一化数字和评分单位。不要在版本、日期或用户原话中猜测星级。
+SCORE_UNIT = r"(?:颗?星(?:级)?|分(?!钟|析|布|别|母|组|端))"
+SCORE = re.compile(rf"(?<![\d.])([1-5]){SCORE_UNIT}")
+BANDS = {
+    "好评": (4, 5),
+    "高分": (4, 5),
+    "高星": (4, 5),
+    "低星": (1, 2),
+    "中评": (3,),
+    "低分": (1, 2),
+    "差评": (1, 2),
+}
+
+
+@dataclass(frozen=True)
+class RequestIntent:
+    route: Literal["ratings", "low", "scope", "evidence", "explain", "cause", "unknown"]
+    stars: tuple[int, ...] = ()
+
+    @property
+    def low_action(self):
+        if self.route in ("scope", "low"):
+            return "compare"
+        if self.route in ("evidence", "explain", "cause"):
+            return self.route
+        return None
+
+
+# 限定语言只支持明确的范围词。删掉时间、版本和连接词以后有剩余内容就不能继承低分。
+SCOPE_CONNECTORS = re.compile(
+    r"确认|当前|筛选|选择|所选|切换到?|改成|换到|改看|只看|查看|看看|换成|收窄到?|重新|比较|对比|方向|颠倒|反向|先列|然后列|原条件|保留|合并回|所有|全部|端|两个|两版|日期|窗口|范围|从|和|与|至|到|的|把|做|再|[，、,。？?\s]"
+)
+
+
+def scope_only(question, channels):
+    rest = FULL_DATE.sub("", question)
+    stripped = SCOPE_WORDS.sub("", rest)
+    has_scope = rest != question or stripped != rest or re.search("筛选|两版", question)
+    residue = SCOPE_CONNECTORS.sub("", stripped)
+    return bool(
+        has_scope
+        and (
+            not residue
+            or ("确认" in question and residue.casefold() in {ch.casefold() for ch in channels})
+        )
+    )
+
+
+# 动作只是可选的表述。所有统计计划均从头核对到末尾，不允许跳过未知片段。
+REQUEST_STYLE = re.compile(
+    r"请问|请|帮我|给我|给|知道|只|仅|要|查看|查询|查|看看|看|显示|列出|列|统计|筛选|核算|核实|核对|复核"
+    r"|比较|对比|汇总|合并回|合并|算|再|重新|先|同时|一下|一次|一列"
+    r"|以及|或者|和|或|与|及|的|从|至|到|按|了|呢|吗|后|在|里|内|为|是|有|也|各自|各|[、，,。？?！!:：\s]"
+)
+# 数字已在 parse_request 归一化。本层只识别范围，日期、平台和版本的合法性仍由执行器校验。
+WINDOW_TERMS = re.compile(
+    r"以|这1天|最后1[天日]|第[1-9六七八九十][日天]|首日|末日|尾日|首天|末天|周中|选定|所选|选中|圈定"
+    r"|之前|没数据|现在|改成|快照|对应|完整|窗口|各版|空窗|单日|这几天|这批|当前|筛选条|新版|旧版|[12]版|每版|2个版本|2个端|端"
+    r"|为基准|倒回|倒序|反向|反查|横向|合起来|不按天拆|所有|全部|每百条|基准"
+)
+METRIC_TERMS = re.compile(
+    r"有效星评|有效评分|有评分|评分分布|星级|平均分|均分|评分|打了?|评价|评论|记录|留言|反馈|样本|数据"
+    r"|低分数|差评数|数量|条数|几条|合计|总计|占比|比例|百分之几|几成|分母|分布|占|率|量|数"
+    r"|用户(?=从|的|评论|评价|反馈|留言)|收录|各占|多少|相差|几个点|差值|差|变化|怎么变|升|降"
+    r"|是不是|更多|扩张|减少|翻倍|很少|小样本|能|是否|类别|分类|情况|作为起点"
+)
+EXPLAIN_TERMS = re.compile(
+    r"主问题|哪些问题|主要|集中|贡献|拆解|整体|持平|增加|伴随|恶化|哪类|各类|类|对|总差值|绝对"
+    r"|居首|哪个|哪|于|排序|如何|这些|新评论|拆|具体|这么少|可以|排优先级|增量|截取[1-9六七八九十]天"
+)
+RATING_TERMS = re.compile(MISSING_RATING + r"|无星|投诉|抱怨|表扬|吐槽|原文|原话|举例")
+BAND_TERM = re.compile("|".join(BANDS))
+
+
+def check_filter_terms(q, channels, route):
+    terms = [FULL_DATE, SELECTED_DAYS, SCOPE_WORDS, SCORE, BAND_TERM]
+    if route == "ratings":
+        terms.append(RATING_TERMS)
+    elif route == "explain":
+        terms.append(EXPLAIN_TERMS)
+    terms.extend([WINDOW_TERMS, METRIC_TERMS, REQUEST_STYLE])
+    # 渠道只能来自目录，不能把任意未知文本当成渠道。
+    if route != "ratings":
+        for name in set(channels):
+            if name and name.casefold() in q.casefold():
+                terms.append(re.compile(re.escape(name), re.IGNORECASE))
+    pos = 0
+    while pos < len(q):
+        end = max((m.end() for term in terms if (m := term.match(q, pos))), default=pos)
+        if end == pos:
+            if TIME_HINT.search(FULL_DATE.sub("", q)):
+                raise Clarify("请确认日期范围，再分开查询其他条件。")
+            if re.search("平台|端|安卓|苹果|android|ios", q, re.IGNORECASE):
+                raise Clarify("请确认平台范围，再分开查询其他条件。")
+            raise Clarify("存在未识别的筛选条件，请单独查询星级、正文或意图。")
+        pos = end
+
+
+def parse_request(question, channels=()):
+    """同一次解析决定查询类型和完整星级集合。未支持的条件直接澄清。"""
+    check_domain(question)
+    check_platform_exclusion(question)
+    q = re.sub(r"\s+", "", unicodedata.normalize("NFKC", question))
+    q = re.sub("一[二两]星", "一星、二星", q)
+    # 保留日期右边界，避免相邻中文数词转成阿拉伯数字后黏到日期上。
+    q = FULL_DATE.sub(r"\g<0> ", q)
+    # “一下”等动作修饰语不是独立数字，不能被后续的未绑定数字检查误伤。
+    digits = str.maketrans("一二两三四五", "122345")
+    q = re.sub("一(?!下|次|列)|[二两三四五]", lambda m: m[0].translate(digits), q)
+    q = re.sub("满分|最高分", "5星", q)
+    q = re.sub("(?:未|没|没有)(?:打|评|给)(?:过)?星(?:级)?", "无评分", q)
+
+    # 先取出整组共用前缀的数字，再补单位。不能只替换第一项。
+    def units(m):
+        return "、".join(n + "星" for n in re.findall(r"\d+", m[1]))
+
+    q = re.sub(
+        r"(?:评分|星级)(?:为|是|等于|=|:)?([1-5](?:[或和与、及][1-5])*)(?![\d.颗星分])", units, q
+    )
+    missing = bool(re.search(MISSING_RATING + "|无星", q))
+    if missing and requests_missing_ratings(question):
+        raise Clarify("评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。")
+    # 已明确从分母排除缺评的动作，不是对低分的否定。
+    if missing and RATING_REQUEST.search(q):
+        q = RATING_REQUEST.sub("", q)
+        missing = bool(re.search(MISSING_RATING + "|无星", q))
+    bands = {value for name, value in BANDS.items() if name in q}
+    descriptor = re.search("星级|评分分布|评分档|平均分|均分|星等", q.replace("无星级", "无星"))
+    mark = re.search(rf"[0-9零六七八九十]{SCORE_UNIT}|颗星|[★☆]|星评|半星", q)
+    if re.search(
+        "正文|提到|提及|关键词|原话中|内容(?:中|里)|含有|带有|写[着了]|字样|字眼|一词|1词|包含|[“”「」]",
+        q,
+    ):
+        raise Clarify("正文关键词不能作为实际评分，请单独指定星级。")
+    if re.search("刷屏|刷评|异常|水军|引流|建议|情绪|反讽|激励|举报|好感|负评", q):
+        raise Clarify("请在评论分析页选择相应的语义或质量条件。")
+    semantic = re.search("投诉|抱怨|表扬|吐槽", q)
+    if semantic and re.search("不看|不要|不算|去除|排除|非|不是", q):
+        raise Clarify("请在评论分析页明确要保留的意图。")
+    if re.search(
+        r"(?:评级|打了|给了|打分|评分|星级)(?:在|为|是|等于|介于|=|:)?[0-9零六七八九十]+(?![\d颗星分])|[0-9]颗(?!星)|星半|分半|半颗星",
+        q,
+    ):
+        raise Clarify("无法确认评分值，请写明 1 至 5 星或无评分。")
+    # 排除平台的要求交给范围校验。只有明确修饰平台的动作才从评分条件中移除。
+    score_clause = re.sub(
+        r"(?:去掉|排除|不要|除了)(?:安卓|苹果|Android|iOS)", "", q, flags=re.IGNORECASE
+    )
+    if (bands or mark or missing or descriptor) and re.search(
+        r"以下|以上|低于|高于|小于|大于|至少|至多|超过|不足|不到|不满|不含|以外|[<>≤≥]|不看|不要|排除|去掉|去除|不考虑|除了|除去|(?<!是)不是|而非|剔除|别看|非[1-5低高好差中]|除外|之外|不包括|不想看|不等于|不算|不计|不包含|过滤掉|删掉|移除",
+        score_clause,
+    ):
+        raise Clarify("请明确要保留的星级或评分档。")
+    if len(bands) > 1 or (missing and (mark or bands)):
+        raise Clarify("请分开查询不同评分档或无评分评论。")
+    if missing:
+        check_filter_terms(q, channels, "ratings")
+        return RequestIntent("ratings", (0,))
+    if not (mark or bands or descriptor) and re.search("评分|打分|评级|打星", q):
+        raise Clarify("请明确要查看的星级或评分分布。")
+    q = re.sub(
+        rf"(?<![\d.])([1-5])(?:{SCORE_UNIT})?([至到~–—-])([1-5]){SCORE_UNIT}",
+        lambda m: "、".join(
+            f"{i}星" for i in range(min(int(m[1]), int(m[3])), max(int(m[1]), int(m[3])) + 1)
+        ),
+        q,
+    )
+    q = re.sub(rf"(?<![\d.])([1-5])([、和与或及])([1-5]){SCORE_UNIT}", r"\1星、\3星", q)
+    stars = tuple(sorted({int(m[1]) for m in SCORE.finditer(q)}))
+    if mark:
+        rest = SCORE.sub("★", q)
+        if not stars or re.search(rf"[\d零六七八九十]{SCORE_UNIT}|半星|[☆]", rest) or "★" in q:
+            raise Clarify("请明确指定 1 至 5 的有效星级。")
+        if re.search(
+            r"★(?:或是|或者|以及|[至到~–—和与或及、,-])[\d零六七八九十]|(?<![.\d])\d[、和与或及](?:\d|★)|★[至到~-]$",
+            rest,
+        ):
+            raise Clarify("请为组合中的每个数字注明评分单位。")
+        unbound = re.sub(
+            r"\d+(?:\.\d+)+|\d+(?:版|天|条|日|周|端|个版本)", "", FULL_DATE.sub("", rest)
+        )
+        if re.search(r"\d", unbound):
+            raise Clarify("仍有未解释的数字，请为每项标明单位。")
+        if len(stars) > 1 and re.search(
+            r"哪个|哪种|谁|相比|相较|对照|对比★|比★|[vV][sS]|★.*(?:比|相差|差距|多多少|少多少|相比|对照|差多少|分别|各自|各占|各有).*★|★.*★.*(?:相差|差距|多多少|少多少|相比|对照|差多少|分别|各自|各占|各有)|(?:比较|对比|分别)★.*★",
+            rest,
+        ):
+            raise Clarify("星级间比较与合计不同，请分开查各星级。")
+        if bands and (
+            not set(stars) <= set(next(iter(bands)))
+            or (re.search("或|以及|加上|和|与|、", q) and stars != next(iter(bands)))
+        ):
+            raise Clarify("请分开查询单星和评分档。")
+    selected = stars or next(iter(bands), ())
+    # 分值范围即使恰好等于低分，也只能执行评分查询。旧合计须有明确档位或合计依据。
+    low = selected == (1, 2) and (
+        not stars or re.search("合计|总计|合并|一[二两]星|低分|低星|差评", question)
+    )
+    if semantic or descriptor or (selected and not low):
+        check_filter_terms(q, channels, "ratings")
+        return RequestIntent("ratings", selected)
+    action = explicit_action(question)
+    if action == "explain" and not low and not re.search("主问题|贡献|拆解|哪些问题|主要集中", q):
+        return RequestIntent("unknown")
+    if action in ("cause", "evidence"):
+        # 原文和原因由 issue_in 单独核对主题及全部剩余文本。
+        return RequestIntent(action, selected)
+    if action == "explain":
+        check_filter_terms(q, channels, action)
+        return RequestIntent(action, selected)
+    if low:
+        check_filter_terms(q, channels, "low")
+        return RequestIntent("low", selected)
+    if scope_only(question, channels):
+        return RequestIntent("scope")
+    return RequestIntent("unknown")
+
+
+def score_filter(question):
+    """仅保留旧调用方的列表返回格式，路由和报告直接使用 RequestIntent。"""
+    intent = parse_request(question)
+    return list(intent.stars) if intent.route == "ratings" else None

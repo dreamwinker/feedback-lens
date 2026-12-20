@@ -1,0 +1,89 @@
+ Volume lens-test-297485393afb4492ab236b9749344cd0_lens_pg Creating 
+ Network lens-test-297485393afb4492ab236b9749344cd0_default Creating 
+ Volume lens-test-297485393afb4492ab236b9749344cd0_lens_pg Created 
+ Network lens-test-297485393afb4492ab236b9749344cd0_default Created 
+ Container lens-test-297485393afb4492ab236b9749344cd0-db-1 Creating 
+ Container lens-test-297485393afb4492ab236b9749344cd0-db-1 Created 
+ Container lens-test-297485393afb4492ab236b9749344cd0-db-1 Starting 
+ Container lens-test-297485393afb4492ab236b9749344cd0-db-1 Started 
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - accepting connections
+postgres (PostgreSQL) 16.4
+No new upgrade operations detected.
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 243 items
+
+tests/test_a3_data.py::test_manifest_and_qrels PASSED
+tests/test_a3_data.py::test_split_guard[a-\u4e0d\u540c\u53e5\u5b50] PASSED
+tests/test_a3_data.py::test_split_guard[b-\u624b\u673a\u5b66\u4e60\u8fdb\u5ea6\u6ca1\u4e86\uff01] PASSED
+tests/test_a3_data.py::test_split_guard[b-\u624b\u673a\u5b66\u4e60\u8fdb\u5ea6\u6ca1\u5566] PASSED
+tests/test_a3_discovery.py::test_unclassified_only_and_singletons PASSED
+tests/test_a3_discovery.py::test_no_forced_group PASSED
+tests/test_a3_review.py::test_review_snapshots_and_split_merge PASSED
+tests/test_a3_review.py::test_rejection_is_final PASSED
+tests/test_a3_review.py::test_search_scoped_then_ranked PASSED
+tests/test_a3_review.py::test_partial_publish_copies_other_platform PASSED
+tests/test_a3_review.py::test_a2_never_silently_drops_requested_label PASSED
+tests/test_a3_score.py::test_scoring_denominators PASSED
+tests/test_a3_score.py::test_unfilled_annotations_cannot_be_scored PASSED
+tests/test_a3_score.py::test_frozen_ids_and_questions PASSED
+tests/test_a3_search.py::test_rank_never_fills_missing_slots PASSED
+tests/test_a3_search.py::test_real_encoder PASSED
+tests/test_a3_text.py::test_baselines PASSED
+tests/test_a3_text.py::test_weighting PASSED
+tests/test_a4_reports.py::test_numbers PASSED
+tests/test_a4_reports.py::test_run_and_reference PASSED
+tests/test_a4_reports.py::test_multi_and_empty PASSED
+tests/test_a4_reports.py::test_missing_and_invalid_inputs PASSED
+tests/test_a4_reports.py::test_page_and_replacement PASSED
+tests/test_a4_reports.py::test_published_scope PASSED
+tests/test_a4_reports.py::test_one_empty_denominator_and_redaction PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[denominator] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[contribution] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[source] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[text] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[offset] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[version] PASSED
+tests/test_a4_reports.py::test_tamper_during_generation[issue] PASSED
+tests/test_a4_reports.py::test_rollback PASSED
+tests/test_a4_reports.py::test_safe_markdown PASSED
+tests/test_a4_reports.py::test_read_integrity PASSED
+tests/test_a4_reports.py::test_actual_revision_guard PASSED
+tests/test_a4_reports.py::test_same_day_same_platform_wrong_topic_or_version PASSED
+tests/test_a4_tickets.py::test_contact[\u6838\u5bf9 demo@example.org] PASSED
+tests/test_a4_tickets.py::test_contact[\u6838\u5bf9 13800000000] PASSED
+tests/test_a4_tickets.py::test_edit PASSED
+tests/test_a4_tickets.py::test_local_decision PASSED
+tests/test_a4_tickets.py::test_approval_rollback PASSED
+tests/test_a4_tickets.py::test_race[same] same connections 10 HTTP [200, 200, 200, 200, 200, 200, 200, 200, 200, 200] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '675649cae36b489fa1f24da7ee7fddad', 'version': 1, 'decision': 'approved', 'ticket_id': '214bf89824a541e4beee7c4744124f50', 'decided_utc': '2026-12-19T19:40:51.847061Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[different] different connections 10 HTTP [409, 200, 409, 409, 409, 409, 409, 409, 409, 409] decisions/tickets (1, 1) receipts [{'operation_key': 'key1', 'draft_id': '12f528f3fa7a4e32b112ba7179a8b336', 'version': 1, 'decision': 'approved', 'ticket_id': 'daac8783cfc4468e8d69ba2687337324', 'decided_utc': '2026-12-19T19:40:54.666948Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[mixed] mixed connections 3 HTTP [200, 409, 409] decisions/tickets (2, 2) receipts [{'operation_key': 'key0', 'draft_id': '9e7bd8102ce943f19a23257b60d8ea88', 'version': 1, 'decision': 'approved', 'ticket_id': '1918d5a9e38741d98a53ee0daf993008', 'decided_utc': '2026-12-19T19:40:58.198820Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[cross] cross connections 2 HTTP [409, 200] decisions/tickets (1, 1) receipts [{'operation_key': 'same', 'draft_id': '58acb037ba51430189fa34c967ec8fca', 'version': 1, 'decision': 'approved', 'ticket_id': '51867b87d5f44c2c952295bb8aace20e', 'decided_utc': '2026-12-19T19:41:01.060868Z'}]
+PASSED
+tests/test_a4_tickets.py::test_race[edit] edit connections 2 HTTP [200, 409] decisions/tickets (0, 0) receipts []
+PASSED
+tests/test_a4_tickets.py::test_race[edit-approve] edit-approve connections 2 HTTP [200, 409] decisions/tickets (0, 0) receipts []
+PASSED
+tests/test_a4_tickets.py::test_other_app_and_unrelated PASSED
+tests/test_a4_tickets.py::test_lab_and_statistics_only PASSED
+tests/test_a4_tickets.py::test_default_matrix Default matrix {'播放卡顿': {'播放卡顿': None}, '未分类': {'未分类': None}, '课程退款': {'课程退款': None}, '登录': {'登录': None}, '离线下载': {'离线下载': None}, '通知': {'通知': None}}
+PASSED
+tests/test_a4_tickets.py::test_business_text Edited cross-topic 0.5662
+PASSED
+tests/test_a4_tickets.py::test_manual_link_independent PASSED
+tests/test_a4_tickets.py::test_tail_matrix[-\u3002] Tail ('', '。') {'播放卡顿': {'播放卡顿': None}, '未分类': {'未分类': None}, '课程退款': {'课程退款': None}, '登录': {'登录': None}, '离线下载': {'离线下载': None}, '通知': {'通知': None}}
+PASSED
+tests/test_a4_tickets.py::test_tail_matrix[-] Tail ('', '') {'播放卡顿': {'播放卡顿': None}, '未分类': {'未分类': None}, '课程退款': {'课程退款': None}, '登录': {'登录': None}, '离线下载': {'离线下载': None}, '通知': {'通知': None}}
+PASSED

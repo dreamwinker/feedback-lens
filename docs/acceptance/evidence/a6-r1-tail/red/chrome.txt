@@ -1,0 +1,10 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________________________________ test_chrome _________________________________
+tests\tail_chrome.py:76: in test_chrome
+    assert len(rows)==6 and all(x["ok"] for x in rows)
+E   AssertionError: assert (4 == 6)
+E    +  where 4 = len([{'q': '只看差评和热门反馈', 'answer': '存在未识别的筛选条件，请单独查询星级、正文或意图。', 'button': False, 'calls': 0, ...}, {'q': '查看差评和热门反馈', 'answ...32, 149, 128, 149]，缺评 0，均分 3.62，星级 [1, 2]（0 表示无评分）74/500 14.8%', 'detail': '修订明细 · 74 条 · 第 1 页', 'stars': '1,2', ...}])
+=========================== short test summary info ===========================
+FAILED tests/tail_chrome.py::test_chrome - AssertionError: assert (4 == 6)
+1 failed in 8.32s

@@ -17,6 +17,13 @@ def main():
     try:
         while True:
             job = claim(db)
+            if not job:
+                from .semantics import step
+
+                if step(db):
+                    if args.once:
+                        return
+                    continue
             if job:
                 try:
                     completed = execute(db, *job)

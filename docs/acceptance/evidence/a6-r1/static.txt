@@ -1,0 +1,7 @@
+PowerShell 5.1.19041.6456 guide blocks parsed 5
+All checks passed!
+No broken requirements found.
+git diff --check exit 0
+codex/feedback-lens-a6
+dc4b98bdda2f0797405c3379928f23f958e01e31
+041474553FCABFC2A2D67903F9D2C2E50BD92528E670DA4F33B5D0CE6E59FD55

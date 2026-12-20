@@ -1,0 +1,5373 @@
+[
+ [
+  "只看好评",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      4,
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      4,
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "6e231ee1ada608301d6e0e2901bc1d6ab0ef6f24dc5b06180a2aba8f8e21633a",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 120,
+      "share": 60.0
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 157,
+      "share": 52.33
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": -7.67,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 277,
+    "page": 1,
+    "rows": [
+     {
+      "id": 323,
+      "batch_id": 1,
+      "external_id": "e0809ac6db75d473f37f",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 120,
+      "batch_id": 1,
+      "external_id": "c93725b69ba218341d25",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:44:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 93,
+      "batch_id": 1,
+      "external_id": "3c9f12c8f8f3136bdf25",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:20:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 38,
+      "batch_id": 1,
+      "external_id": "a322896d9d0fc0165180",
+      "version": "3.1",
+      "posted_at": "2026-11-08T22:29:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 204,
+      "batch_id": 1,
+      "external_id": "681e68ecaf6f37fb5bf2",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:36:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 162,
+      "batch_id": 1,
+      "external_id": "009c429d43519a49fc8a",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 164,
+      "batch_id": 1,
+      "external_id": "970695c879ca6ed8be6e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:27:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 451,
+      "batch_id": 1,
+      "external_id": "22034ed3475e82bbe01e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:57:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 174,
+      "batch_id": 1,
+      "external_id": "fec2e6e03c85788ce636",
+      "version": "3.2",
+      "posted_at": "2026-11-08T19:28:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 73,
+      "batch_id": 1,
+      "external_id": "d946a66758c9b29442ae",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:03:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 302,
+      "batch_id": 1,
+      "external_id": "bd6e124ccfb548b60027",
+      "version": "3.1",
+      "posted_at": "2026-11-08T18:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 160,
+      "batch_id": 1,
+      "external_id": "e906158817e04f89e895",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:58:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 116,
+      "batch_id": 1,
+      "external_id": "0eae6105f68828b480ad",
+      "version": "3.1",
+      "posted_at": "2026-11-08T17:51:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 12,
+      "batch_id": 1,
+      "external_id": "edff9afad75a7f58b475",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:06:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 473,
+      "batch_id": 1,
+      "external_id": "b785adc25116e1cb893a",
+      "version": "3.2",
+      "posted_at": "2026-11-08T16:35:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 436,
+      "batch_id": 1,
+      "external_id": "38af74c5d1711de161c8",
+      "version": "3.2",
+      "posted_at": "2026-11-08T15:45:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 316,
+      "batch_id": 1,
+      "external_id": "a2e55ddf2060b7fef653",
+      "version": "3.2",
+      "posted_at": "2026-11-08T14:48:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 51,
+      "batch_id": 1,
+      "external_id": "98fc7a70992d41228eec",
+      "version": "3.1",
+      "posted_at": "2026-11-08T14:20:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 203,
+      "batch_id": 1,
+      "external_id": "8a8978d384d225b5f964",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 289,
+      "batch_id": 1,
+      "external_id": "7d663b118edfbc93a3bb",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:56:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?, ?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?, ?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "1465b4025d53489bab66f70670baa82b",
+   "session_id": "5904e74094ad48ad93e9ca9ec3fca408",
+   "parent_id": null,
+   "question": "只看好评",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 35,
+     "summary": {
+      "hash": "6e231ee1ada608301d6e0e2901bc1d6ab0ef6f24dc5b06180a2aba8f8e21633a",
+      "count": 277
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "比较两版的好评数",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      4,
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      4,
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "6e231ee1ada608301d6e0e2901bc1d6ab0ef6f24dc5b06180a2aba8f8e21633a",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 120,
+      "share": 60.0
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 157,
+      "share": 52.33
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": -7.67,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 277,
+    "page": 1,
+    "rows": [
+     {
+      "id": 323,
+      "batch_id": 1,
+      "external_id": "e0809ac6db75d473f37f",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 120,
+      "batch_id": 1,
+      "external_id": "c93725b69ba218341d25",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:44:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 93,
+      "batch_id": 1,
+      "external_id": "3c9f12c8f8f3136bdf25",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:20:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 38,
+      "batch_id": 1,
+      "external_id": "a322896d9d0fc0165180",
+      "version": "3.1",
+      "posted_at": "2026-11-08T22:29:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 204,
+      "batch_id": 1,
+      "external_id": "681e68ecaf6f37fb5bf2",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:36:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 162,
+      "batch_id": 1,
+      "external_id": "009c429d43519a49fc8a",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 164,
+      "batch_id": 1,
+      "external_id": "970695c879ca6ed8be6e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:27:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 451,
+      "batch_id": 1,
+      "external_id": "22034ed3475e82bbe01e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:57:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 174,
+      "batch_id": 1,
+      "external_id": "fec2e6e03c85788ce636",
+      "version": "3.2",
+      "posted_at": "2026-11-08T19:28:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 73,
+      "batch_id": 1,
+      "external_id": "d946a66758c9b29442ae",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:03:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 302,
+      "batch_id": 1,
+      "external_id": "bd6e124ccfb548b60027",
+      "version": "3.1",
+      "posted_at": "2026-11-08T18:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 160,
+      "batch_id": 1,
+      "external_id": "e906158817e04f89e895",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:58:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 116,
+      "batch_id": 1,
+      "external_id": "0eae6105f68828b480ad",
+      "version": "3.1",
+      "posted_at": "2026-11-08T17:51:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 12,
+      "batch_id": 1,
+      "external_id": "edff9afad75a7f58b475",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:06:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 473,
+      "batch_id": 1,
+      "external_id": "b785adc25116e1cb893a",
+      "version": "3.2",
+      "posted_at": "2026-11-08T16:35:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 436,
+      "batch_id": 1,
+      "external_id": "38af74c5d1711de161c8",
+      "version": "3.2",
+      "posted_at": "2026-11-08T15:45:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 316,
+      "batch_id": 1,
+      "external_id": "a2e55ddf2060b7fef653",
+      "version": "3.2",
+      "posted_at": "2026-11-08T14:48:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 51,
+      "batch_id": 1,
+      "external_id": "98fc7a70992d41228eec",
+      "version": "3.1",
+      "posted_at": "2026-11-08T14:20:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 203,
+      "batch_id": 1,
+      "external_id": "8a8978d384d225b5f964",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 289,
+      "batch_id": 1,
+      "external_id": "7d663b118edfbc93a3bb",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:56:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?, ?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?, ?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "2ad5e2f0892d4a10bafc6008eb27852e",
+   "session_id": "b711fb60e1bd4581b5aa2726903810cc",
+   "parent_id": null,
+   "question": "比较两版的好评数",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 15,
+     "summary": {
+      "hash": "6e231ee1ada608301d6e0e2901bc1d6ab0ef6f24dc5b06180a2aba8f8e21633a",
+      "count": 277
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "只看中评",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      3
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      3
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "892aff607f8f7e0ae5d4260013021ea822b06ca6bd2b133a26d1df41dc53c9a3",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 60,
+      "share": 30.0
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 89,
+      "share": 29.67
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": -0.33,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 149,
+    "page": 1,
+    "rows": [
+     {
+      "id": 357,
+      "batch_id": 1,
+      "external_id": "279204875b9e0bdb4c72",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:57:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 409,
+      "batch_id": 1,
+      "external_id": "a048c4c49cd6b75f6e78",
+      "version": "3.2",
+      "posted_at": "2026-11-08T22:40:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 337,
+      "batch_id": 1,
+      "external_id": "0484f522941e1f56c567",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:33:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 70,
+      "batch_id": 1,
+      "external_id": "8f58fc286af00415683e",
+      "version": "3.2",
+      "posted_at": "2026-11-08T13:51:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 373,
+      "batch_id": 1,
+      "external_id": "67ce9aab5f5b8eb854c5",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:38:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 17,
+      "batch_id": 1,
+      "external_id": "b93e61ca3328530684d7",
+      "version": "3.2",
+      "posted_at": "2026-11-08T12:00:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 471,
+      "batch_id": 1,
+      "external_id": "e59206bf745f12c5adbd",
+      "version": "3.1",
+      "posted_at": "2026-11-08T11:20:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 28,
+      "batch_id": 1,
+      "external_id": "37eb33bca548fba359bb",
+      "version": "3.2",
+      "posted_at": "2026-11-08T10:20:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 431,
+      "batch_id": 1,
+      "external_id": "21b660280f8798803e46",
+      "version": "3.2",
+      "posted_at": "2026-11-08T07:15:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 405,
+      "batch_id": 1,
+      "external_id": "a07c29eb0c93c752c222",
+      "version": "3.2",
+      "posted_at": "2026-11-08T07:12:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 22,
+      "batch_id": 1,
+      "external_id": "fbbfe7924cf89ab8d18f",
+      "version": "3.2",
+      "posted_at": "2026-11-08T06:31:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 386,
+      "batch_id": 1,
+      "external_id": "8dc4e110433593e86d35",
+      "version": "3.1",
+      "posted_at": "2026-11-08T05:53:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 49,
+      "batch_id": 1,
+      "external_id": "e5a72ba0044ec4db6f46",
+      "version": "3.1",
+      "posted_at": "2026-11-08T02:47:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 26,
+      "batch_id": 1,
+      "external_id": "7bafca1e6bef2dd240c6",
+      "version": "3.1",
+      "posted_at": "2026-11-08T02:03:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 480,
+      "batch_id": 1,
+      "external_id": "a6af796f737f40f26beb",
+      "version": "3.1",
+      "posted_at": "2026-11-08T00:26:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 146,
+      "batch_id": 1,
+      "external_id": "a32c00d0051af14b8eed",
+      "version": "3.2",
+      "posted_at": "2026-11-07T23:54:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 330,
+      "batch_id": 1,
+      "external_id": "dccc2ba7779e03088b48",
+      "version": "3.2",
+      "posted_at": "2026-11-07T23:30:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 414,
+      "batch_id": 1,
+      "external_id": "6351d6a33e5e26fc8da0",
+      "version": "3.2",
+      "posted_at": "2026-11-07T22:57:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 65,
+      "batch_id": 1,
+      "external_id": "01ff79e72392743b62a4",
+      "version": "3.1",
+      "posted_at": "2026-11-07T17:11:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 183,
+      "batch_id": 1,
+      "external_id": "050e26c032b9ce702aed",
+      "version": "3.2",
+      "posted_at": "2026-11-07T17:06:00",
+      "platform": "iOS",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [3]（0 表示无评分）60/200 30.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [3]（0 表示无评分）89/300 29.67%。占比变化 -0.33 个百分点",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "115ea5dc951145bb91b0b15ba6b84cc6",
+   "session_id": "41bf0c9bb02f4c94a68e11e46efb8a9e",
+   "parent_id": null,
+   "question": "只看中评",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 17,
+     "summary": {
+      "hash": "892aff607f8f7e0ae5d4260013021ea822b06ca6bd2b133a26d1df41dc53c9a3",
+      "count": 149
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "只看五星",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "55586babb798c43a460ffe339832110cc07352ca4c499ada40e240b1643feab2",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 64,
+      "share": 32.0
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 85,
+      "share": 28.33
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": -3.67,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 149,
+    "page": 1,
+    "rows": [
+     {
+      "id": 120,
+      "batch_id": 1,
+      "external_id": "c93725b69ba218341d25",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:44:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 93,
+      "batch_id": 1,
+      "external_id": "3c9f12c8f8f3136bdf25",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:20:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 38,
+      "batch_id": 1,
+      "external_id": "a322896d9d0fc0165180",
+      "version": "3.1",
+      "posted_at": "2026-11-08T22:29:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 204,
+      "batch_id": 1,
+      "external_id": "681e68ecaf6f37fb5bf2",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:36:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 164,
+      "batch_id": 1,
+      "external_id": "970695c879ca6ed8be6e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:27:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 451,
+      "batch_id": 1,
+      "external_id": "22034ed3475e82bbe01e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:57:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 174,
+      "batch_id": 1,
+      "external_id": "fec2e6e03c85788ce636",
+      "version": "3.2",
+      "posted_at": "2026-11-08T19:28:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 73,
+      "batch_id": 1,
+      "external_id": "d946a66758c9b29442ae",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:03:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 116,
+      "batch_id": 1,
+      "external_id": "0eae6105f68828b480ad",
+      "version": "3.1",
+      "posted_at": "2026-11-08T17:51:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 12,
+      "batch_id": 1,
+      "external_id": "edff9afad75a7f58b475",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:06:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 473,
+      "batch_id": 1,
+      "external_id": "b785adc25116e1cb893a",
+      "version": "3.2",
+      "posted_at": "2026-11-08T16:35:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 51,
+      "batch_id": 1,
+      "external_id": "98fc7a70992d41228eec",
+      "version": "3.1",
+      "posted_at": "2026-11-08T14:20:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 111,
+      "batch_id": 1,
+      "external_id": "176f189d24a4812c57ad",
+      "version": "3.1",
+      "posted_at": "2026-11-08T11:56:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 4,
+      "batch_id": 1,
+      "external_id": "05fa5c946448a146c7e7",
+      "version": "3.1",
+      "posted_at": "2026-11-08T10:28:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 236,
+      "batch_id": 1,
+      "external_id": "f8cbec6cea49811e0485",
+      "version": "3.1",
+      "posted_at": "2026-11-08T07:56:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 459,
+      "batch_id": 1,
+      "external_id": "9b5165c9322aa357ccfc",
+      "version": "3.2",
+      "posted_at": "2026-11-08T07:40:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 182,
+      "batch_id": 1,
+      "external_id": "a2b5963ae9ee50c5130c",
+      "version": "3.2",
+      "posted_at": "2026-11-08T07:38:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 291,
+      "batch_id": 1,
+      "external_id": "bd60335f95098a322abf",
+      "version": "3.1",
+      "posted_at": "2026-11-08T06:37:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 169,
+      "batch_id": 1,
+      "external_id": "d15182d2d3b88f62ae6a",
+      "version": "3.2",
+      "posted_at": "2026-11-08T05:56:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 235,
+      "batch_id": 1,
+      "external_id": "93a459f2ee4434e02482",
+      "version": "3.2",
+      "posted_at": "2026-11-08T05:56:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "f69c18521aba4688bbccaed43d6a590d",
+   "session_id": "582c7385bdb24f42a382ffc7874f1a4c",
+   "parent_id": null,
+   "question": "只看五星",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 17,
+     "summary": {
+      "hash": "55586babb798c43a460ffe339832110cc07352ca4c499ada40e240b1643feab2",
+      "count": 149
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "只看一星差评",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      1
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      1
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "12a20470ea1a344a2ee50ed9149e7b3e6ee2843618b00b1c43961aa9a4d2e126",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 9,
+      "share": 4.5
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 33,
+      "share": 11.0
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": 6.5,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 42,
+    "page": 1,
+    "rows": [
+     {
+      "id": 78,
+      "batch_id": 1,
+      "external_id": "3dc211c3d02649367cf8",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:18:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 374,
+      "batch_id": 1,
+      "external_id": "3f9aa01ad9d56f77ff3a",
+      "version": "3.1",
+      "posted_at": "2026-11-08T21:07:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "验证码等了很久也没来。",
+      "main_issue": "登录",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 418,
+      "batch_id": 1,
+      "external_id": "b626fc9dca502340d50f",
+      "version": "3.1",
+      "posted_at": "2026-11-08T21:04:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 474,
+      "batch_id": 1,
+      "external_id": "ba042a69ff9726659417",
+      "version": "3.1",
+      "posted_at": "2026-11-08T18:06:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "课程很好，手滑给了一星。",
+      "main_issue": "未分类",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 225,
+      "batch_id": 1,
+      "external_id": "c68b16d1a639171eb275",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:31:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 200,
+      "batch_id": 1,
+      "external_id": "97b4af56667f774c9faa",
+      "version": "3.2",
+      "posted_at": "2026-11-08T10:08:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "关了通知还有营销消息。",
+      "main_issue": "通知",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 201,
+      "batch_id": 1,
+      "external_id": "d354170688478c3c9d48",
+      "version": "3.2",
+      "posted_at": "2026-11-08T09:31:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 466,
+      "batch_id": 1,
+      "external_id": "48a45d8108b030082a58",
+      "version": "3.2",
+      "posted_at": "2026-11-08T06:19:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 455,
+      "batch_id": 1,
+      "external_id": "436fd67dac9f8c217ca8",
+      "version": "3.2",
+      "posted_at": "2026-11-08T06:02:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 446,
+      "batch_id": 1,
+      "external_id": "bd76a1fd479687925443",
+      "version": "3.2",
+      "posted_at": "2026-11-07T15:01:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 321,
+      "batch_id": 1,
+      "external_id": "fbd216ec84c95bf7213c",
+      "version": "3.2",
+      "posted_at": "2026-11-07T11:04:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "感觉不太好，说不上哪里。",
+      "main_issue": "未分类",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 348,
+      "batch_id": 1,
+      "external_id": "3c7b66044d1b0df25c14",
+      "version": "3.2",
+      "posted_at": "2026-11-07T09:36:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "画面一顿一顿的，声音还在走。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 91,
+      "batch_id": 1,
+      "external_id": "b497ca16a76cbb3a3afa",
+      "version": "3.2",
+      "posted_at": "2026-11-07T07:09:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 277,
+      "batch_id": 1,
+      "external_id": "593af65957de108336c9",
+      "version": "3.2",
+      "posted_at": "2026-11-07T06:25:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "申请退课，一周了还没退款。",
+      "main_issue": "课程退款",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 484,
+      "batch_id": 1,
+      "external_id": "d053b6d32fbbbd6382b5",
+      "version": "3.2",
+      "posted_at": "2026-11-07T05:57:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 383,
+      "batch_id": 1,
+      "external_id": "1789e9f9e946d1fecf12",
+      "version": "3.2",
+      "posted_at": "2026-11-07T00:35:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "验证码等了很久也没来。",
+      "main_issue": "登录",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 477,
+      "batch_id": 1,
+      "external_id": "fb18050ff8dc6cef9bc9",
+      "version": "3.2",
+      "posted_at": "2026-11-06T19:18:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "登录后马上又退回登录页。",
+      "main_issue": "登录",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 354,
+      "batch_id": 1,
+      "external_id": "922f1f4b0abd17d2d2be",
+      "version": "3.1",
+      "posted_at": "2026-11-06T06:07:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "登录后马上又退回登录页。",
+      "main_issue": "登录",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 294,
+      "batch_id": 1,
+      "external_id": "6f8fb58b9e06c2773684",
+      "version": "3.2",
+      "posted_at": "2026-11-06T06:00:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 407,
+      "batch_id": 1,
+      "external_id": "223154172f92e1e5b0a3",
+      "version": "3.2",
+      "posted_at": "2026-11-06T02:43:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "验证码等了很久也没来。",
+      "main_issue": "登录",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [1]（0 表示无评分）9/200 4.5%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [1]（0 表示无评分）33/300 11.0%。占比变化 +6.5 个百分点",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "2628e4cf927249c790386e2dadca7f40",
+   "session_id": "c1dde3935c044daa8d6fb12260e7372b",
+   "parent_id": null,
+   "question": "只看一星差评",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 16,
+     "summary": {
+      "hash": "12a20470ea1a344a2ee50ed9149e7b3e6ee2843618b00b1c43961aa9a4d2e126",
+      "count": 42
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "查看星级分布",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "7dd800ab7efa863db839d6db0139a8378fdfaf8f10be17edf2b7584fdf1e0c01",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 200,
+      "share": 100.0
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 300,
+      "share": 100.0
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": 0.0,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 500,
+    "page": 1,
+    "rows": [
+     {
+      "id": 323,
+      "batch_id": 1,
+      "external_id": "e0809ac6db75d473f37f",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 357,
+      "batch_id": 1,
+      "external_id": "279204875b9e0bdb4c72",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:57:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 120,
+      "batch_id": 1,
+      "external_id": "c93725b69ba218341d25",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:44:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 93,
+      "batch_id": 1,
+      "external_id": "3c9f12c8f8f3136bdf25",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:20:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 370,
+      "batch_id": 1,
+      "external_id": "0ec3a25cc517303304cb",
+      "version": "3.1",
+      "posted_at": "2026-11-08T22:41:00",
+      "platform": "iOS",
+      "rating": 2,
+      "language": "zh",
+      "text": "下好的课在地铁里打不开。",
+      "main_issue": "离线下载",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 409,
+      "batch_id": 1,
+      "external_id": "a048c4c49cd6b75f6e78",
+      "version": "3.2",
+      "posted_at": "2026-11-08T22:40:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 38,
+      "batch_id": 1,
+      "external_id": "a322896d9d0fc0165180",
+      "version": "3.1",
+      "posted_at": "2026-11-08T22:29:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 331,
+      "batch_id": 1,
+      "external_id": "3aa128b4ada6cd855be9",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:58:00",
+      "platform": "Android",
+      "rating": 2,
+      "language": "zh",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 204,
+      "batch_id": 1,
+      "external_id": "681e68ecaf6f37fb5bf2",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:36:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 337,
+      "batch_id": 1,
+      "external_id": "0484f522941e1f56c567",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:33:00",
+      "platform": "Android",
+      "rating": 3,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 78,
+      "batch_id": 1,
+      "external_id": "3dc211c3d02649367cf8",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:18:00",
+      "platform": "Android",
+      "rating": 1,
+      "language": "zh",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 374,
+      "batch_id": 1,
+      "external_id": "3f9aa01ad9d56f77ff3a",
+      "version": "3.1",
+      "posted_at": "2026-11-08T21:07:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "验证码等了很久也没来。",
+      "main_issue": "登录",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 418,
+      "batch_id": 1,
+      "external_id": "b626fc9dca502340d50f",
+      "version": "3.1",
+      "posted_at": "2026-11-08T21:04:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "main_issue": "播放卡顿",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 162,
+      "batch_id": 1,
+      "external_id": "009c429d43519a49fc8a",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 164,
+      "batch_id": 1,
+      "external_id": "970695c879ca6ed8be6e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:27:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 451,
+      "batch_id": 1,
+      "external_id": "22034ed3475e82bbe01e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:57:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 174,
+      "batch_id": 1,
+      "external_id": "fec2e6e03c85788ce636",
+      "version": "3.2",
+      "posted_at": "2026-11-08T19:28:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 73,
+      "batch_id": 1,
+      "external_id": "d946a66758c9b29442ae",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:03:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 302,
+      "batch_id": 1,
+      "external_id": "bd6e124ccfb548b60027",
+      "version": "3.1",
+      "posted_at": "2026-11-08T18:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 474,
+      "batch_id": 1,
+      "external_id": "ba042a69ff9726659417",
+      "version": "3.1",
+      "posted_at": "2026-11-08T18:06:00",
+      "platform": "iOS",
+      "rating": 1,
+      "language": "zh",
+      "text": "课程很好，手滑给了一星。",
+      "main_issue": "未分类",
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "859f31cb104b4fa588ff8ec768f7d1aa",
+   "session_id": "86ad134625ee43beaf9941ba48feda81",
+   "parent_id": null,
+   "question": "查看星级分布",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 18,
+     "summary": {
+      "hash": "7dd800ab7efa863db839d6db0139a8378fdfaf8f10be17edf2b7584fdf1e0c01",
+      "count": 500
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "给我几条好评原文",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "kind": "ratings.v1",
+   "status": "completed",
+   "action": "ratings",
+   "plan": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      4,
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    }
+   },
+   "ratings": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "pair",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      4,
+      5
+     ],
+     "release": null,
+     "view": "merged",
+     "topic": "",
+     "intent": "",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "demo",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "6e231ee1ada608301d6e0e2901bc1d6ab0ef6f24dc5b06180a2aba8f8e21633a",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "3.1",
+      "bins": [
+       0,
+       9,
+       11,
+       60,
+       56,
+       64
+      ],
+      "total": 200,
+      "rated": 200,
+      "missing": 0,
+      "low": 20,
+      "high": 120,
+      "score": 755,
+      "mean": 3.77,
+      "low_rate": 10.0,
+      "shares": [
+       0.0,
+       4.5,
+       5.5,
+       30.0,
+       28.0,
+       32.0
+      ],
+      "hit": 120,
+      "share": 60.0
+     },
+     {
+      "version": "3.2",
+      "bins": [
+       0,
+       33,
+       21,
+       89,
+       72,
+       85
+      ],
+      "total": 300,
+      "rated": 300,
+      "missing": 0,
+      "low": 54,
+      "high": 157,
+      "score": 1055,
+      "mean": 3.52,
+      "low_rate": 18.0,
+      "shares": [
+       0.0,
+       11.0,
+       7.0,
+       29.67,
+       24.0,
+       28.33
+      ],
+      "hit": 157,
+      "share": 52.33
+     }
+    ],
+    "delta": 8.0,
+    "share_delta": -7.67,
+    "issues": {
+     "播放卡顿": [
+      6,
+      30
+     ],
+     "未分类": [
+      1,
+      3
+     ],
+     "登录": [
+      5,
+      8
+     ],
+     "离线下载": [
+      4,
+      6
+     ],
+     "课程退款": [
+      2,
+      4
+     ],
+     "通知": [
+      2,
+      3
+     ]
+    },
+    "count": 277,
+    "page": 1,
+    "rows": [
+     {
+      "id": 323,
+      "batch_id": 1,
+      "external_id": "e0809ac6db75d473f37f",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 120,
+      "batch_id": 1,
+      "external_id": "c93725b69ba218341d25",
+      "version": "3.2",
+      "posted_at": "2026-11-08T23:44:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 93,
+      "batch_id": 1,
+      "external_id": "3c9f12c8f8f3136bdf25",
+      "version": "3.1",
+      "posted_at": "2026-11-08T23:20:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 38,
+      "batch_id": 1,
+      "external_id": "a322896d9d0fc0165180",
+      "version": "3.1",
+      "posted_at": "2026-11-08T22:29:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 204,
+      "batch_id": 1,
+      "external_id": "681e68ecaf6f37fb5bf2",
+      "version": "3.2",
+      "posted_at": "2026-11-08T21:36:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 162,
+      "batch_id": 1,
+      "external_id": "009c429d43519a49fc8a",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 164,
+      "batch_id": 1,
+      "external_id": "970695c879ca6ed8be6e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T20:27:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 451,
+      "batch_id": 1,
+      "external_id": "22034ed3475e82bbe01e",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:57:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "这次播放不卡了，复习很方便。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 174,
+      "batch_id": 1,
+      "external_id": "fec2e6e03c85788ce636",
+      "version": "3.2",
+      "posted_at": "2026-11-08T19:28:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 73,
+      "batch_id": 1,
+      "external_id": "d946a66758c9b29442ae",
+      "version": "3.1",
+      "posted_at": "2026-11-08T19:03:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 302,
+      "batch_id": 1,
+      "external_id": "bd6e124ccfb548b60027",
+      "version": "3.1",
+      "posted_at": "2026-11-08T18:38:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 160,
+      "batch_id": 1,
+      "external_id": "e906158817e04f89e895",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:58:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 116,
+      "batch_id": 1,
+      "external_id": "0eae6105f68828b480ad",
+      "version": "3.1",
+      "posted_at": "2026-11-08T17:51:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 12,
+      "batch_id": 1,
+      "external_id": "edff9afad75a7f58b475",
+      "version": "3.2",
+      "posted_at": "2026-11-08T17:06:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 473,
+      "batch_id": 1,
+      "external_id": "b785adc25116e1cb893a",
+      "version": "3.2",
+      "posted_at": "2026-11-08T16:35:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 436,
+      "batch_id": 1,
+      "external_id": "38af74c5d1711de161c8",
+      "version": "3.2",
+      "posted_at": "2026-11-08T15:45:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "希望增加夜间模式。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 316,
+      "batch_id": 1,
+      "external_id": "a2e55ddf2060b7fef653",
+      "version": "3.2",
+      "posted_at": "2026-11-08T14:48:00",
+      "platform": "Android",
+      "rating": 4,
+      "language": "zh",
+      "text": "课程内容不错。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 51,
+      "batch_id": 1,
+      "external_id": "98fc7a70992d41228eec",
+      "version": "3.1",
+      "posted_at": "2026-11-08T14:20:00",
+      "platform": "Android",
+      "rating": 5,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 203,
+      "batch_id": 1,
+      "external_id": "8a8978d384d225b5f964",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:59:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "下载后通勤路上也能学。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     },
+     {
+      "id": 289,
+      "batch_id": 1,
+      "external_id": "7d663b118edfbc93a3bb",
+      "version": "3.1",
+      "posted_at": "2026-11-08T13:56:00",
+      "platform": "iOS",
+      "rating": 4,
+      "language": "zh",
+      "text": "提醒很及时，没错过直播。",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      }
+     }
+    ]
+   },
+   "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点。#323 希望增加夜间模式。。#120 希望增加夜间模式。。#93 这次播放不卡了，复习很方便。。#38 下载后通勤路上也能学。。#204 这次播放不卡了，复习很方便。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ?) AS anon_1 WHERE anon_1.version IS NULL",
+    "SELECT anon_1.version, anon_1.rating, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 GROUP BY anon_1.version, anon_1.rating",
+    "SELECT anon_1.version, anon_1.main_issue, count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?)) AS anon_1 WHERE anon_1.rating IN (?, ?) GROUP BY anon_1.version, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, revision_sources.manifest AS manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?, ?)) AS anon_1",
+    "SELECT review_revisions.id, review_revisions.batch_id, review_revisions.external_id, review_revisions.fingerprint, review_revisions.version, review_revisions.posted_at, review_revisions.platform, review_revisions.rating, review_revisions.language, review_revisions.text, assignments.main_issue, revision_sources.manifest FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN revision_sources ON revision_sources.batch_id = review_revisions.batch_id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND review_revisions.version IN (?, ?) AND coalesce(review_revisions.rating, ?) IN (?, ?) ORDER BY review_revisions.posted_at DESC, review_revisions.id LIMIT ? OFFSET ?"
+   ],
+   "run_id": "db42282083e4491da793a405517375f6",
+   "session_id": "6fa940a3dc4c47d8b016f7650db038f9",
+   "parent_id": null,
+   "question": "给我几条好评原文",
+   "tools": [
+    {
+     "name": "rating_summary",
+     "elapsed_ms": 13,
+     "summary": {
+      "hash": "6e231ee1ada608301d6e0e2901bc1d6ab0ef6f24dc5b06180a2aba8f8e21633a",
+      "count": 277
+     }
+    }
+   ]
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "差评有哪些类别",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "model_ms": 0,
+   "proposal": {
+    "action": "compare",
+    "platform": "keep"
+   },
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-02",
+    "end_exclusive": "2026-11-09",
+    "filters": {
+     "channel": "demo",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "1c5a432dbb3a",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 200,
+      "low": 20,
+      "missing": 0,
+      "rate": 10.0
+     },
+     {
+      "version": "3.2",
+      "rated": 300,
+      "low": 54,
+      "missing": 0,
+      "rate": 18.0
+     }
+    ],
+    "delta": 8.0,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       6,
+       30
+      ],
+      "shares": [
+       3.0,
+       10.0
+      ],
+      "delta": 7.0
+     },
+     {
+      "issue": "未分类",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       0.5,
+       1.0
+      ],
+      "delta": 0.5
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       1.0,
+       1.33
+      ],
+      "delta": 0.33
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       5,
+       8
+      ],
+      "shares": [
+       2.5,
+       2.67
+      ],
+      "delta": 0.17
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       4,
+       6
+      ],
+      "shares": [
+       2.0,
+       2.0
+      ],
+      "delta": 0.0
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       2,
+       3
+      ],
+      "shares": [
+       1.0,
+       1.0
+      ],
+      "delta": 0.0
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.0,
+     "rest": 1.0
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       6.8,
+       15.48
+      ],
+      "rated": [
+       103,
+       155
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       13.4,
+       20.69
+      ],
+      "rated": [
+       97,
+       145
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。低分主问题：播放卡顿 36 条、未分类 4 条、课程退款 6 条、登录 13 条、离线下载 10 条、通知 5 条",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": "",
+    "end_exclusive": "2026-11-09"
+   },
+   "run_id": "aae0efa95b134995b38325640389989a",
+   "session_id": "b1ede5de4eab45a8b5cef62e34ccaf42",
+   "parent_id": null,
+   "question": "差评有哪些类别",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 2,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-02",
+      "end_exclusive": "2026-11-09",
+      "filters": {
+       "channel": "demo",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 9,
+     "summary": {
+      "query_id": "1c5a432dbb3a",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 200,
+        "low": 20,
+        "missing": 0,
+        "rate": 10.0
+       },
+       {
+        "version": "3.2",
+        "rated": 300,
+        "low": 54,
+        "missing": 0,
+        "rate": 18.0
+       }
+      ],
+      "delta": 8.0
+     }
+    }
+   ]
+  },
+  [
+   200,
+   202
+  ]
+ ],
+ [
+  "低分率是多少",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "model_ms": 0,
+   "proposal": {
+    "action": "compare",
+    "platform": "keep"
+   },
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-02",
+    "end_exclusive": "2026-11-09",
+    "filters": {
+     "channel": "demo",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "1c5a432dbb3a",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 200,
+      "low": 20,
+      "missing": 0,
+      "rate": 10.0
+     },
+     {
+      "version": "3.2",
+      "rated": 300,
+      "low": 54,
+      "missing": 0,
+      "rate": 18.0
+     }
+    ],
+    "delta": 8.0,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       6,
+       30
+      ],
+      "shares": [
+       3.0,
+       10.0
+      ],
+      "delta": 7.0
+     },
+     {
+      "issue": "未分类",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       0.5,
+       1.0
+      ],
+      "delta": 0.5
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       1.0,
+       1.33
+      ],
+      "delta": 0.33
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       5,
+       8
+      ],
+      "shares": [
+       2.5,
+       2.67
+      ],
+      "delta": 0.17
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       4,
+       6
+      ],
+      "shares": [
+       2.0,
+       2.0
+      ],
+      "delta": 0.0
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       2,
+       3
+      ],
+      "shares": [
+       1.0,
+       1.0
+      ],
+      "delta": 0.0
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.0,
+     "rest": 1.0
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       6.8,
+       15.48
+      ],
+      "rated": [
+       103,
+       155
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       13.4,
+       20.69
+      ],
+      "rated": [
+       97,
+       145
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": "",
+    "end_exclusive": "2026-11-09"
+   },
+   "run_id": "2b2b778d3d7a441f8ce1ff82d052e955",
+   "session_id": "b3d4d81597bf483db9c402f66ac0169b",
+   "parent_id": null,
+   "question": "低分率是多少",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-02",
+      "end_exclusive": "2026-11-09",
+      "filters": {
+       "channel": "demo",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 5,
+     "summary": {
+      "query_id": "1c5a432dbb3a",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 200,
+        "low": 20,
+        "missing": 0,
+        "rate": 10.0
+       },
+       {
+        "version": "3.2",
+        "rated": 300,
+        "low": 54,
+        "missing": 0,
+        "rate": 18.0
+       }
+      ],
+      "delta": 8.0
+     }
+    }
+   ]
+  },
+  [
+   200,
+   202
+  ]
+ ],
+ [
+  "只看 3.2 的卡顿原文",
+  {
+   "model": "offline-rules",
+   "model_requests": 0,
+   "budget": 8,
+   "model_ms": 0,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-02",
+    "end_exclusive": "2026-11-09",
+    "filters": {
+     "channel": "demo",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "1c5a432dbb3a",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 200,
+      "low": 20,
+      "missing": 0,
+      "rate": 10.0
+     },
+     {
+      "version": "3.2",
+      "rated": 300,
+      "low": 54,
+      "missing": 0,
+      "rate": 18.0
+     }
+    ],
+    "delta": 8.0,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       6,
+       30
+      ],
+      "shares": [
+       3.0,
+       10.0
+      ],
+      "delta": 7.0
+     },
+     {
+      "issue": "未分类",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       0.5,
+       1.0
+      ],
+      "delta": 0.5
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       1.0,
+       1.33
+      ],
+      "delta": 0.33
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       5,
+       8
+      ],
+      "shares": [
+       2.5,
+       2.67
+      ],
+      "delta": 0.17
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       4,
+       6
+      ],
+      "shares": [
+       2.0,
+       2.0
+      ],
+      "delta": 0.0
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       2,
+       3
+      ],
+      "shares": [
+       1.0,
+       1.0
+      ],
+      "delta": 0.0
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.0,
+     "rest": 1.0
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       6.8,
+       15.48
+      ],
+      "rated": [
+       103,
+       155
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       13.4,
+       20.69
+      ],
+      "rated": [
+       97,
+       145
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 3.2 · 播放卡顿，共 30 条低分原文。",
+   "evidence": {
+    "total": 30,
+    "page": 1,
+    "evidence_filter_id": "d2764f658e41198468ff",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "3.2",
+     "issue": "播放卡顿"
+    },
+    "rows": [
+     {
+      "id": 331,
+      "external_id": "3aa128b4ada6cd855be9",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-11-08T21:58:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 78,
+      "external_id": "3dc211c3d02649367cf8",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T21:18:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 225,
+      "external_id": "c68b16d1a639171eb275",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T17:31:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 297,
+      "external_id": "ec9a522bfe26b21505f3",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-11-08T09:32:00",
+      "text": "不是网络慢，换了 Wi-Fi 还是一直缓冲。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 201,
+      "external_id": "d354170688478c3c9d48",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T09:31:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 466,
+      "external_id": "48a45d8108b030082a58",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-08T06:19:00",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 455,
+      "external_id": "436fd67dac9f8c217ca8",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T06:02:00",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 446,
+      "external_id": "bd76a1fd479687925443",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-07T15:01:00",
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 348,
+      "external_id": "3c7b66044d1b0df25c14",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-07T09:36:00",
+      "text": "画面一顿一顿的，声音还在走。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 91,
+      "external_id": "b497ca16a76cbb3a3afa",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-07T07:09:00",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     }
+    ],
+    "query_id": "1c5a432dbb3a"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?) AND anon_2.version = ? AND anon_2.main_issue = ?) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) AND anon_1.version = ? AND anon_1.main_issue = ? ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": "",
+    "end_exclusive": "2026-11-09",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "3.2",
+     "issue": "播放卡顿"
+    }
+   },
+   "run_id": "932c1d29df7846b8bbefdeaa7b5cd4b8",
+   "session_id": "5db802d92d934fbf9e44445a3127b499",
+   "parent_id": null,
+   "question": "只看 3.2 的卡顿原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-02",
+      "end_exclusive": "2026-11-09",
+      "filters": {
+       "channel": "demo",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 6,
+     "summary": {
+      "query_id": "1c5a432dbb3a",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 200,
+        "low": 20,
+        "missing": 0,
+        "rate": 10.0
+       },
+       {
+        "version": "3.2",
+        "rated": 300,
+        "low": 54,
+        "missing": 0,
+        "rate": 18.0
+       }
+      ],
+      "delta": 8.0
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 10,
+     "summary": {
+      "total": 30,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "3.2",
+       "issue": "播放卡顿"
+      },
+      "evidence_filter_id": "d2764f658e41198468ff",
+      "revision_ids": [
+       331,
+       78,
+       225,
+       297,
+       201,
+       466,
+       455,
+       446,
+       348,
+       91
+      ]
+     }
+    }
+   ]
+  },
+  [
+   200,
+   202
+  ]
+ ]
+]

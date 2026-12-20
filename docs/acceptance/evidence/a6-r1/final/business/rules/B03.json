@@ -1,0 +1,33 @@
+{
+ "id": "B03",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "低分内部占比需要另选分母。目前支持以全部有评分评论为分母的主问题贡献。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "eddf97134df944679baca38aec5b9b16",
+    "session_id": "afe67f62495543739f314f42abaca562",
+    "parent_id": null,
+    "question": "低分里播放卡顿占几成",
+    "tools": []
+   },
+   "ms": 62.66
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/afe67f62495543739f314f42abaca562/runs",
+   200
+  ]
+ ],
+ "ms": 64.69,
+ "tickets": {},
+ "receipts": []
+}

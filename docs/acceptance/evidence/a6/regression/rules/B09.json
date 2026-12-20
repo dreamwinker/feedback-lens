@@ -1,0 +1,76 @@
+{
+ "id": "B09",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "spring",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-20 02:50:30"
+     }
+    ],
+    "pending": {
+     "snapshot_id": null,
+     "versions": [
+      "4.7",
+      "4.8"
+     ],
+     "window": null,
+     "platform": ""
+    },
+    "status": "needs_input",
+    "answer": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "979aba228d7d46809115baf697002438",
+    "session_id": "015d01a5d5214d2d95b2603b3c1d4cdd",
+    "parent_id": null,
+    "question": "只知道版本4.7与4.8，帮我核实低分率",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请选择应用、渠道、两版和日期，再确认筛选条件。差评按 1–2 星统计。"
+      }
+     }
+    ]
+   },
+   "ms": 42.03
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/015d01a5d5214d2d95b2603b3c1d4cdd/runs",
+   200
+  ]
+ ],
+ "ms": 43.06,
+ "tickets": {},
+ "receipts": []
+}

@@ -12,7 +12,7 @@
 <body>
 <header><nav>
   <strong class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#11a588"/><circle cx="14" cy="14" r="8" stroke="white" stroke-width="2.5"/><path d="M20 20l6 6M10 16l3-4 3 3 3-4" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Feedback Lens</strong>
-  <span class="active">版本对比</span><a href="/discovery" style="color:white;text-decoration:none">反馈发现</a><span class="fill"></span><span class="local">●　仅本机</span>
+  <a href="/analysis" style="color:white">评论分析与复核</a><span class="active">版本对比</span><a href="/discovery" style="color:white;text-decoration:none">反馈发现</a><span class="fill"></span><span class="local">●　仅本机</span>
   <button id="open">↑　导入 CSV</button>
 </nav></header>
 <main>
@@ -48,7 +48,7 @@
       <div id="past"></div>
       <div id="answer"></div>
       <button id="turnReport" type="button" hidden>生成本轮报告</button> <a href="/reports">报告历史</a> · <a href="/tickets">本地工单箱</a>
-      <button id="bindScope" hidden>确认上方筛选并查询</button>
+      <button id="bindScope" hidden>按当前筛选查询低分率</button>
       <span id="trace"></span>
       <details id="inspect" hidden><summary>查看 QueryPlan 与工具参数</summary><pre id="plan"></pre></details>
     </div>
@@ -89,6 +89,14 @@
   <p>每批一个应用和渠道，最多 2 MB、10,000 行。请先去除个人信息，仅自动遮盖常见手机和邮箱。非样本低分默认未分类。</p>
   <form id="importForm">
     <input type="file" accept=".csv" required id="file">
+    <details><summary>来源与时间精度（默认未知，不判定小时异常）</summary>
+      <label>来源代码<input id="originName" maxlength="80" value="local"></label>
+      <label>时间<select id="originTime"><option value="unknown">未知</option><option value="date">仅日期</option><option value="minute">上海时间，至少精确到分钟</option></select></label>
+      <label><input type="checkbox" id="sampled">上游清洗或抽样</label>
+      <label><input type="checkbox" id="complete">确认连续完整覆盖，无抽样与去重</label>
+      <label>上海开始<input type="datetime-local" id="since"></label>
+      <label>上海结束（不含）<input type="datetime-local" id="until"></label>
+    </details>
     <details><summary>字段映射 · 默认使用同名列</summary>
       <div class="fields">{% for field in fields %}<label>{{field}}{% if field not in ['platform','version','language'] %} *{% endif %}<input data-field="{{field}}" placeholder="{{field}}"></label>{% endfor %}</div>
     </details>

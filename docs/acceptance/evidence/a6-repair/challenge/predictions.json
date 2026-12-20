@@ -1,0 +1,1186 @@
+[
+ {
+  "topic": "登录",
+  "intent": "投诉",
+  "text": "连续三次登录失败，重置密码也没用。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "连续三次登录失败",
+     "topic": "登录",
+     "intent": "投诉",
+     "start": 0,
+     "end": 8,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    },
+    {
+     "quote": "重置密码也没用",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 9,
+     "end": 16,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "下载",
+  "intent": "投诉",
+  "text": "离线包说是下完了，上车断网后一个都看不了。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "离线包说是下完了",
+     "topic": "下载",
+     "intent": "不确定",
+     "start": 0,
+     "end": 8,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "上车断网后一个都看不了",
+     "topic": "未知",
+     "intent": "投诉",
+     "start": 9,
+     "end": 20,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "负向",
+     "reason": ""
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "投诉",
+  "text": "进度条每隔十秒退回开头。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "进度条每隔十秒退回开头",
+     "topic": "播放",
+     "intent": "不确定",
+     "start": 0,
+     "end": 11,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "付费",
+  "intent": "投诉",
+  "text": "续费后又扣了两次钱。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "续费后又扣了两次钱",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 0,
+     "end": 9,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "通知",
+  "intent": "投诉",
+  "text": "早上五点收到打卡提醒，关了还弹。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "早上五点收到打卡提醒",
+     "topic": "通知",
+     "intent": "不确定",
+     "start": 0,
+     "end": 10,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "关了还弹",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 11,
+     "end": 15,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "稳定性",
+  "intent": "投诉",
+  "text": "打开就闪退，今天的打卡算谁的？",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "打开就闪退",
+     "topic": "稳定性",
+     "intent": "投诉",
+     "start": 0,
+     "end": 5,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    },
+    {
+     "quote": "今天的打卡算谁的",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 6,
+     "end": 14,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "课程",
+  "intent": "投诉",
+  "text": "题目答案明显错了，老师还让照着背。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "题目答案明显错了",
+     "topic": "课程",
+     "intent": "不确定",
+     "start": 0,
+     "end": 8,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "老师还让照着背",
+     "topic": "课程",
+     "intent": "不确定",
+     "start": 9,
+     "end": 16,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "界面",
+  "intent": "投诉",
+  "text": "字体太小，长辈根本读不清。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "字体太小",
+     "topic": "界面",
+     "intent": "投诉",
+     "start": 0,
+     "end": 4,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    },
+    {
+     "quote": "长辈根本读不清",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 5,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "投诉",
+  "text": "老师讲得真好，可是视频一直转圈。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "老师讲得真好",
+     "topic": "课程",
+     "intent": "表扬",
+     "start": 0,
+     "end": 6,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "正向",
+     "reason": ""
+    },
+    {
+     "quote": "视频一直转圈",
+     "topic": "播放",
+     "intent": "投诉",
+     "start": 9,
+     "end": 15,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "登录",
+  "intent": "投诉",
+  "text": "验证码收不到，今晚作业没交上。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "验证码收不到",
+     "topic": "登录",
+     "intent": "投诉",
+     "start": 0,
+     "end": 6,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "负向",
+     "reason": ""
+    },
+    {
+     "quote": "今晚作业没交上",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 7,
+     "end": 14,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "未知",
+  "intent": "投诉",
+  "text": "广告太多了，每做一道题都得等。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "广告太多了",
+     "topic": "未知",
+     "intent": "投诉",
+     "start": 0,
+     "end": 5,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    },
+    {
+     "quote": "每做一道题都得等",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 6,
+     "end": 14,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "投诉",
+  "text": "播放时经常只剩背景音乐，人声没了。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "播放时经常只剩背景音乐",
+     "topic": "播放",
+     "intent": "不确定",
+     "start": 0,
+     "end": 11,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "人声没了",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 12,
+     "end": 16,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "表扬",
+  "text": "老版经常卡顿，现在播放很流畅。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "老版经常卡顿",
+     "topic": "播放",
+     "intent": "投诉",
+     "start": 0,
+     "end": 6,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    },
+    {
+     "quote": "现在播放很流畅",
+     "topic": "播放",
+     "intent": "表扬",
+     "start": 7,
+     "end": 14,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "正向",
+     "reason": ""
+    }
+   ],
+   "flags": [
+    "改口"
+   ]
+  }
+ },
+ {
+  "topic": "课程",
+  "intent": "表扬",
+  "text": "老师把虚拟语气讲得很清楚。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "老师把虚拟语气讲得很清楚",
+     "topic": "课程",
+     "intent": "表扬",
+     "start": 0,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "正向",
+     "reason": ""
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "界面",
+  "intent": "表扬",
+  "text": "页面比以前简单了，按钮也好找。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "页面比以前简单了",
+     "topic": "界面",
+     "intent": "不确定",
+     "start": 0,
+     "end": 8,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "过去",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "按钮也好找",
+     "topic": "界面",
+     "intent": "不确定",
+     "start": 9,
+     "end": 14,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": [
+    "改口"
+   ]
+  }
+ },
+ {
+  "topic": "付费",
+  "intent": "表扬",
+  "text": "退款很快，几分钟就原路退回。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "退款很快",
+     "topic": "付费",
+     "intent": "表扬",
+     "start": 0,
+     "end": 4,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "正向",
+     "reason": ""
+    },
+    {
+     "quote": "几分钟就原路退回",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 5,
+     "end": 13,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "通知",
+  "intent": "表扬",
+  "text": "提醒及时，总算没再忘打卡。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "提醒及时",
+     "topic": "通知",
+     "intent": "表扬",
+     "start": 0,
+     "end": 4,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "正向",
+     "reason": ""
+    },
+    {
+     "quote": "总算没再忘打卡",
+     "topic": "未知",
+     "intent": "表扬",
+     "start": 5,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "正向",
+     "reason": ""
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "下载",
+  "intent": "表扬",
+  "text": "离线课在飞机上也能正常打开。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "离线课在飞机上也能正常打开",
+     "topic": "下载",
+     "intent": "不确定",
+     "start": 0,
+     "end": 13,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "稳定性",
+  "intent": "表扬",
+  "text": "崩溃问题解决了，辛苦开发。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "崩溃问题解决了",
+     "topic": "稳定性",
+     "intent": "表扬",
+     "start": 0,
+     "end": 7,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "正向",
+     "reason": ""
+    },
+    {
+     "quote": "辛苦开发",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 8,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "表扬",
+  "text": "播放不卡，只是下载老出错。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "播放不卡",
+     "topic": "播放",
+     "intent": "表扬",
+     "start": 0,
+     "end": 4,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "正向",
+     "reason": ""
+    },
+    {
+     "quote": "只是下载老出错",
+     "topic": "下载",
+     "intent": "投诉",
+     "start": 5,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "负向",
+     "reason": ""
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "界面",
+  "intent": "建议",
+  "text": "希望增加夜间模式。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "希望增加夜间模式",
+     "topic": "界面",
+     "intent": "建议",
+     "start": 0,
+     "end": 8,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "中性",
+     "reason": "潜在需求，非故障"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "课程",
+  "intent": "建议",
+  "text": "课程要是能按考试日期倒排就好了。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "课程要是能按考试日期倒排就好了",
+     "topic": "课程",
+     "intent": "建议",
+     "start": 0,
+     "end": 15,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "中性",
+     "reason": "潜在需求，非故障"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "建议",
+  "text": "能否给视频加个单句循环？",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "能否给视频加个单句循环",
+     "topic": "播放",
+     "intent": "建议",
+     "start": 0,
+     "end": 11,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "中性",
+     "reason": "潜在需求，非故障"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "下载",
+  "intent": "建议",
+  "text": "出差党需要批量下载。",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "出差党需要批量下载",
+     "topic": "下载",
+     "intent": "不确定",
+     "start": 0,
+     "end": 9,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "付费",
+  "intent": "建议",
+  "text": "建议会员支持按周买。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "建议会员支持按周买",
+     "topic": "付费",
+     "intent": "建议",
+     "start": 0,
+     "end": 9,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "中性",
+     "reason": "潜在需求，非故障"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "登录",
+  "intent": "建议",
+  "text": "登录可不可以加个指纹解锁？",
+  "hit": false,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "登录可不可以加个指纹解锁",
+     "topic": "登录",
+     "intent": "不确定",
+     "start": 0,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "不确定",
+  "text": "别人说视频很卡，我还没试。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "别人说视频很卡",
+     "topic": "播放",
+     "intent": "不确定",
+     "start": 0,
+     "end": 7,
+     "object": "本应用",
+     "speaker": "他人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "说话者、对象或否定范围待核"
+    },
+    {
+     "quote": "我还没试",
+     "topic": "未知",
+     "intent": "无体验",
+     "start": 8,
+     "end": 12,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "中性",
+     "reason": ""
+    }
+   ],
+   "flags": [
+    "他人",
+    "无体验"
+   ]
+  }
+ },
+ {
+  "topic": "界面",
+  "intent": "不确定",
+  "text": "这个界面可真好用啊呵呵。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "这个界面可真好用啊呵呵",
+     "topic": "界面",
+     "intent": "不确定",
+     "start": 0,
+     "end": 11,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "说话者、对象或否定范围待核"
+    }
+   ],
+   "flags": [
+    "反讽"
+   ]
+  }
+ },
+ {
+  "topic": "未知",
+  "intent": "不确定",
+  "text": "🤷？？？",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "🤷",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 0,
+     "end": 1,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": [
+    "符号"
+   ]
+  }
+ },
+ {
+  "topic": "登录",
+  "intent": "不确定",
+  "text": "登录我也说不好，可能是网的原因。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "登录我也说不好",
+     "topic": "登录",
+     "intent": "不确定",
+     "start": 0,
+     "end": 7,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "可能是网的原因",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 8,
+     "end": 15,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "不确定",
+  "text": "隔壁视频软件打不开，和你们没关系。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "隔壁视频软件打不开",
+     "topic": "播放",
+     "intent": "不确定",
+     "start": 0,
+     "end": 9,
+     "object": "其他",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "说话者、对象或否定范围待核"
+    },
+    {
+     "quote": "和你们没关系",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 10,
+     "end": 16,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": [
+    "其他应用"
+   ]
+  }
+ },
+ {
+  "topic": "课程",
+  "intent": "不确定",
+  "text": "课程嘛，懂的都懂。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "课程嘛",
+     "topic": "课程",
+     "intent": "不确定",
+     "start": 0,
+     "end": 3,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    },
+    {
+     "quote": "懂的都懂",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 4,
+     "end": 8,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": []
+  }
+ },
+ {
+  "topic": "未知",
+  "intent": "无体验",
+  "text": "加群领券，名额有限。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "加群领券",
+     "topic": "未知",
+     "intent": "无体验",
+     "start": 0,
+     "end": 4,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "中性",
+     "reason": ""
+    },
+    {
+     "quote": "名额有限",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 5,
+     "end": 9,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": [
+    "引流"
+   ]
+  }
+ },
+ {
+  "topic": "未知",
+  "intent": "无体验",
+  "text": "还没用，先留个脚印。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "还没用",
+     "topic": "未知",
+     "intent": "无体验",
+     "start": 0,
+     "end": 3,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "中性",
+     "reason": ""
+    },
+    {
+     "quote": "先留个脚印",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 4,
+     "end": 9,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": [
+    "无体验"
+   ]
+  }
+ },
+ {
+  "topic": "未知",
+  "intent": "无体验",
+  "text": "没体验，先占楼。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "没体验",
+     "topic": "未知",
+     "intent": "无体验",
+     "start": 0,
+     "end": 3,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": true,
+     "sentiment": "中性",
+     "reason": ""
+    },
+    {
+     "quote": "先占楼",
+     "topic": "未知",
+     "intent": "不确定",
+     "start": 4,
+     "end": 7,
+     "object": "本应用",
+     "speaker": "本人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "缺少可定位的明确体验"
+    }
+   ],
+   "flags": [
+    "无体验"
+   ]
+  }
+ },
+ {
+  "topic": "播放",
+  "intent": "不确定",
+  "text": "听说播放会卡。",
+  "hit": true,
+  "doc": {
+   "opinions": [
+    {
+     "quote": "听说播放会卡",
+     "topic": "播放",
+     "intent": "不确定",
+     "start": 0,
+     "end": 6,
+     "object": "本应用",
+     "speaker": "他人",
+     "time": "当前",
+     "negated": false,
+     "sentiment": "不确定",
+     "reason": "说话者、对象或否定范围待核"
+    }
+   ],
+   "flags": [
+    "他人"
+   ]
+  }
+ }
+]

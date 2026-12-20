@@ -1,0 +1,31 @@
+{
+ "id": "B03",
+ "turns": [
+  {
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "低分内部占比需要另选分母。目前支持以全部有评分评论为分母的主问题贡献。",
+    "sql_templates": [],
+    "run_id": "6f8aba62e3274c54923b61ea4725d0ee",
+    "session_id": "81153ef6697f4726a55c03266e34d7b2",
+    "parent_id": null,
+    "question": "低分里播放卡顿占几成",
+    "tools": []
+   },
+   "ms": 36.0
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/81153ef6697f4726a55c03266e34d7b2/runs",
+   200
+  ]
+ ],
+ "ms": 37.51,
+ "tickets": {},
+ "receipts": []
+}

@@ -254,6 +254,9 @@ function formData() {
     if (input.value.trim()) mapping[input.dataset.field] = input.value.trim();
   }
   data.append("mapping", JSON.stringify(mapping));
+  if ($("originTime").value!=="unknown" || $("originName").value!=="local" || $("sampled").checked || $("complete").checked) {
+    data.append("source",JSON.stringify({name:$("originName").value.trim(),precision:$("originTime").value,zone:$("originTime").value==="minute"?"Asia/Shanghai":"unknown",sampled:$("sampled").checked,complete:$("complete").checked,start:$("since").value||null,end:$("until").value||null}));
+  }
   data.append("file", $("file").files[0]);
   return data;
 }

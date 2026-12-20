@@ -69,6 +69,8 @@ class Preview:
         self.counts[kind] += 1
         self.notes.append({"line": line, "kind": kind, "reason": reason})
 
+    non_utc: bool = False
+    imprecise: bool = False
     valid_count: int = 0
 
     @property
@@ -153,6 +155,10 @@ def parse(content: bytes, mapping=None):
             p.note(line, "疑似重复", "缺外部 ID，需人工确认后补齐")
             continue
         try:
+            if not re.search(r"[T ]\d\d:\d\d", row["posted_at"]):
+                p.imprecise = True
+            if not re.search(r"(Z|[+]00:?00)$", row["posted_at"]):
+                p.non_utc = True
             row = clean(row)
         except ValueError as e:
             p.note(line, "隔离", str(e))

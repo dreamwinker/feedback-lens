@@ -1,0 +1,67 @@
+{
+ "id": "B04",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "spring",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-20 07:49:45"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "无法筛选此平台，可选范围为 Android、iOS",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "3902af01d40c48c98b6ed093ee16e04b",
+    "session_id": "74efc62fc9774cba8b9edfd3ee14aa67",
+    "parent_id": null,
+    "question": "鸿蒙客户端差评比例是多少",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "无法筛选此平台，可选范围为 Android、iOS"
+      }
+     }
+    ]
+   },
+   "ms": 73.21
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/74efc62fc9774cba8b9edfd3ee14aa67/runs",
+   200
+  ]
+ ],
+ "ms": 74.4,
+ "tickets": {},
+ "receipts": []
+}

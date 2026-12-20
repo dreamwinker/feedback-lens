@@ -1,0 +1,62 @@
+{
+ "n": 1800,
+ "failures": 0,
+ "timeouts": 0,
+ "median_ms": 0.134,
+ "metrics": {
+  "投诉": {
+   "tp": 1100,
+   "fp": 0,
+   "fn": 200,
+   "precision": 1.0,
+   "recall": 0.8462,
+   "coverage": 0.7778,
+   "undecided": 400
+  },
+  "表扬": {
+   "tp": 1300,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "coverage": 0.8333,
+   "undecided": 300
+  },
+  "建议": {
+   "tp": 700,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "coverage": 0.7778,
+   "undecided": 400
+  },
+  "主题": {
+   "tp": 3600,
+   "fp": 100,
+   "fn": 0,
+   "precision": 0.973,
+   "recall": 1.0,
+   "coverage": 1.0,
+   "undecided": 0
+  },
+  "支持": {
+   "tp": 3300,
+   "fp": 400,
+   "fn": 300,
+   "precision": 0.8919,
+   "recall": 0.9167,
+   "coverage": 1.0,
+   "undecided": 0
+  },
+  "定位": {
+   "tp": 3700,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": null,
+   "coverage": 1.0,
+   "undecided": 0
+  }
+ }
+}

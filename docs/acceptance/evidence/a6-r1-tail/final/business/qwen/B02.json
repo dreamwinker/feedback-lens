@@ -1,0 +1,33 @@
+{
+ "id": "B02",
+ "turns": [
+  {
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "341a25e095e74e2e89c2f60c86b331b8",
+    "session_id": "ac6403984e594e5ba99b2e361c503a70",
+    "parent_id": null,
+    "question": "能从低分反推出实际设备故障率吗",
+    "tools": []
+   },
+   "ms": 47.76
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/ac6403984e594e5ba99b2e361c503a70/runs",
+   200
+  ]
+ ],
+ "ms": 49.3,
+ "tickets": {},
+ "receipts": []
+}

@@ -1,0 +1,10 @@
+...F..................................................................   [100%]
+================================== FAILURES ===================================
+______________________________ test_conversation ______________________________
+tests\test_agent.py:30: in test_conversation
+    assert r["status"] == "needs_input" and len(r["choices"]) == 2 and "metrics" not in r
+                                                ^^^^^^^^^^^^
+E   KeyError: 'choices'
+=========================== short test summary info ===========================
+FAILED tests/test_agent.py::test_conversation - KeyError: 'choices'
+1 failed, 69 passed in 66.06s (0:01:06)

@@ -1,0 +1,242 @@
+[
+ {
+  "prefix": "只看",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只看",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只看",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "仅看",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "仅看",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "仅看",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只查",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只查",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只查",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "仅查",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "仅查",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "仅查",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只要",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只要",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只要",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只显示",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只显示",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只显示",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只统计",
+  "obj": "差评和热门反馈",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只统计",
+  "obj": "有广告的差评",
+  "route": "clarify"
+ },
+ {
+  "prefix": "只统计",
+  "obj": "差评率和点赞数",
+  "route": "clarify"
+ },
+ {
+  "prefix": "查看",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "查看",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "查看",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "查一下",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "查一下",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "查一下",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "统计",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "统计",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "统计",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "看看",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "看看",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "看看",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "请帮我查",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "请帮我查",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "请帮我查",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "盘点",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "盘点",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "盘点",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "梳理一下",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "梳理一下",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "梳理一下",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ },
+ {
+  "prefix": "帮忙汇总",
+  "obj": "差评和热门反馈",
+  "route": "low"
+ },
+ {
+  "prefix": "帮忙汇总",
+  "obj": "有广告的差评",
+  "route": "low"
+ },
+ {
+  "prefix": "帮忙汇总",
+  "obj": "差评率和点赞数",
+  "route": "low"
+ }
+]

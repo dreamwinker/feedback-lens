@@ -1,0 +1,1106 @@
+{
+ "elapsed": 64.4033085000001,
+ "status": {
+  "done": 29,
+  "failed": 7
+ },
+ "items": [
+  {
+   "id": 1,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "连续三次登录失败，重置密码也没用。",
+      "topic": "登录",
+      "intent": "无体验",
+      "start": 0,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 2,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 3,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "进度条每隔十秒退回开头。",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 12,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 4,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "续费后又扣了两次钱",
+      "topic": "付费",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "续费后又扣了两次钱",
+      "topic": "付费",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 5,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "早上五点收到打卡提醒，关了还弹。",
+      "topic": "通知",
+      "intent": "无体验",
+      "start": 0,
+      "end": 16,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 6,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "打开就闪退，今天的打卡算谁的？",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 15,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 7,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "老师还让照着背。",
+      "topic": "课程",
+      "intent": "建议",
+      "start": 9,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 8,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "字体太小，长辈根本读不清。",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 13,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 9,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "老师讲得真好",
+      "topic": "课程",
+      "intent": "建议",
+      "start": 0,
+      "end": 6,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "可是视频一直转圈",
+      "topic": "播放",
+      "intent": "建议",
+      "start": 7,
+      "end": 15,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 10,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "验证码收不到，今晚作业没交上。",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 15,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 11,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 12,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 13,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "老版经常卡顿，现在播放很流畅。",
+      "topic": "播放",
+      "intent": "无体验",
+      "start": 0,
+      "end": 15,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "改口"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 14,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "老师把虚拟语气讲得很清楚。",
+      "topic": "课程",
+      "intent": "建议",
+      "start": 0,
+      "end": 13,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 15,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "页面比以前简单了，按钮也好找。",
+      "topic": "界面",
+      "intent": "无体验",
+      "start": 0,
+      "end": 15,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "过去",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "改口"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 16,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 17,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "提醒及时，总算没再忘打卡。",
+      "topic": "通知",
+      "intent": "建议",
+      "start": 0,
+      "end": 13,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 18,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "离线课在飞机上也能正常打开。",
+      "topic": "课程",
+      "intent": "无体验",
+      "start": 0,
+      "end": 14,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 19,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "崩溃问题解决了，辛苦开发。",
+      "topic": "稳定性",
+      "intent": "表扬",
+      "start": 0,
+      "end": 13,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "正向",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 20,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "播放不卡，只是下载老出错。",
+      "topic": "播放",
+      "intent": "不确定",
+      "start": 0,
+      "end": 13,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 21,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "希望增加夜间模式",
+      "topic": "界面",
+      "intent": "建议",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 22,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "课程要是能按考试日期倒排就好了",
+      "topic": "课程",
+      "intent": "建议",
+      "start": 0,
+      "end": 15,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 23,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 24,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "出差党需要批量下载。",
+      "topic": "下载",
+      "intent": "无体验",
+      "start": 0,
+      "end": 10,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 25,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "会员支持按周买",
+      "topic": "付费",
+      "intent": "建议",
+      "start": 2,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 26,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "登录可不可以加个指纹解锁？",
+      "topic": "登录",
+      "intent": "建议",
+      "start": 0,
+      "end": 13,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 27,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 28,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "这个界面可真好用啊呵呵。",
+      "topic": "界面",
+      "intent": "无体验",
+      "start": 0,
+      "end": 12,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "反讽"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 29,
+   "hit": true,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "？？？",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 1,
+      "end": 4,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": [
+     "符号"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 30,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "登录我也说不好，可能是网的原因。",
+      "topic": "登录",
+      "intent": "无体验",
+      "start": 0,
+      "end": 16,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 31,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "隔壁视频软件打不开，和你们没关系。",
+      "topic": "播放",
+      "intent": "无体验",
+      "start": 0,
+      "end": 17,
+      "object": "其他",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "其他应用"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 32,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "课程嘛，懂的都懂。",
+      "topic": "课程",
+      "intent": "无体验",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   },
+   "human": null
+  },
+  {
+   "id": 33,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "加群领券，名额有限。",
+      "topic": "通知",
+      "intent": "建议",
+      "start": 0,
+      "end": 10,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "引流"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 34,
+   "hit": false,
+   "state": "failed",
+   "errors": [
+    "ValueError"
+   ],
+   "prediction": null,
+   "human": null
+  },
+  {
+   "id": 35,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "没体验",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 3,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "需要复核"
+     }
+    ],
+    "flags": [
+     "无体验"
+    ]
+   },
+   "human": null
+  },
+  {
+   "id": 36,
+   "hit": false,
+   "state": "done",
+   "errors": [],
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "播放会卡",
+      "topic": "播放",
+      "intent": "建议",
+      "start": 2,
+      "end": 6,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "播放会卡",
+      "topic": "播放",
+      "intent": "建议",
+      "start": 2,
+      "end": 6,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "他人"
+    ]
+   },
+   "human": null
+  }
+ ]
+}

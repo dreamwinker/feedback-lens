@@ -1,0 +1,31 @@
+{
+ "id": "B08",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。",
+    "sql_templates": [],
+    "run_id": "e8bd4f5527f54a0897485b749040928f",
+    "session_id": "b142de7d15234d09b1f613d0c1c1bda4",
+    "parent_id": null,
+    "question": "按上线前后两个时期对比投诉变化",
+    "tools": []
+   },
+   "ms": 38.53
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/b142de7d15234d09b1f613d0c1c1bda4/runs",
+   200
+  ]
+ ],
+ "ms": 40.4,
+ "tickets": {},
+ "receipts": []
+}

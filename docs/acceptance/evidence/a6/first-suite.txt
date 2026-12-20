@@ -1,0 +1,44 @@
+..............................................................F......... [ 34%]
+........................................................................ [ 68%]
+.................................................................        [100%]
+================================== FAILURES ===================================
+__________________________ test_incremental_upgrade ___________________________
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: in _exec_single_context
+    self.dialect.do_execute(
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+E   sqlite3.OperationalError: no such table: revision_sources
+
+The above exception was the direct cause of the following exception:
+tests\test_a4_worker.py:108: in test_incremental_upgrade
+    check(tmp_path)
+scripts\a4_upgrade.py:32: in check
+    run_upgrade()
+scripts\a4_upgrade.py:40: in run_upgrade
+    snap = confirm(db, (DATA / "reviews.csv").read_bytes())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\feedback_lens\ingest\service.py:93: in confirm
+    conn.execute(insert(origins).values(batch_id=batch,manifest=manifest))
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1494: in execute
+    return meth(
+.venv\Lib\site-packages\sqlalchemy\sql\elements.py:534: in _execute_on_connection
+    return connection._execute_clauseelement(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1714: in _execute_clauseelement
+    ret = self._execute_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1868: in _execute_context
+    return self._exec_single_context(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1996: in _exec_single_context
+    self._handle_dbapi_exception(
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:2351: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+.venv\Lib\site-packages\sqlalchemy\engine\base.py:1977: in _exec_single_context
+    self.dialect.do_execute(
+.venv\Lib\site-packages\sqlalchemy\engine\default.py:1192: in do_execute
+    cursor.execute(statement, parameters)
+E   sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: revision_sources
+E   [SQL: INSERT INTO revision_sources (batch_id, manifest) VALUES (?, ?)]
+E   [SQL parameters hidden due to hide_parameters=True]
+E   (Background on this error at: https://sqlalche.me/e/21/e3q8)
+=========================== short test summary info ===========================
+FAILED tests/test_a4_worker.py::test_incremental_upgrade - sqlalchemy.exc.Ope...
+1 failed, 208 passed in 176.78s (0:02:56)

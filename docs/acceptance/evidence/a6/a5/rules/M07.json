@@ -1,0 +1,674 @@
+{
+ "id": "M07",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "evidence",
+     "platform": "keep"
+    },
+    "action": "evidence",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end_exclusive": "2026-11-09",
+     "filters": {
+      "channel": "demo",
+      "platform": ""
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": ""
+    },
+    "metrics": {
+     "query_id": "1c5a432dbb3a",
+     "groups": [
+      {
+       "version": "3.1",
+       "rated": 164,
+       "low": 17,
+       "missing": 0,
+       "rate": 10.37
+      },
+      {
+       "version": "3.2",
+       "rated": 246,
+       "low": 48,
+       "missing": 0,
+       "rate": 19.51
+      }
+     ],
+     "delta": 9.15,
+     "issues": [
+      {
+       "issue": "播放卡顿",
+       "counts": [
+        6,
+        24
+       ],
+       "shares": [
+        3.66,
+        9.76
+       ],
+       "delta": 6.1
+      },
+      {
+       "issue": "课程退款",
+       "counts": [
+        1,
+        4
+       ],
+       "shares": [
+        0.61,
+        1.63
+       ],
+       "delta": 1.02
+      },
+      {
+       "issue": "登录",
+       "counts": [
+        4,
+        8
+       ],
+       "shares": [
+        2.44,
+        3.25
+       ],
+       "delta": 0.81
+      },
+      {
+       "issue": "未分类",
+       "counts": [
+        1,
+        3
+       ],
+       "shares": [
+        0.61,
+        1.22
+       ],
+       "delta": 0.61
+      },
+      {
+       "issue": "通知",
+       "counts": [
+        1,
+        3
+       ],
+       "shares": [
+        0.61,
+        1.22
+       ],
+       "delta": 0.61
+      },
+      {
+       "issue": "离线下载",
+       "counts": [
+        4,
+        6
+       ],
+       "shares": [
+        2.44,
+        2.44
+       ],
+       "delta": 0.0
+      }
+     ],
+     "summary": {
+      "issue": "播放卡顿",
+      "change": 6.1,
+      "rest": 3.05
+     },
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        7.06,
+        16.54
+       ],
+       "rated": [
+        85,
+        127
+       ]
+      },
+      {
+       "platform": "iOS",
+       "rates": [
+        13.92,
+        22.69
+       ],
+       "rated": [
+        79,
+        119
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "全部平台 · 3.2 · 课程退款，共 4 条低分原文。",
+    "evidence": {
+     "total": 4,
+     "page": 1,
+     "evidence_filter_id": "be5f7acbb09603f7d036",
+     "filter": {
+      "snapshot_id": 1,
+      "label_version": "fixed-v1",
+      "version": "3.2",
+      "issue": "课程退款"
+     },
+     "rows": [
+      {
+       "id": 187,
+       "external_id": "593af65957de108336c9",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 1,
+       "posted_at": "2026-11-07T06:25:00",
+       "text": "申请退课，一周了还没退款。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 144,
+       "external_id": "02069b3906d0b9c42de0",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 2,
+       "posted_at": "2026-11-06T03:05:00",
+       "text": "退款进度在哪里看？一直没消息。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 55,
+       "external_id": "50b69fe992a9a6da3ee9",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 1,
+       "posted_at": "2026-11-05T03:34:00",
+       "text": "申请退课，一周了还没退款。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 307,
+       "external_id": "53d3648c7fdbae0b0083",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 2,
+       "posted_at": "2026-11-04T22:47:00",
+       "text": "退款进度在哪里看？一直没消息。",
+       "main_issue": "课程退款",
+       "tags": ""
+      }
+     ],
+     "query_id": "1c5a432dbb3a"
+    },
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+     "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?) AND anon_2.version = ? AND anon_2.main_issue = ?) AS anon_1",
+     "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) AND anon_1.version = ? AND anon_1.main_issue = ? ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "end_exclusive": "2026-11-09",
+     "evidence": {
+      "snapshot_id": 1,
+      "label_version": "fixed-v1",
+      "version": "3.2",
+      "issue": "课程退款"
+     }
+    },
+    "run_id": "55288027f37a41c58275de5675d52d0f",
+    "session_id": "492d40f7f3e447d6b0197443179f5b32",
+    "parent_id": null,
+    "question": "请找出3.2课程退款相关证据",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "3.1",
+        "3.2"
+       ],
+       "start": "2026-11-02",
+       "end_exclusive": "2026-11-09",
+       "filters": {
+        "channel": "demo",
+        "platform": ""
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 15,
+      "summary": {
+       "query_id": "1c5a432dbb3a",
+       "groups": [
+        {
+         "version": "3.1",
+         "rated": 164,
+         "low": 17,
+         "missing": 0,
+         "rate": 10.37
+        },
+        {
+         "version": "3.2",
+         "rated": 246,
+         "low": 48,
+         "missing": 0,
+         "rate": 19.51
+        }
+       ],
+       "delta": 9.15
+      }
+     },
+     {
+      "name": "find_evidence",
+      "elapsed_ms": 18,
+      "summary": {
+       "total": 4,
+       "filter": {
+        "snapshot_id": 1,
+        "label_version": "fixed-v1",
+        "version": "3.2",
+        "issue": "课程退款"
+       },
+       "evidence_filter_id": "be5f7acbb09603f7d036",
+       "revision_ids": [
+        187,
+        144,
+        55,
+        307
+       ]
+      }
+     }
+    ]
+   },
+   "ms": 94.84
+  },
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "evidence",
+     "platform": "keep"
+    },
+    "action": "evidence",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "3.1",
+      "3.2"
+     ],
+     "start": "2026-11-02",
+     "end_exclusive": "2026-11-09",
+     "filters": {
+      "channel": "demo",
+      "platform": ""
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": ""
+    },
+    "metrics": {
+     "query_id": "1c5a432dbb3a",
+     "groups": [
+      {
+       "version": "3.1",
+       "rated": 164,
+       "low": 17,
+       "missing": 0,
+       "rate": 10.37
+      },
+      {
+       "version": "3.2",
+       "rated": 246,
+       "low": 48,
+       "missing": 0,
+       "rate": 19.51
+      }
+     ],
+     "delta": 9.15,
+     "issues": [
+      {
+       "issue": "播放卡顿",
+       "counts": [
+        6,
+        24
+       ],
+       "shares": [
+        3.66,
+        9.76
+       ],
+       "delta": 6.1
+      },
+      {
+       "issue": "课程退款",
+       "counts": [
+        1,
+        4
+       ],
+       "shares": [
+        0.61,
+        1.63
+       ],
+       "delta": 1.02
+      },
+      {
+       "issue": "登录",
+       "counts": [
+        4,
+        8
+       ],
+       "shares": [
+        2.44,
+        3.25
+       ],
+       "delta": 0.81
+      },
+      {
+       "issue": "未分类",
+       "counts": [
+        1,
+        3
+       ],
+       "shares": [
+        0.61,
+        1.22
+       ],
+       "delta": 0.61
+      },
+      {
+       "issue": "通知",
+       "counts": [
+        1,
+        3
+       ],
+       "shares": [
+        0.61,
+        1.22
+       ],
+       "delta": 0.61
+      },
+      {
+       "issue": "离线下载",
+       "counts": [
+        4,
+        6
+       ],
+       "shares": [
+        2.44,
+        2.44
+       ],
+       "delta": 0.0
+      }
+     ],
+     "summary": {
+      "issue": "播放卡顿",
+      "change": 6.1,
+      "rest": 3.05
+     },
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        7.06,
+        16.54
+       ],
+       "rated": [
+        85,
+        127
+       ]
+      },
+      {
+       "platform": "iOS",
+       "rates": [
+        13.92,
+        22.69
+       ],
+       "rated": [
+        79,
+        119
+       ]
+      }
+     ],
+     "complete_week": true,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "全部平台 · 两版 · 课程退款，共 5 条低分原文。",
+    "evidence": {
+     "total": 5,
+     "page": 1,
+     "evidence_filter_id": "5e3924e58436e3cd30b3",
+     "filter": {
+      "snapshot_id": 1,
+      "label_version": "fixed-v1",
+      "version": "",
+      "issue": "课程退款"
+     },
+     "rows": [
+      {
+       "id": 59,
+       "external_id": "125c08cee59f064d3a39",
+       "version": "3.1",
+       "platform": "iOS",
+       "rating": 2,
+       "posted_at": "2026-11-08T15:53:00",
+       "text": "申请退课，一周了还没退款。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 187,
+       "external_id": "593af65957de108336c9",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 1,
+       "posted_at": "2026-11-07T06:25:00",
+       "text": "申请退课，一周了还没退款。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 144,
+       "external_id": "02069b3906d0b9c42de0",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 2,
+       "posted_at": "2026-11-06T03:05:00",
+       "text": "退款进度在哪里看？一直没消息。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 55,
+       "external_id": "50b69fe992a9a6da3ee9",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 1,
+       "posted_at": "2026-11-05T03:34:00",
+       "text": "申请退课，一周了还没退款。",
+       "main_issue": "课程退款",
+       "tags": ""
+      },
+      {
+       "id": 307,
+       "external_id": "53d3648c7fdbae0b0083",
+       "version": "3.2",
+       "platform": "iOS",
+       "rating": 2,
+       "posted_at": "2026-11-04T22:47:00",
+       "text": "退款进度在哪里看？一直没消息。",
+       "main_issue": "课程退款",
+       "tags": ""
+      }
+     ],
+     "query_id": "1c5a432dbb3a"
+    },
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+     "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?) AND anon_2.main_issue = ?) AS anon_1",
+     "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) AND anon_1.main_issue = ? ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "3.1",
+     "target": "3.2",
+     "start": "2026-11-02",
+     "end": "2026-11-08",
+     "platform": "",
+     "end_exclusive": "2026-11-09",
+     "evidence": {
+      "snapshot_id": 1,
+      "label_version": "fixed-v1",
+      "version": "",
+      "issue": "课程退款"
+     }
+    },
+    "run_id": "e927c6e7530c406f9496c7afcfefa817",
+    "session_id": "492d40f7f3e447d6b0197443179f5b32",
+    "parent_id": "55288027f37a41c58275de5675d52d0f",
+    "question": "改看两个版本的具体评论",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "3.1",
+        "3.2"
+       ],
+       "start": "2026-11-02",
+       "end_exclusive": "2026-11-09",
+       "filters": {
+        "channel": "demo",
+        "platform": ""
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 9,
+      "summary": {
+       "query_id": "1c5a432dbb3a",
+       "groups": [
+        {
+         "version": "3.1",
+         "rated": 164,
+         "low": 17,
+         "missing": 0,
+         "rate": 10.37
+        },
+        {
+         "version": "3.2",
+         "rated": 246,
+         "low": 48,
+         "missing": 0,
+         "rate": 19.51
+        }
+       ],
+       "delta": 9.15
+      }
+     },
+     {
+      "name": "find_evidence",
+      "elapsed_ms": 15,
+      "summary": {
+       "total": 5,
+       "filter": {
+        "snapshot_id": 1,
+        "label_version": "fixed-v1",
+        "version": "",
+        "issue": "课程退款"
+       },
+       "evidence_filter_id": "5e3924e58436e3cd30b3",
+       "revision_ids": [
+        59,
+        187,
+        144,
+        55,
+        307
+       ]
+      }
+     }
+    ]
+   },
+   "ms": 80.04
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/492d40f7f3e447d6b0197443179f5b32/runs",
+   200
+  ],
+  [
+   "POST",
+   "/sessions/492d40f7f3e447d6b0197443179f5b32/runs",
+   200
+  ]
+ ],
+ "ms": 177.66,
+ "tickets": {},
+ "receipts": []
+}

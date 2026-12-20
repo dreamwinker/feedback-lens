@@ -1,0 +1,67 @@
+{
+ "id": "X04",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "explain",
+     "platform": "keep"
+    },
+    "action": "explain",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "demo",
+      "label": "fixed-v1",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": true,
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "cutoff": "2026-12-19 23:22:32"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "请明确起止日期，例如 2026-11-02 至 2026-11-08。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "5e153026cb634a3fb8b81dd420b224e4",
+    "session_id": "4afeac919f0e4e6c8160389f30f5caa8",
+    "parent_id": null,
+    "question": "苹果截取五天后差评增量主要集中于哪类",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请明确起止日期，例如 2026-11-02 至 2026-11-08。"
+      }
+     }
+    ]
+   },
+   "ms": 48.8
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/4afeac919f0e4e6c8160389f30f5caa8/runs",
+   200
+  ]
+ ],
+ "ms": 50.73,
+ "tickets": {},
+ "receipts": []
+}

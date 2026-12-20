@@ -1,0 +1,10 @@
+........F..                                                              [100%]
+================================== FAILURES ===================================
+________________________________ test_actions _________________________________
+tests\test_a6.py:173: in test_actions
+    assert len(ids)==10
+E   assert 31 == 10
+E    +  where 31 = len([10, 34, 46, 60, 74, 95, ...])
+=========================== short test summary info ===========================
+FAILED tests/test_a6.py::test_actions - assert 31 == 10
+1 failed, 10 passed in 8.78s

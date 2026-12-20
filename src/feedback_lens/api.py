@@ -32,6 +32,9 @@ def create_app(engine=None, planner=None):
         TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"]
     )
     planner = planner or configured_planner()
+    from .analysis_api import routes as analysis_routes
+
+    app.include_router(analysis_routes(db))
     app.include_router(routes(db, planner))
     app.include_router(topic_routes(db))
     app.include_router(report_routes(db, templates))
@@ -40,6 +43,10 @@ def create_app(engine=None, planner=None):
 
     @app.exception_handler(RequestValidationError)
     async def validation_error(request, exc):
+        if any("特殊评论与所选意图冲突" in e["msg"] for e in exc.errors()):
+            return JSONResponse(
+                {"detail": "特殊评论与所选意图冲突，请选择相同意图或全部。"}, status_code=422
+            )
         return JSONResponse({"detail": "请检查两个不同版本、快照和起止日期"}, status_code=422)
 
     @app.exception_handler(csv.Error)
@@ -74,6 +81,22 @@ def create_app(engine=None, planner=None):
             request=request, name="discovery.html", context={"catalog": jsonable_encoder(data)}
         )
 
+    from .analytics.ratings import AnalysisScope, read
+
+    @app.get("/analysis")
+    def analysis(request: Request):
+        with db.connect() as c:
+            return templates.TemplateResponse(
+                request=request,
+                name="analysis.html",
+                context={"catalog": jsonable_encoder(catalog(c))},
+            )
+
+    @app.post("/ratings")
+    def ratings(scope: AnalysisScope, page: int = Query(1, ge=1)):
+        with db.connect() as c:
+            return read(c, scope, page)
+
     @app.post("/compare")
     def metrics(scope: Scope):
         with db.connect() as conn:
@@ -102,15 +125,35 @@ def create_app(engine=None, planner=None):
             raise ValueError("字段映射含未知目标列")
         return mapping
 
+    def provenance(value):
+        from feedback_lens.ingest.source import Source
+
+        if not value:
+            return None
+        try:
+            return Source.model_validate_json(value).model_dump(mode="json")
+        except ValueError:
+            raise ValueError(
+                "来源声明无效：完整数据需可信时区、精确时间、连续覆盖且未经抽稀或清洗"
+            ) from None
+
     @app.post("/imports/preview")
-    def preview(file: bytes = File(), mapping: str = Form("{}")):
+    def preview(file: bytes = File(), mapping: str = Form("{}"), source: str = Form("")):
         with db.connect() as conn:
-            return prepare(conn, file, columns(mapping)).public()
+            return prepare(conn, file, columns(mapping), provenance(source)).public()
 
     @app.post("/imports/{token}/confirm")
-    def commit(request: Request, token: str, file: bytes = File(), mapping: str = Form("{}")):
+    def commit(
+        request: Request,
+        token: str,
+        file: bytes = File(),
+        mapping: str = Form("{}"),
+        source: str = Form(""),
+    ):
         if request.headers.get("X-Lens-Confirm") != "1":
             return JSONResponse({"detail": "请在本地工作台确认"}, status_code=403)
-        return {"snapshot_id": confirm(db, file, columns(mapping), token)}
+        return {
+            "snapshot_id": confirm(db, file, columns(mapping), token, source=provenance(source))
+        }
 
     return app

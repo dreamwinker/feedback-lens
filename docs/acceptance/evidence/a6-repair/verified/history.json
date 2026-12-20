@@ -1,0 +1,1668 @@
+{
+ "simulated": true,
+ "views": {
+  "1cec1c84a1194449859fbf122008df8c": {
+   "prediction": {
+    "H": 11,
+    "D": 7,
+    "C": 2,
+    "done": 9,
+    "failed": 1,
+    "reviewed": 0,
+    "uncertain": 2,
+    "pending": 1,
+    "unknown": 4,
+    "rate": 28.57
+   },
+   "human": {
+    "H": 11,
+    "D": 0,
+    "C": 0,
+    "done": 9,
+    "failed": 1,
+    "reviewed": 0,
+    "uncertain": 0,
+    "pending": 1,
+    "unknown": 11,
+    "rate": null
+   },
+   "merged": {
+    "H": 11,
+    "D": 7,
+    "C": 2,
+    "done": 9,
+    "failed": 1,
+    "reviewed": 0,
+    "uncertain": 2,
+    "pending": 1,
+    "unknown": 4,
+    "rate": 28.57
+   }
+  },
+  "a398046eb1ab41cca57fe54f18dc93eb": {
+   "prediction": {
+    "H": 11,
+    "D": 9,
+    "C": 4,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 0,
+    "uncertain": 2,
+    "pending": 0,
+    "unknown": 2,
+    "rate": 44.44
+   },
+   "human": {
+    "H": 11,
+    "D": 0,
+    "C": 0,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 0,
+    "uncertain": 0,
+    "pending": 0,
+    "unknown": 11,
+    "rate": null
+   },
+   "merged": {
+    "H": 11,
+    "D": 9,
+    "C": 4,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 0,
+    "uncertain": 2,
+    "pending": 0,
+    "unknown": 2,
+    "rate": 44.44
+   }
+  },
+  "5ac7c82737b94c6299ab53e1202784a7": {
+   "prediction": {
+    "H": 11,
+    "D": 9,
+    "C": 4,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 1,
+    "uncertain": 2,
+    "pending": 0,
+    "unknown": 2,
+    "rate": 44.44
+   },
+   "human": {
+    "H": 11,
+    "D": 1,
+    "C": 0,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 1,
+    "uncertain": 0,
+    "pending": 0,
+    "unknown": 10,
+    "rate": 0.0
+   },
+   "merged": {
+    "H": 11,
+    "D": 9,
+    "C": 3,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 1,
+    "uncertain": 2,
+    "pending": 0,
+    "unknown": 2,
+    "rate": 33.33
+   }
+  },
+  "7bcfd1103c664124b852c8b5c2e7f3a3": {
+   "prediction": {
+    "H": 11,
+    "D": 9,
+    "C": 4,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 0,
+    "uncertain": 2,
+    "pending": 0,
+    "unknown": 2,
+    "rate": 44.44
+   },
+   "human": {
+    "H": 11,
+    "D": 0,
+    "C": 0,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 0,
+    "uncertain": 0,
+    "pending": 0,
+    "unknown": 11,
+    "rate": null
+   },
+   "merged": {
+    "H": 11,
+    "D": 9,
+    "C": 4,
+    "done": 11,
+    "failed": 0,
+    "reviewed": 0,
+    "uncertain": 2,
+    "pending": 0,
+    "unknown": 2,
+    "rate": 44.44
+   }
+  }
+ },
+ "before": {
+  "owner": "0fd783d00b374d65891e94fb4c5cf806",
+  "cutoff": 0,
+  "columns": {
+   "original": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "1cec1c84a1194449859fbf122008df8c",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "c8ad764defa98f95db052e9a13211a9ceed5fa22fa648054b25ed8bf244b2e01",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       11
+      ],
+      "total": 11,
+      "rated": 11,
+      "missing": 0,
+      "low": 0,
+      "high": 11,
+      "score": 55,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 11,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 11,
+     "D": 7,
+     "C": 2,
+     "done": 9,
+     "failed": 1,
+     "reviewed": 0,
+     "uncertain": 2,
+     "pending": 1,
+     "unknown": 4,
+     "rate": 28.57
+    },
+    "count": 2,
+    "page": 1,
+    "rows": [
+     {
+      "id": 2,
+      "batch_id": 1,
+      "external_id": "r1",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:01:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "视频卡住",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "视频卡住",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     },
+     {
+      "id": 1,
+      "batch_id": 1,
+      "external_id": "r0",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:00:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "播放失败",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "播放失败",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     }
+    ],
+    "ranking": [],
+    "removed": 0,
+    "matched_removed": 0
+   },
+   "scenario": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "1cec1c84a1194449859fbf122008df8c",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "d0a9993a20a7263041eecf5b353941e0e972803217e9e29bfc4a133dabbd8a2f",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      "total": 6,
+      "rated": 6,
+      "missing": 0,
+      "low": 0,
+      "high": 6,
+      "score": 30,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 6,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 6,
+     "D": 2,
+     "C": 2,
+     "done": 4,
+     "failed": 1,
+     "reviewed": 0,
+     "uncertain": 2,
+     "pending": 1,
+     "unknown": 4,
+     "rate": 100.0
+    },
+    "count": 2,
+    "page": 1,
+    "rows": [
+     {
+      "id": 2,
+      "batch_id": 1,
+      "external_id": "r1",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:01:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "视频卡住",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "视频卡住",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     },
+     {
+      "id": 1,
+      "batch_id": 1,
+      "external_id": "r0",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:00:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "播放失败",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "播放失败",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     }
+    ],
+    "ranking": [],
+    "removed": 5,
+    "matched_removed": 0
+   },
+   "human": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "1cec1c84a1194449859fbf122008df8c",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "c8ad764defa98f95db052e9a13211a9ceed5fa22fa648054b25ed8bf244b2e01",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       11
+      ],
+      "total": 11,
+      "rated": 11,
+      "missing": 0,
+      "low": 0,
+      "high": 11,
+      "score": 55,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 11,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 11,
+     "D": 7,
+     "C": 2,
+     "done": 9,
+     "failed": 1,
+     "reviewed": 0,
+     "uncertain": 2,
+     "pending": 1,
+     "unknown": 4,
+     "rate": 28.57
+    },
+    "count": 2,
+    "page": 1,
+    "rows": [
+     {
+      "id": 2,
+      "batch_id": 1,
+      "external_id": "r1",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:01:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "视频卡住",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "视频卡住",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     },
+     {
+      "id": 1,
+      "batch_id": 1,
+      "external_id": "r0",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:00:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "播放失败",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "播放失败",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     }
+    ],
+    "ranking": [],
+    "removed": 0,
+    "matched_removed": 0
+   }
+  },
+  "sets": {
+   "original": [],
+   "scenario": [],
+   "human": []
+  },
+  "checksum": "cbc164b9b048875e2562e85784a6006587c4e51a55fd2a74c650be210aacd878",
+  "projection_version": 2,
+  "scope": {
+   "snapshot_id": 1,
+   "mode": "all",
+   "versions": [],
+   "start": null,
+   "end": null,
+   "platform": "",
+   "label_version": null,
+   "stars": [
+    5
+   ],
+   "release": "1cec1c84a1194449859fbf122008df8c",
+   "view": "merged",
+   "topic": "",
+   "intent": "投诉",
+   "flag": ""
+  }
+ },
+ "after": {
+  "owner": "0fd783d00b374d65891e94fb4c5cf806",
+  "cutoff": 1,
+  "columns": {
+   "original": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "5ac7c82737b94c6299ab53e1202784a7",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "2233a5cdf5142b75372b78d312795b9568230d4ac76a6cb8221216140f9a9c78",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       11
+      ],
+      "total": 11,
+      "rated": 11,
+      "missing": 0,
+      "low": 0,
+      "high": 11,
+      "score": 55,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 11,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 11,
+     "D": 9,
+     "C": 3,
+     "done": 11,
+     "failed": 0,
+     "reviewed": 1,
+     "uncertain": 2,
+     "pending": 0,
+     "unknown": 2,
+     "rate": 33.33
+    },
+    "count": 3,
+    "page": 1,
+    "rows": [
+     {
+      "id": 11,
+      "batch_id": 1,
+      "external_id": "r10",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:10:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "登录报错",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "登录报错",
+          "topic": "登录",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     },
+     {
+      "id": 10,
+      "batch_id": 1,
+      "external_id": "r9",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:09:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "付款失败",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "付款失败",
+          "topic": "付费",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": [
+        "模拟超时"
+       ]
+      }
+     },
+     {
+      "id": 2,
+      "batch_id": 1,
+      "external_id": "r1",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:01:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "视频卡住",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "视频卡住",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     }
+    ],
+    "ranking": [],
+    "removed": 0,
+    "matched_removed": 0
+   },
+   "scenario": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "5ac7c82737b94c6299ab53e1202784a7",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "2b1907dd1fbb6c86fa9d52431ffd14a34dc464389009bc1def84a5caa101e4b1",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      "total": 6,
+      "rated": 6,
+      "missing": 0,
+      "low": 0,
+      "high": 6,
+      "score": 30,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 6,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 6,
+     "D": 4,
+     "C": 3,
+     "done": 6,
+     "failed": 0,
+     "reviewed": 1,
+     "uncertain": 2,
+     "pending": 0,
+     "unknown": 2,
+     "rate": 75.0
+    },
+    "count": 3,
+    "page": 1,
+    "rows": [
+     {
+      "id": 11,
+      "batch_id": 1,
+      "external_id": "r10",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:10:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "登录报错",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "登录报错",
+          "topic": "登录",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     },
+     {
+      "id": 10,
+      "batch_id": 1,
+      "external_id": "r9",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:09:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "付款失败",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "付款失败",
+          "topic": "付费",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": [
+        "模拟超时"
+       ]
+      }
+     },
+     {
+      "id": 2,
+      "batch_id": 1,
+      "external_id": "r1",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:01:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "视频卡住",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "视频卡住",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     }
+    ],
+    "ranking": [],
+    "removed": 5,
+    "matched_removed": 0
+   },
+   "human": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "5ac7c82737b94c6299ab53e1202784a7",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "excluded": [],
+    "hash": "2b1907dd1fbb6c86fa9d52431ffd14a34dc464389009bc1def84a5caa101e4b1",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      "total": 6,
+      "rated": 6,
+      "missing": 0,
+      "low": 0,
+      "high": 6,
+      "score": 30,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 6,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 6,
+     "D": 4,
+     "C": 3,
+     "done": 6,
+     "failed": 0,
+     "reviewed": 1,
+     "uncertain": 2,
+     "pending": 0,
+     "unknown": 2,
+     "rate": 75.0
+    },
+    "count": 3,
+    "page": 1,
+    "rows": [
+     {
+      "id": 11,
+      "batch_id": 1,
+      "external_id": "r10",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:10:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "登录报错",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "登录报错",
+          "topic": "登录",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     },
+     {
+      "id": 10,
+      "batch_id": 1,
+      "external_id": "r9",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:09:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "付款失败",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "付款失败",
+          "topic": "付费",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": [
+        "模拟超时"
+       ]
+      }
+     },
+     {
+      "id": 2,
+      "batch_id": 1,
+      "external_id": "r1",
+      "version": "3.2",
+      "posted_at": "2026-11-05T15:01:00",
+      "platform": "iOS",
+      "rating": 5,
+      "language": "zh",
+      "text": "视频卡住",
+      "main_issue": null,
+      "manifest": {
+       "name": "合成对照",
+       "precision": "minute",
+       "zone": "Asia/Shanghai",
+       "complete": true,
+       "sampled": false,
+       "cleaned": false,
+       "start": "2026-11-02T00:00:00",
+       "end": "2026-11-09T00:00:00",
+       "file_key": ""
+      },
+      "analysis": {
+       "state": "done",
+       "doc": {
+        "opinions": [
+         {
+          "quote": "视频卡住",
+          "topic": "播放",
+          "intent": "投诉",
+          "start": 0,
+          "end": 4,
+          "object": "本应用",
+          "speaker": "本人",
+          "time": "当前",
+          "negated": false,
+          "sentiment": "负向",
+          "reason": ""
+         }
+        ],
+        "flags": []
+       },
+       "flags": [
+        "高星投诉"
+       ],
+       "source": "候选",
+       "errors": []
+      }
+     }
+    ],
+    "ranking": [],
+    "removed": 5,
+    "matched_removed": 0
+   }
+  },
+  "sets": {
+   "original": [],
+   "scenario": [],
+   "human": []
+  },
+  "checksum": "cc9b561fa8977b0c4ad3e5b74948b88e20a67058d2f0e8009f5e2829e543e24d"
+ },
+ "exported": {
+  "owner": "0fd783d00b374d65891e94fb4c5cf806",
+  "cutoff": 0,
+  "columns": {
+   "original": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "1cec1c84a1194449859fbf122008df8c",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "hash": "c8ad764defa98f95db052e9a13211a9ceed5fa22fa648054b25ed8bf244b2e01",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       11
+      ],
+      "total": 11,
+      "rated": 11,
+      "missing": 0,
+      "low": 0,
+      "high": 11,
+      "score": 55,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 11,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 11,
+     "D": 7,
+     "C": 2,
+     "done": 9,
+     "failed": 1,
+     "reviewed": 0,
+     "uncertain": 2,
+     "pending": 1,
+     "unknown": 4,
+     "rate": 28.57
+    },
+    "count": 2,
+    "page": 1,
+    "ranking": [],
+    "removed": 0,
+    "matched_removed": 0
+   },
+   "scenario": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "1cec1c84a1194449859fbf122008df8c",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "hash": "d0a9993a20a7263041eecf5b353941e0e972803217e9e29bfc4a133dabbd8a2f",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       6
+      ],
+      "total": 6,
+      "rated": 6,
+      "missing": 0,
+      "low": 0,
+      "high": 6,
+      "score": 30,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 6,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 6,
+     "D": 2,
+     "C": 2,
+     "done": 4,
+     "failed": 1,
+     "reviewed": 0,
+     "uncertain": 2,
+     "pending": 1,
+     "unknown": 4,
+     "rate": 100.0
+    },
+    "count": 2,
+    "page": 1,
+    "ranking": [],
+    "removed": 5,
+    "matched_removed": 0
+   },
+   "human": {
+    "kind": "ratings.v1",
+    "scope": {
+     "snapshot_id": 1,
+     "mode": "all",
+     "versions": [],
+     "start": null,
+     "end": null,
+     "platform": "",
+     "label_version": null,
+     "stars": [
+      5
+     ],
+     "release": "1cec1c84a1194449859fbf122008df8c",
+     "view": "merged",
+     "topic": "",
+     "intent": "投诉",
+     "flag": ""
+    },
+    "app": "learn",
+    "channel": "replay",
+    "label": "fixed-v1",
+    "hash": "c8ad764defa98f95db052e9a13211a9ceed5fa22fa648054b25ed8bf244b2e01",
+    "unknown": 0,
+    "groups": [
+     {
+      "version": "全部",
+      "bins": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       11
+      ],
+      "total": 11,
+      "rated": 11,
+      "missing": 0,
+      "low": 0,
+      "high": 11,
+      "score": 55,
+      "mean": 5.0,
+      "low_rate": 0.0,
+      "shares": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       100.0
+      ],
+      "hit": 11,
+      "share": 100.0
+     }
+    ],
+    "delta": null,
+    "share_delta": null,
+    "issues": {},
+    "semantic": {
+     "H": 11,
+     "D": 7,
+     "C": 2,
+     "done": 9,
+     "failed": 1,
+     "reviewed": 0,
+     "uncertain": 2,
+     "pending": 1,
+     "unknown": 4,
+     "rate": 28.57
+    },
+    "count": 2,
+    "page": 1,
+    "ranking": [],
+    "removed": 0,
+    "matched_removed": 0
+   }
+  },
+  "checksum": "cbc164b9b048875e2562e85784a6006587c4e51a55fd2a74c650be210aacd878",
+  "projection_version": 2,
+  "scope": {
+   "snapshot_id": 1,
+   "mode": "all",
+   "versions": [],
+   "start": null,
+   "end": null,
+   "platform": "",
+   "label_version": null,
+   "stars": [
+    5
+   ],
+   "release": "1cec1c84a1194449859fbf122008df8c",
+   "view": "merged",
+   "topic": "",
+   "intent": "投诉",
+   "flag": ""
+  }
+ },
+ "verified": true
+}

@@ -1,0 +1,255 @@
+{
+ "id": "N18",
+ "turns": [
+  {
+   "allowed": [
+    "keep",
+    "all",
+    "Android",
+    "iOS"
+   ],
+   "sent": true,
+   "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 358,
+    "total_tokens": 368,
+    "prompt_tokens_details": {
+     "cached_tokens": 336
+    }
+   },
+   "raw": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"action\":\"explain\",\"platform\":\"all\"}"
+     }
+    }
+   ],
+   "run": {
+    "model": "qwen2.5-0.5b-instruct-q5_k_m",
+    "model_requests": 1,
+    "budget": 8,
+    "model_ms": 758,
+    "proposal": {
+     "action": "explain",
+     "platform": "all"
+    },
+    "correction": "按用户明确的查数或筛选要求使用版本对比",
+    "action": "compare",
+    "platform_correction": "按用户问句和已确认筛选限定单一平台",
+    "plan": {
+     "snapshot_id": 1,
+     "app_id": "learn",
+     "versions": [
+      "3.2",
+      "3.1"
+     ],
+     "start": "2026-11-04",
+     "end_exclusive": "2026-11-09",
+     "filters": {
+      "channel": "demo",
+      "platform": "Android"
+     },
+     "metric": "low_rating_rate",
+     "group_by": [
+      "version"
+     ]
+    },
+    "scope": {
+     "snapshot_id": 1,
+     "base": "3.2",
+     "target": "3.1",
+     "start": "2026-11-04",
+     "end": "2026-11-08",
+     "platform": "Android"
+    },
+    "metrics": {
+     "query_id": "698e516b3be4",
+     "groups": [
+      {
+       "version": "3.2",
+       "rated": 86,
+       "low": 14,
+       "missing": 0,
+       "rate": 16.28
+      },
+      {
+       "version": "3.1",
+       "rated": 65,
+       "low": 5,
+       "missing": 0,
+       "rate": 7.69
+      }
+     ],
+     "delta": -8.59,
+     "issues": [
+      {
+       "issue": "播放卡顿",
+       "counts": [
+        8,
+        3
+       ],
+       "shares": [
+        9.3,
+        4.62
+       ],
+       "delta": -4.69
+      },
+      {
+       "issue": "未分类",
+       "counts": [
+        1,
+        0
+       ],
+       "shares": [
+        1.16,
+        0.0
+       ],
+       "delta": -1.16
+      },
+      {
+       "issue": "离线下载",
+       "counts": [
+        1,
+        0
+       ],
+       "shares": [
+        1.16,
+        0.0
+       ],
+       "delta": -1.16
+      },
+      {
+       "issue": "通知",
+       "counts": [
+        1,
+        0
+       ],
+       "shares": [
+        1.16,
+        0.0
+       ],
+       "delta": -1.16
+      },
+      {
+       "issue": "登录",
+       "counts": [
+        3,
+        2
+       ],
+       "shares": [
+        3.49,
+        3.08
+       ],
+       "delta": -0.41
+      }
+     ],
+     "summary": {
+      "issue": "播放卡顿",
+      "change": -4.69,
+      "rest": -3.9
+     },
+     "unknown": 0,
+     "warnings": [],
+     "platforms": [
+      {
+       "platform": "Android",
+       "rates": [
+        16.28,
+        7.69
+       ],
+       "rated": [
+        86,
+        65
+       ]
+      }
+     ],
+     "complete_week": false,
+     "checked": true
+    },
+    "status": "completed",
+    "answer": "低分率从 3.2 版 14/86（16.28%） 到 3.1 版 5/65（7.69%），变化 -8.59 个百分点。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+     "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+     "SELECT review_revisions.id FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.platform = ? LIMIT ? OFFSET ?",
+     "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL) AND review_revisions.platform = ?) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+    ],
+    "sql_parameters": {
+     "snapshot_id": 1,
+     "base": "3.2",
+     "target": "3.1",
+     "start": "2026-11-04",
+     "end": "2026-11-08",
+     "platform": "Android",
+     "end_exclusive": "2026-11-09"
+    },
+    "run_id": "95d7d84f9d82424f8ceb1ec956dd98a9",
+    "session_id": "f73c4891072448c8831007c1e7ac8495",
+    "parent_id": null,
+    "question": "安卓从3.2反查3.1的低分率和差值",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "snapshot_id": 1,
+       "app_id": "learn",
+       "versions": [
+        "3.2",
+        "3.1"
+       ],
+       "start": "2026-11-04",
+       "end_exclusive": "2026-11-09",
+       "filters": {
+        "channel": "demo",
+        "platform": "Android"
+       },
+       "metric": "low_rating_rate",
+       "group_by": [
+        "version"
+       ]
+      }
+     },
+     {
+      "name": "query_metrics",
+      "elapsed_ms": 12,
+      "summary": {
+       "query_id": "698e516b3be4",
+       "groups": [
+        {
+         "version": "3.2",
+         "rated": 86,
+         "low": 14,
+         "missing": 0,
+         "rate": 16.28
+        },
+        {
+         "version": "3.1",
+         "rated": 65,
+         "low": 5,
+         "missing": 0,
+         "rate": 7.69
+        }
+       ],
+       "delta": -8.59
+      }
+     }
+    ]
+   },
+   "ms": 824.72
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/f73c4891072448c8831007c1e7ac8495/runs",
+   200
+  ]
+ ],
+ "ms": 826.62,
+ "tickets": {},
+ "receipts": []
+}

@@ -1,0 +1,2178 @@
+[
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看满分评价",
+  "expected": [
+   64,
+   85
+  ],
+  "hits": [
+   64,
+   85
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看未打星的评价",
+  "expected": [
+   0,
+   0
+  ],
+  "hits": [
+   0,
+   0
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [0]（0 表示无评分）0/200 0.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [0]（0 表示无评分）0/300 0.0%。占比变化 +0 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看去除差评的评价",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请明确要保留的星级或评分档。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看正文包含差评的评价",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "正文关键词不能作为实际评分，请单独指定星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看1星比2星多多少",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "星级间比较与合计不同，请分开查各星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看评分为 4 或 5 的评论",
+  "expected": [
+   120,
+   157
+  ],
+  "hits": [
+   120,
+   157
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "只看两星",
+  "expected": [
+   11,
+   21
+  ],
+  "hits": [
+   11,
+   21
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [2]（0 表示无评分）11/200 5.5%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [2]（0 表示无评分）21/300 7.0%。占比变化 +1.5 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "一星和二星合计占比",
+  "expected": null,
+  "hits": [],
+  "status": "completed",
+  "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   200,
+   202
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": true,
+  "q": "查看登录原文",
+  "expected": null,
+  "hits": [],
+  "status": "completed",
+  "answer": "全部平台 · 两版 · 登录，共 13 条低分原文。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   200,
+   202
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "1分到2分",
+  "expected": [
+   20,
+   54
+  ],
+  "hits": [
+   20,
+   54
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [1, 2]（0 表示无评分）20/200 10.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [1, 2]（0 表示无评分）54/300 18.0%。占比变化 +8 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看评分是五或四",
+  "expected": [
+   120,
+   157
+  ],
+  "hits": [
+   120,
+   157
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看五颗星与四星",
+  "expected": [
+   120,
+   157
+  ],
+  "hits": [
+   120,
+   157
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看没打星的评论",
+  "expected": [
+   0,
+   0
+  ],
+  "hits": [
+   0,
+   0
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [0]（0 表示无评分）0/200 0.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [0]（0 表示无评分）0/300 0.0%。占比变化 +0 个百分点",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "不算低分的评论",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请明确要保留的星级或评分档。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看提及差评的留言",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "正文关键词不能作为实际评分，请单独指定星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "两星和一星相差几条",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "星级间比较与合计不同，请分开查各星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看表扬",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析选择已发布语义版本。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看投诉",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析选择已发布语义版本。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看刷屏",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析页选择相应的语义或质量条件。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看热门反馈",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请说明要比较低分率、拆解主问题，还是查看低分原文。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看评分为4或6",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请为组合中的每个数字注明评分单位。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "confirmed",
+  "core": false,
+  "q": "只看安卓的建议",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析页选择相应的语义或质量条件。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看满分评价",
+  "expected": [
+   64,
+   85
+  ],
+  "hits": [
+   64,
+   85
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看未打星的评价",
+  "expected": [
+   0,
+   0
+  ],
+  "hits": [
+   0,
+   0
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [0]（0 表示无评分）0/200 0.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [0]（0 表示无评分）0/300 0.0%。占比变化 +0 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看去除差评的评价",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请明确要保留的星级或评分档。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看正文包含差评的评价",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "正文关键词不能作为实际评分，请单独指定星级。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看1星比2星多多少",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "星级间比较与合计不同，请分开查各星级。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看评分为 4 或 5 的评论",
+  "expected": [
+   120,
+   157
+  ],
+  "hits": [
+   120,
+   157
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "只看两星",
+  "expected": [
+   11,
+   21
+  ],
+  "hits": [
+   11,
+   21
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [2]（0 表示无评分）11/200 5.5%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [2]（0 表示无评分）21/300 7.0%。占比变化 +1.5 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "一星和二星合计占比",
+  "expected": null,
+  "hits": [],
+  "status": "completed",
+  "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   200,
+   202
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   6,
+   3,
+   3,
+   10,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": true,
+  "q": "查看登录原文",
+  "expected": null,
+  "hits": [],
+  "status": "completed",
+  "answer": "全部平台 · 两版 · 登录，共 13 条低分原文。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   200,
+   202
+  ],
+  "before": [
+   6,
+   3,
+   3,
+   10,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "1分到2分",
+  "expected": [
+   20,
+   54
+  ],
+  "hits": [
+   20,
+   54
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [1, 2]（0 表示无评分）20/200 10.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [1, 2]（0 表示无评分）54/300 18.0%。占比变化 +8 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看评分是五或四",
+  "expected": [
+   120,
+   157
+  ],
+  "hits": [
+   120,
+   157
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看五颗星与四星",
+  "expected": [
+   120,
+   157
+  ],
+  "hits": [
+   120,
+   157
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [4, 5]（0 表示无评分）120/200 60.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [4, 5]（0 表示无评分）157/300 52.33%。占比变化 -7.67 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看没打星的评论",
+  "expected": [
+   0,
+   0
+  ],
+  "hits": [
+   0,
+   0
+  ],
+  "status": "completed",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [0]（0 表示无评分）0/200 0.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [0]（0 表示无评分）0/300 0.0%。占比变化 +0 个百分点",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "不算低分的评论",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请明确要保留的星级或评分档。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看提及差评的留言",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "正文关键词不能作为实际评分，请单独指定星级。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "两星和一星相差几条",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "星级间比较与合计不同，请分开查各星级。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看表扬",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析选择已发布语义版本。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看投诉",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析选择已发布语义版本。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看刷屏",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析页选择相应的语义或质量条件。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看热门反馈",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请说明要比较低分率、拆解主问题，还是查看低分原文。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看评分为4或6",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请为组合中的每个数字注明评分单位。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "follow",
+  "core": false,
+  "q": "只看安卓的建议",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析页选择相应的语义或质量条件。",
+  "calls": 0,
+  "prior_calls": 0,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看满分评价",
+  "expected": [
+   149
+  ],
+  "hits": [
+   149
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [5]（0 表示无评分）149/500 29.8%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看未打星的评价",
+  "expected": [
+   0
+  ],
+  "hits": [
+   0
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [0]（0 表示无评分）0/500 0.0%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看去除差评的评价",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请明确要保留的星级或评分档。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看正文包含差评的评价",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "正文关键词不能作为实际评分，请单独指定星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看1星比2星多多少",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "星级间比较与合计不同，请分开查各星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看评分为 4 或 5 的评论",
+  "expected": [
+   277
+  ],
+  "hits": [
+   277
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [4, 5]（0 表示无评分）277/500 55.4%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": true,
+  "q": "只看两星",
+  "expected": [
+   32
+  ],
+  "hits": [
+   32
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [2]（0 表示无评分）32/500 6.4%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "1分到2分",
+  "expected": [
+   74
+  ],
+  "hits": [
+   74
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [1, 2]（0 表示无评分）74/500 14.8%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看评分是五或四",
+  "expected": [
+   277
+  ],
+  "hits": [
+   277
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [4, 5]（0 表示无评分）277/500 55.4%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看五颗星与四星",
+  "expected": [
+   277
+  ],
+  "hits": [
+   277
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [4, 5]（0 表示无评分）277/500 55.4%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看没打星的评论",
+  "expected": [
+   0
+  ],
+  "hits": [
+   0
+  ],
+  "status": "completed",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [0]（0 表示无评分）0/500 0.0%",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "不算低分的评论",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请明确要保留的星级或评分档。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看提及差评的留言",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "正文关键词不能作为实际评分，请单独指定星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "两星和一星相差几条",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "星级间比较与合计不同，请分开查各星级。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看表扬",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析选择已发布语义版本。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看投诉",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析选择已发布语义版本。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看刷屏",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析页选择相应的语义或质量条件。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看热门反馈",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在分析页明确星级、评分分布或已发布的意见条件。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看评分为4或6",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请为组合中的每个数字注明评分单位。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "entry": "analysis",
+  "core": false,
+  "q": "只看安卓的建议",
+  "expected": null,
+  "hits": [],
+  "status": "needs_input",
+  "answer": "请在评论分析页选择相应的语义或质量条件。",
+  "calls": 0,
+  "prior_calls": null,
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "after": [
+   8,
+   4,
+   4,
+   20,
+   0,
+   0
+  ],
+  "ok": true
+ }
+]

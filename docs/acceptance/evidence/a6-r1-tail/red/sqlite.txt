@@ -1,0 +1,24 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+_______________________________ test_invariance _______________________________
+tests\test_a6_tail.py:32: in test_invariance
+    assert all(r["route"]=="clarify" for r in rows)
+E   assert False
+E    +  where False = all(<generator object test_invariance.<locals>.<genexpr> at 0x000001C671A3A0C0>)
+____________________________ test_coverage[False] _____________________________
+tests\test_a6_tail.py:65: in test_coverage
+    assert all(r["ok"] for r in rows),[r["q"] for r in rows if not r["ok"]]
+E   AssertionError: ['查看差评和热门反馈', '查一下差评和热门反馈', '查看有广告的差评', '查看差评率和点赞数', '差评和热门反馈', '有广告的差评', ...]
+E   assert False
+E    +  where False = all(<generator object test_coverage.<locals>.<genexpr> at 0x000001C671DA2190>)
+_____________________________ test_coverage[True] _____________________________
+tests\test_a6_tail.py:65: in test_coverage
+    assert all(r["ok"] for r in rows),[r["q"] for r in rows if not r["ok"]]
+E   AssertionError: ['查看差评和热门反馈', '查一下差评和热门反馈', '查看有广告的差评', '查看差评率和点赞数', '差评和热门反馈', '有广告的差评', ...]
+E   assert False
+E    +  where False = all(<generator object test_coverage.<locals>.<genexpr> at 0x000001C671C572A0>)
+=========================== short test summary info ===========================
+FAILED tests/test_a6_tail.py::test_invariance - assert False
+FAILED tests/test_a6_tail.py::test_coverage[False] - AssertionError: ['查看差...
+FAILED tests/test_a6_tail.py::test_coverage[True] - AssertionError: ['查看差...
+3 failed in 40.89s

@@ -208,3 +208,42 @@ jobs = Table(
         "(status='running' AND token IS NOT NULL AND lease_until IS NOT NULL) OR (status!='running' AND token IS NULL AND lease_until IS NULL)"
     ),
 )
+
+# 批次的来源声明不会随着快照继承而改变。
+origins = Table(
+    "revision_sources",
+    metadata,
+    Column("batch_id", ForeignKey("import_batches.id"), primary_key=True),
+    Column("manifest", JSON, nullable=False),
+)
+artifacts = Table(
+    "analysis_records",
+    metadata,
+    Column("id", String(32), primary_key=True),
+    Column("snapshot_id", ForeignKey("snapshots.id"), nullable=False),
+    Column("kind", String(30), nullable=False),
+    Column("created", DateTime, nullable=False),
+    Column("body", JSON, nullable=False),
+)
+tasks = Table(
+    "semantic_work",
+    metadata,
+    Column("run_id", ForeignKey("analysis_records.id"), primary_key=True),
+    Column("revision_id", ForeignKey("review_revisions.id"), primary_key=True),
+    Column("state", String(20), nullable=False),
+    Column("token", String(32)),
+    Column("until", DateTime),
+    Column("attempt", Integer, nullable=False),
+    Column("errors", JSON, nullable=False),
+    Column("result", JSON),
+)
+actions = Table(
+    "analysis_actions",
+    metadata,
+    Column("owner", ForeignKey("analysis_records.id"), primary_key=True),
+    Column("seq", Integer, primary_key=True),
+    Column("key", String(80), nullable=False),
+    Column("body", JSON, nullable=False),
+    Column("created", DateTime, nullable=False),
+    UniqueConstraint("owner", "key"),
+)

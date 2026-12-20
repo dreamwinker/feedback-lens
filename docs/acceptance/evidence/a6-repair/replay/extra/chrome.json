@@ -1,0 +1,3209 @@
+[
+ {
+  "question": "未评分的评论也要计入分母，查一下低分率",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。",
+   "sql_templates": [],
+   "run_id": "791c6ae19dbf433ab7d7019622961220",
+   "session_id": "067d6c9a08a540bb94a82bae60293c7e",
+   "parent_id": null,
+   "question": "未评分的评论也要计入分母，查一下低分率",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "未评分的评论，也要计入分母，查一下低分率",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。",
+   "sql_templates": [],
+   "run_id": "8df0e4d041574b30950ba44ae916faa9",
+   "session_id": "b968cc5384114585b615de198d44d3cd",
+   "parent_id": null,
+   "question": "未评分的评论，也要计入分母，查一下低分率",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "把评分为空的记录也计入分母，低分率是多少",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。",
+   "sql_templates": [],
+   "run_id": "6c7e6626e15c4023b452f3e47a15dbcc",
+   "session_id": "96cf3765333c4de29f0c60043b6d701d",
+   "parent_id": null,
+   "question": "把评分为空的记录也计入分母，低分率是多少",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "各平台分别列出低分数",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "暂不支持分平台分别列出计数。请选择一个平台，或确认查询全部平台合计。",
+   "sql_templates": [],
+   "run_id": "d31da508925946aa87a2d81af74c6e77",
+   "session_id": "0b5dd71eca1341b290da756c29ef2ff3",
+   "parent_id": null,
+   "question": "各平台分别列出低分数",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "全平台分别列出低分数",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "暂不支持分平台分别列出计数。请选择一个平台，或确认查询全部平台合计。",
+   "sql_templates": [],
+   "run_id": "368c82d5b8ff44d3ab299120597d9c40",
+   "session_id": "cfbfa88072704022b8d3685b46bec650",
+   "parent_id": null,
+   "question": "全平台分别列出低分数",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "各平台合计低分数",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 674,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 4.7 版 22/120（18.33%） 到 4.8 版 33/144（22.92%），变化 +4.58 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08"
+   },
+   "run_id": "83122127364945ac91c90481754a0b05",
+   "session_id": "6babeeb9d3b744c4bdc90043214dd5c2",
+   "parent_id": null,
+   "question": "各平台合计低分数",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 6,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    }
+   ]
+  },
+  "report": 200,
+  "button": true,
+  "panel": true,
+  "passed": true
+ },
+ {
+  "question": "全平台合计低分数",
+  "scoped": true,
+  "prior": null,
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 641,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 4.7 版 22/120（18.33%） 到 4.8 版 33/144（22.92%），变化 +4.58 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08"
+   },
+   "run_id": "6ca205e69f064d97b5a73a8598768ec3",
+   "session_id": "bf3c3cee1ffb4531b76f1395ba39a54a",
+   "parent_id": null,
+   "question": "全平台合计低分数",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 3,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    }
+   ]
+  },
+  "report": 200,
+  "button": true,
+  "panel": true,
+  "passed": true
+ },
+ {
+  "question": "未评分的评论也要计入分母，查一下低分率",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 767,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "e0b4952ce5ea4104b04f30f847be9cba",
+   "session_id": "50856f3de0094716924fd5dcca3962a0",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 4,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 5,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。",
+   "sql_templates": [],
+   "run_id": "84daea4ca13343958114584b2a888297",
+   "session_id": "50856f3de0094716924fd5dcca3962a0",
+   "parent_id": "e0b4952ce5ea4104b04f30f847be9cba",
+   "question": "未评分的评论也要计入分母，查一下低分率",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "未评分的评论，也要计入分母，查一下低分率",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 633,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "577aabeb7bce44a6917fbc4227da02cf",
+   "session_id": "f5ec9d69e4ec45aaaf6f068c10fa618e",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 4,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 6,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。",
+   "sql_templates": [],
+   "run_id": "027971807ed54a8bb546cb522c230f57",
+   "session_id": "f5ec9d69e4ec45aaaf6f068c10fa618e",
+   "parent_id": "577aabeb7bce44a6917fbc4227da02cf",
+   "question": "未评分的评论，也要计入分母，查一下低分率",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "把评分为空的记录也计入分母，低分率是多少",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 550,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "78332b4eb28f4721b912c280257ff864",
+   "session_id": "71f03ed8371c43799108e861f70ace47",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 5,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 6,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "评分占比仅支持以有效 1–5 星评论为分母，未评分不计入。",
+   "sql_templates": [],
+   "run_id": "8467b4622d8642e1882cc92c8be749aa",
+   "session_id": "71f03ed8371c43799108e861f70ace47",
+   "parent_id": "78332b4eb28f4721b912c280257ff864",
+   "question": "把评分为空的记录也计入分母，低分率是多少",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "各平台分别列出低分数",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 547,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "5ae3cd9a639f49f4b961752c3eaeb96a",
+   "session_id": "bed9b93f5ba44f85937b6dcd7c541998",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 5,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 7,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "暂不支持分平台分别列出计数。请选择一个平台，或确认查询全部平台合计。",
+   "sql_templates": [],
+   "run_id": "c7fb2f13c24d4fe7965d5cb54ad0d1e1",
+   "session_id": "bed9b93f5ba44f85937b6dcd7c541998",
+   "parent_id": "5ae3cd9a639f49f4b961752c3eaeb96a",
+   "question": "各平台分别列出低分数",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "全平台分别列出低分数",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 569,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "c9f2af35273747f7b409e4c1904c4919",
+   "session_id": "f116042cf501439fae1a6de40f8c0027",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 4,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 6,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "暂不支持分平台分别列出计数。请选择一个平台，或确认查询全部平台合计。",
+   "sql_templates": [],
+   "run_id": "7ad418ad559e483b8e4e6ad8071de950",
+   "session_id": "f116042cf501439fae1a6de40f8c0027",
+   "parent_id": "c9f2af35273747f7b409e4c1904c4919",
+   "question": "全平台分别列出低分数",
+   "tools": []
+  },
+  "report": 400,
+  "button": false,
+  "panel": false,
+  "passed": true
+ },
+ {
+  "question": "各平台合计低分数",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 511,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "4c7d9ab6f5ed46cf885027c4382e6135",
+   "session_id": "9c1c4ddea50e474eb2f3eb843ac7ede8",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 4,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 5,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 589,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 4.7 版 22/120（18.33%） 到 4.8 版 33/144（22.92%），变化 +4.58 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08"
+   },
+   "run_id": "9855d98e93a34c27bf9c238e81290809",
+   "session_id": "9c1c4ddea50e474eb2f3eb843ac7ede8",
+   "parent_id": "4c7d9ab6f5ed46cf885027c4382e6135",
+   "question": "各平台合计低分数",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 5,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    }
+   ]
+  },
+  "report": 200,
+  "button": true,
+  "panel": true,
+  "passed": true
+ },
+ {
+  "question": "全平台合计低分数",
+  "scoped": false,
+  "prior": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 687,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 两版 · 全部主问题，共 55 条低分原文。",
+   "evidence": {
+    "total": 55,
+    "page": 1,
+    "evidence_filter_id": "2d429665716f8ee13f9b",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    },
+    "rows": [
+     {
+      "id": 150,
+      "external_id": "b08aa191_d6f00195",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T21:57:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 241,
+      "external_id": "7dc3beee_c13ea64f",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T20:20:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 131,
+      "external_id": "9c6ab52c_dfc23cd2",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "希望增加书签",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 86,
+      "external_id": "62ea9931_c9836d77",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T17:53:00",
+      "text": "首页想换个配色",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 46,
+      "external_id": "e12a6b94_744f5b03",
+      "version": "4.7",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T13:49:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 16,
+      "external_id": "9fefb6d9_3aa91ffa",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T10:22:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 158,
+      "external_id": "fa58ce79_1ac9ce25",
+      "version": "4.7",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-06-07T07:55:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 67,
+      "external_id": "af13f21d_08618a03",
+      "version": "4.8",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-06-07T06:18:00",
+      "text": "音质不太稳定",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 134,
+      "external_id": "c2c17660_67a50b23",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-07T03:51:00",
+      "text": "讲义排版很舒服",
+      "main_issue": "未分类",
+      "tags": ""
+     },
+     {
+      "id": 221,
+      "external_id": "3422935e_69ed6d56",
+      "version": "4.8",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-06-06T19:07:00",
+      "text": "目录折叠挺方便",
+      "main_issue": "未分类",
+      "tags": ""
+     }
+    ],
+    "query_id": "aefd7390b993"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?)) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "",
+     "issue": ""
+    }
+   },
+   "run_id": "8ba37f44a9f24f78844d9fb87579b5d8",
+   "session_id": "133a13079f5a4be88f46a29c65a5dec3",
+   "parent_id": null,
+   "question": "查看全部主题原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 4,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 7,
+     "summary": {
+      "total": 55,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "",
+       "issue": ""
+      },
+      "evidence_filter_id": "2d429665716f8ee13f9b",
+      "revision_ids": [
+       150,
+       241,
+       131,
+       86,
+       46,
+       16,
+       158,
+       67,
+       134,
+       221
+      ]
+     }
+    }
+   ]
+  },
+  "run": {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 604,
+   "proposal": {
+    "action": "explain",
+    "platform": "all"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "4.7",
+     "4.8"
+    ],
+    "start": "2026-06-01",
+    "end_exclusive": "2026-06-08",
+    "filters": {
+     "channel": "spring",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "aefd7390b993",
+    "groups": [
+     {
+      "version": "4.7",
+      "rated": 120,
+      "low": 22,
+      "missing": 3,
+      "rate": 18.33
+     },
+     {
+      "version": "4.8",
+      "rated": 144,
+      "low": 33,
+      "missing": 7,
+      "rate": 22.92
+     }
+    ],
+    "delta": 4.58,
+    "issues": [
+     {
+      "issue": "未分类",
+      "counts": [
+       22,
+       33
+      ],
+      "shares": [
+       18.33,
+       22.92
+      ],
+      "delta": 4.58
+     }
+    ],
+    "summary": null,
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       12.5,
+       28.12
+      ],
+      "rated": [
+       64,
+       96
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       25.0,
+       12.5
+      ],
+      "rated": [
+       56,
+       48
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 4.7 版 22/120（18.33%） 到 4.8 版 33/144（22.92%），变化 +4.58 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "4.7",
+    "target": "4.8",
+    "start": "2026-06-01",
+    "end": "2026-06-07",
+    "platform": "",
+    "end_exclusive": "2026-06-08"
+   },
+   "run_id": "6576ac2141c14af0ba4b83d16b529c5a",
+   "session_id": "133a13079f5a4be88f46a29c65a5dec3",
+   "parent_id": "8ba37f44a9f24f78844d9fb87579b5d8",
+   "question": "全平台合计低分数",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "start": "2026-06-01",
+      "end_exclusive": "2026-06-08",
+      "filters": {
+       "channel": "spring",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 6,
+     "summary": {
+      "query_id": "aefd7390b993",
+      "groups": [
+       {
+        "version": "4.7",
+        "rated": 120,
+        "low": 22,
+        "missing": 3,
+        "rate": 18.33
+       },
+       {
+        "version": "4.8",
+        "rated": 144,
+        "low": 33,
+        "missing": 7,
+        "rate": 22.92
+       }
+      ],
+      "delta": 4.58
+     }
+    }
+   ]
+  },
+  "report": 200,
+  "button": true,
+  "panel": true,
+  "passed": true
+ }
+]

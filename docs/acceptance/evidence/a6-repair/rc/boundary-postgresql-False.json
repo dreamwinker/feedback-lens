@@ -1,0 +1,288 @@
+[
+ {
+  "question": "只看评分为0",
+  "status": "needs_input",
+  "answer": "无法确认评分值，请写明 1 至 5 星或无评分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看评分是6",
+  "status": "needs_input",
+  "answer": "无法确认评分值，请写明 1 至 5 星或无评分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看评级为2",
+  "status": "needs_input",
+  "answer": "无法确认评分值，请写明 1 至 5 星或无评分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看打了2的评价",
+  "status": "needs_input",
+  "answer": "无法确认评分值，请写明 1 至 5 星或无评分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看5颗",
+  "status": "needs_input",
+  "answer": "无法确认评分值，请写明 1 至 5 星或无评分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看评分在2到4之间",
+  "status": "needs_input",
+  "answer": "无法确认评分值，请写明 1 至 5 星或无评分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看差评以外",
+  "status": "needs_input",
+  "answer": "请明确要保留的评分档。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看包含五星的评论",
+  "status": "needs_input",
+  "answer": "请区分正文中的评分字样与实际打分。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看好评但去除五星",
+  "status": "needs_input",
+  "answer": "请明确要保留的星级，范围条件需说明是否包含端点。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看2星到4",
+  "status": "needs_input",
+  "answer": "请为范围的两个端点写明评分单位。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ },
+ {
+  "question": "只看有评分的评论",
+  "status": "needs_input",
+  "answer": "请明确要查看的星级或评分分布。",
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "passed": true
+ }
+]

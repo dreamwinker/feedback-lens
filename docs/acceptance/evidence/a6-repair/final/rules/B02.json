@@ -1,0 +1,31 @@
+{
+ "id": "B02",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "当前可按同一窗口比较 1–2 星低分率。请确认是否采用该口径。",
+    "sql_templates": [],
+    "run_id": "4df3a9324f0f45f49291b63a5f98a9da",
+    "session_id": "d5b59c5f408f453b86d19f5a5844742e",
+    "parent_id": null,
+    "question": "能从低分反推出实际设备故障率吗",
+    "tools": []
+   },
+   "ms": 36.91
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/d5b59c5f408f453b86d19f5a5844742e/runs",
+   200
+  ]
+ ],
+ "ms": 38.49,
+ "tickets": {},
+ "receipts": []
+}

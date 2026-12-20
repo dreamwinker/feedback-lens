@@ -1,0 +1,130 @@
+{
+ "parser_sha256": "804b557d810be30580ad4d1e4e1a8bf5bd58d21f29d92c22de22154a9a77576d",
+ "rows": [
+  {
+   "prefix": "展示",
+   "object": "有广告的差评",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "展示",
+   "object": "差评和热门反馈",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "展示",
+   "object": "差评率和点赞数",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "展示",
+   "object": "满分评价",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "展示",
+   "object": "低分率",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "拉取",
+   "object": "有广告的差评",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "拉取",
+   "object": "差评和热门反馈",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "拉取",
+   "object": "差评率和点赞数",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "拉取",
+   "object": "满分评价",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "拉取",
+   "object": "低分率",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "麻烦整理",
+   "object": "有广告的差评",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "麻烦整理",
+   "object": "差评和热门反馈",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "麻烦整理",
+   "object": "差评率和点赞数",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "麻烦整理",
+   "object": "满分评价",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "麻烦整理",
+   "object": "低分率",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "",
+   "object": "有广告的差评",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "",
+   "object": "差评和热门反馈",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "",
+   "object": "差评率和点赞数",
+   "route": "clarify",
+   "reason": "存在未识别的筛选条件，请单独查询星级、正文或意图。"
+  },
+  {
+   "prefix": "",
+   "object": "满分评价",
+   "route": "ratings",
+   "stars": [
+    5
+   ]
+  },
+  {
+   "prefix": "",
+   "object": "低分率",
+   "route": "low",
+   "stars": [
+    1,
+    2
+   ]
+  }
+ ]
+}

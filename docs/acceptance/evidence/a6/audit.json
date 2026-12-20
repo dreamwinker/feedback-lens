@@ -1,0 +1,954 @@
+{
+ "unique": 3000,
+ "families": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ]
+ ],
+ "metrics": {
+  "dev": {
+   "投诉": {
+    "tp": 1300,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 0.8333,
+    "undecided": 300
+   },
+   "表扬": {
+    "tp": 1300,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 0.9444,
+    "undecided": 100
+   },
+   "建议": {
+    "tp": 700,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 0.8333,
+    "undecided": 300
+   },
+   "主题": {
+    "tp": 3600,
+    "fp": 100,
+    "fn": 0,
+    "precision": 0.973,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "支持": {
+    "tp": 3500,
+    "fp": 200,
+    "fn": 100,
+    "precision": 0.9459,
+    "recall": 0.9722,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "定位": {
+    "tp": 3700,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": null,
+    "coverage": 1.0,
+    "undecided": 0
+   }
+  },
+  "cal": {
+   "投诉": {
+    "tp": 630,
+    "fp": 70,
+    "fn": 70,
+    "precision": 0.9,
+    "recall": 0.9,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "表扬": {
+    "tp": 400,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "建议": {
+    "tp": 100,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "主题": {
+    "tp": 1130,
+    "fp": 54,
+    "fn": 70,
+    "precision": 0.9544,
+    "recall": 0.9417,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "支持": {
+    "tp": 1130,
+    "fp": 70,
+    "fn": 70,
+    "precision": 0.9417,
+    "recall": 0.9417,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "定位": {
+    "tp": 1200,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": null,
+    "coverage": 1.0,
+    "undecided": 0
+   }
+  },
+  "test": {
+   "投诉": {
+    "tp": 400,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "表扬": {
+    "tp": 700,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "建议": {
+    "tp": 100,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "主题": {
+    "tp": 1200,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "支持": {
+    "tp": 1200,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "coverage": 1.0,
+    "undecided": 0
+   },
+   "定位": {
+    "tp": 1200,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": null,
+    "coverage": 1.0,
+    "undecided": 0
+   }
+  }
+ },
+ "stress": {
+  "故障同文": [
+   {
+    "members": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "version": "v",
+    "platform": "iOS",
+    "representative": "付款后一直没有开通课程",
+    "minimum": 1.0,
+    "end": "2026-11-03 01:04:00",
+    "volume": 5,
+    "history": [],
+    "stars": {
+     "1": 5
+    },
+    "extreme": 5,
+    "rated": 5,
+    "T": true,
+    "S": true,
+    "B": null,
+    "suspect": true,
+    "notes": [
+     "四周历史不足或基线为零"
+    ],
+    "alternative": "请核对正常故障、统一报错或活动集中反馈"
+   }
+  ],
+  "统一错误码": [
+   {
+    "members": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "version": "v",
+    "platform": "iOS",
+    "representative": "登录报错e42",
+    "minimum": 1.0,
+    "end": "2026-11-03 01:04:00",
+    "volume": 5,
+    "history": [],
+    "stars": {
+     "1": 5
+    },
+    "extreme": 5,
+    "rated": 5,
+    "T": false,
+    "S": true,
+    "B": null,
+    "suspect": false,
+    "notes": [
+     "通用短句或统一报错",
+     "四周历史不足或基线为零"
+    ],
+    "alternative": "请核对正常故障、统一报错或活动集中反馈"
+   }
+  ],
+  "活动同文": [
+   {
+    "members": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "version": "v",
+    "platform": "iOS",
+    "representative": "参加活动以后课程很好用",
+    "minimum": 1.0,
+    "end": "2026-11-03 01:04:00",
+    "volume": 5,
+    "history": [],
+    "stars": {
+     "5": 5
+    },
+    "extreme": 5,
+    "rated": 5,
+    "T": true,
+    "S": true,
+    "B": null,
+    "suspect": true,
+    "notes": [
+     "四周历史不足或基线为零"
+    ],
+    "alternative": "请核对正常故障、统一报错或活动集中反馈"
+   }
+  ],
+  "同码不同表述": []
+ },
+ "similar_groups": 0,
+ "flagged": 0,
+ "special": [
+  {
+   "star": 5,
+   "text": "给五星让大家看见，更新后一直闪退。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "给五星让大家看见",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     },
+     {
+      "quote": "更新后一直闪退",
+      "topic": "稳定性",
+      "intent": "投诉",
+      "start": 9,
+      "end": 16,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "手滑点了一星，这次播放不卡了，很好用。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "手滑点了一星",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 6,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     },
+     {
+      "quote": "这次播放不卡了",
+      "topic": "播放",
+      "intent": "表扬",
+      "start": 7,
+      "end": 14,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "正向",
+      "reason": ""
+     },
+     {
+      "quote": "很好用",
+      "topic": "未知",
+      "intent": "表扬",
+      "start": 15,
+      "end": 18,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "正向",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "垃圾垃圾垃圾",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "垃圾垃圾垃圾",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 6,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": [
+     "情绪"
+    ]
+   }
+  },
+  {
+   "star": 1,
+   "text": "什么破软件，付款后课程一直没开通。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "什么破软件",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 5,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     },
+     {
+      "quote": "付款后课程一直没开通",
+      "topic": "付费",
+      "intent": "投诉",
+      "start": 6,
+      "end": 16,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "负向",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "情绪"
+    ]
+   }
+  },
+  {
+   "star": 1,
+   "text": "加群领取优惠券，限时促销。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "加群领取优惠券",
+      "topic": "未知",
+      "intent": "无体验",
+      "start": 0,
+      "end": 7,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "中性",
+      "reason": ""
+     },
+     {
+      "quote": "限时促销",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 8,
+      "end": 12,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": [
+     "引流"
+    ]
+   }
+  },
+  {
+   "star": 1,
+   "text": "登录报错 E42",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "登录报错 E42",
+      "topic": "登录",
+      "intent": "投诉",
+      "start": 0,
+      "end": 8,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     }
+    ],
+    "flags": [
+     "错误码"
+    ]
+   }
+  },
+  {
+   "star": 4,
+   "text": "课程讲得好，但是倍速播放会卡。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "课程讲得好",
+      "topic": "课程",
+      "intent": "表扬",
+      "start": 0,
+      "end": 5,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "正向",
+      "reason": ""
+     },
+     {
+      "quote": "倍速播放会卡",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 8,
+      "end": 14,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "@#%^^",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "@#%^^",
+      "topic": "未知",
+      "intent": "不确定",
+      "start": 0,
+      "end": 5,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": [
+     "符号"
+    ]
+   }
+  },
+  {
+   "star": 1,
+   "text": "",
+   "prediction": "空文隔离"
+  },
+  {
+   "star": "",
+   "text": "离线课程打不开。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "离线课程打不开",
+      "topic": "下载",
+      "intent": "投诉",
+      "start": 0,
+      "end": 7,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "负向",
+      "reason": ""
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "star": 1,
+   "text": "更新后视频一直转圈，课程根本没法看。",
+   "prediction": {
+    "opinions": [
+     {
+      "quote": "更新后视频一直转圈",
+      "topic": "播放",
+      "intent": "投诉",
+      "start": 0,
+      "end": 9,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": false,
+      "sentiment": "负向",
+      "reason": ""
+     },
+     {
+      "quote": "课程根本没法看",
+      "topic": "课程",
+      "intent": "不确定",
+      "start": 10,
+      "end": 17,
+      "object": "本应用",
+      "speaker": "本人",
+      "time": "当前",
+      "negated": true,
+      "sentiment": "不确定",
+      "reason": "缺少可定位的明确体验"
+     }
+    ],
+    "flags": []
+   }
+  }
+ ],
+ "algorithm": "6d4ba64057fd3932060491be8afad123c0bedc3128170167c94b00d8c9a408a1"
+}

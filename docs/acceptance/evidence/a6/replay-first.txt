@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\AIpd\feedback-lens\evals\a6\replay.py", line 62, in <module>
+    with Path(sys.argv[1]).open('x') as out:json.dump(replay(db),out,ensure_ascii=False,indent=1)
+                                                      ^^^^^^^^^^
+  File "D:\AIpd\feedback-lens\evals\a6\replay.py", line 27, in replay
+    g=next(g for g in records.load(c,run).body['groups'] if g['suspect'])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

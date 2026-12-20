@@ -10,12 +10,14 @@ from feedback_lens.storage.schema import (
     assignments,
     batches,
     items,
+    origins,
     releases,
     reviews,
     snapshots,
 )
 
 from .parse import digest, parse
+from .source import Source
 
 LABEL_VERSION = "fixed-v1"
 
@@ -31,7 +33,7 @@ def fixed_labels():
         }
 
 
-def prepare(conn, content, mapping=None):
+def prepare(conn, content, mapping=None, source=None):
     p = parse(content, mapping)
     scope = (
         select(snapshots.c.id)
@@ -41,6 +43,13 @@ def prepare(conn, content, mapping=None):
     p.head = conn.scalar(scope.order_by(snapshots.c.id.desc()).limit(1))
     p.replay = conn.scalar(scope.where(batches.c.digest == p.batch_hash))
     p.token = digest([p.head, p.batch_hash, digest(content.hex()), mapping])
+    if source:
+        manifest = Source.model_validate(source)
+        if manifest.zone == "UTC" and p.non_utc:
+            raise ValueError("UTC 来源须明确写出 Z 或 +00:00，不接受无偏移时刻")
+        if p.imprecise and manifest.precision == "minute":
+            raise ValueError("日期不能当作精确时刻，请按精度分批")
+        p.token = digest([p.token, manifest.model_dump(mode="json")])
     existing = dict(
         conn.execute(
             select(items.c.external_id, reviews.c.fingerprint)
@@ -63,23 +72,56 @@ class StalePreview(ValueError):
     pass
 
 
-def confirm(engine, content, mapping=None, token=None):
+def confirm(engine, content, mapping=None, token=None, *, source=None):
     with engine.begin() as conn:
         # 在重新检查预览前串行化短写入，避免两个确认各自覆盖最新快照。
         if conn.dialect.name == "sqlite":
             conn.exec_driver_sql("BEGIN IMMEDIATE")
         else:
             conn.execute(text("SELECT pg_advisory_xact_lock(4311093)"))
-        p = prepare(conn, content, mapping)
+        p = prepare(conn, content, mapping, source)
         if token is not None and token != p.token:
             raise StalePreview("文件、映射或快照有变化，请重新预览")
+        manifest = Source.model_validate(source or {}).model_dump(mode="json")
+        from sqlalchemy import inspect
+
+        schema = conn.get_execution_options().get("schema_translate_map", {}).get(None)
+        supported = inspect(conn).has_table(origins.name, schema=schema)
+        if not supported and source:
+            raise ValueError("请先迁移来源表")
+        if p.head and supported:
+            last = conn.scalar(
+                select(origins.c.manifest)
+                .join(snapshots, origins.c.batch_id == snapshots.c.batch_id)
+                .where(snapshots.c.id == p.head)
+            ) or Source().model_dump(mode="json")
+            if any(last[k] != manifest[k] for k in ["name", "file_key"]):
+                raise ValueError("来源或文件内键不同，请另建渠道")
+        if manifest["complete"] and any(
+            not manifest["start"] <= r["posted_at"].isoformat() < manifest["end"]
+            for _, r in p.rows.values()
+        ):
+            raise ValueError("修订不在声明覆盖区间")
         if p.status == "empty":
             raise ValueError("无有效行，请修正文件后重新预览")
+        if supported and p.status in ("replay", "unchanged"):
+            prior = conn.scalar(
+                select(origins.c.manifest)
+                .join(snapshots, origins.c.batch_id == snapshots.c.batch_id)
+                .where(snapshots.c.id == (p.replay or p.head))
+            ) or Source().model_dump(mode="json")
+            if manifest != prior:
+                raise ValueError("同内容来源声明冲突，不能改写原批次，请另建渠道。")
         if p.status == "replay":
             return p.replay
         if p.status == "unchanged":
             return p.head
-        return save(conn, p)
+        sid = save(conn, p)
+        if not supported:
+            return sid
+        batch = conn.scalar(select(snapshots.c.batch_id).where(snapshots.c.id == sid))
+        conn.execute(insert(origins).values(batch_id=batch, manifest=manifest))
+        return sid
 
 
 def save(conn, p):

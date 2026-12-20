@@ -1,0 +1,10 @@
+...............F                                                         [100%]
+================================== FAILURES ===================================
+______________________________ test_transitions _______________________________
+tests\test_a6.py:450: in test_transitions
+    assert last["metrics"]["delta"] == 8
+           ^^^^^^^^^^^^^^^
+E   KeyError: 'metrics'
+=========================== short test summary info ===========================
+FAILED tests/test_a6.py::test_transitions - KeyError: 'metrics'
+1 failed, 15 passed in 14.54s

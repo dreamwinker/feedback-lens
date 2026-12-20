@@ -1,0 +1,63 @@
+ Network lens-test-25832c31a786439eab658fdcb2984d4d_default Creating 
+ Volume lens-test-25832c31a786439eab658fdcb2984d4d_lens_pg Creating 
+ Volume lens-test-25832c31a786439eab658fdcb2984d4d_lens_pg Created 
+ Network lens-test-25832c31a786439eab658fdcb2984d4d_default Created 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Creating 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Created 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Starting 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Started 
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - no response
+127.0.0.1:5432 - accepting connections
+postgres (PostgreSQL) 16.4
+No new upgrade operations detected.
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\AIpd\feedback-lens\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\AIpd\feedback-lens
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 4 items
+
+tests/r1_chrome.py::test_chrome FAILED
+tests/test_a6_r1.py::test_contract[False] FAILED
+tests/test_a6_r1.py::test_contract[True] FAILED
+tests/test_a6_r1.py::test_legacy_chain FAILED
+
+================================== FAILURES ===================================
+_________________________________ test_chrome _________________________________
+tests\r1_chrome.py:97: in test_chrome
+    assert len(rows) == 12 and all(x["ok"] for x in rows)
+E   AssertionError: assert (9 == 12)
+E    +  where 9 = len([{'q': '只看两星', 'answer': '3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [2]（0 表示无评分）11/200 5.5%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [2]（0 表示无评分）21/300 7.0%。占比变化 +1.5 个百分点', 'button': False, 'calls': 0, ...}, {'q': '只看满分评价', 'answer': '低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。', 'button': True, 'calls': 1, ...}, {'analysis': '只看满分评价', 'answer': '全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62', 'filter': '', 'detail': '修订明细 · 500 条 · 第 1 页', ...}, {'analysis': '只看未打星的评价', 'answer': '全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62', 'filter': '', 'detail': '修订明细 · 500 条 · 第 1 页', ...}, {'analysis': '只看去除差评的评价', 'answer': '全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [1, 2]（0 表示无评分）74/500 14.8%', 'filter': '1,2', 'detail': '修订明细 · 74 条 · 第 1 页', ...}, {'analysis': '只看正文包含差评的评价', 'answer': '全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [1, 2]（0 表示无评分）74/500 14.8%', 'filter': '1,2', 'detail': '修订明细 · 74 条 · 第 1 页', ...}, ...])
+____________________________ test_contract[False] _____________________________
+tests\test_a6_r1.py:137: in test_contract
+    assert all(x["ok"] for x in rows), [x["q"] for x in rows if not x["ok"]]
+E   AssertionError: ['只看满分评价', '只看未打星的评价', '只看去除差评的评价', '只看正文包含差评的评价', '只看1星比2星多多少', '只看评分为 4 或 5 的评论', ...]
+E   assert False
+E    +  where False = all(<generator object test_contract.<locals>.<genexpr> at 0x0000022481329E50>)
+_____________________________ test_contract[True] _____________________________
+tests\test_a6_r1.py:137: in test_contract
+    assert all(x["ok"] for x in rows), [x["q"] for x in rows if not x["ok"]]
+E   AssertionError: ['只看满分评价', '只看未打星的评价', '只看去除差评的评价', '只看正文包含差评的评价', '只看1星比2星多多少', '只看评分为 4 或 5 的评论', ...]
+E   assert False
+E    +  where False = all(<generator object test_contract.<locals>.<genexpr> at 0x000002248142DFF0>)
+______________________________ test_legacy_chain ______________________________
+tests\test_a6_r1.py:163: in test_legacy_chain
+    assert all(codes == [400, 400] and a == b for codes, a, b in checks)
+E   assert False
+E    +  where False = all(<generator object test_legacy_chain.<locals>.<genexpr> at 0x0000022482561A80>)
+=========================== short test summary info ===========================
+FAILED tests/r1_chrome.py::test_chrome - AssertionError: assert (9 == 12)
+FAILED tests/test_a6_r1.py::test_contract[False] - AssertionError: ['只看满分...
+FAILED tests/test_a6_r1.py::test_contract[True] - AssertionError: ['只看满分...
+FAILED tests/test_a6_r1.py::test_legacy_chain - assert False
+======================== 4 failed in 74.62s (0:01:14) =========================
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Stopping 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Stopped 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Removing 
+ Container lens-test-25832c31a786439eab658fdcb2984d4d-db-1 Removed 
+ Network lens-test-25832c31a786439eab658fdcb2984d4d_default Removing 
+ Volume lens-test-25832c31a786439eab658fdcb2984d4d_lens_pg Removing 
+ Volume lens-test-25832c31a786439eab658fdcb2984d4d_lens_pg Removed 
+ Network lens-test-25832c31a786439eab658fdcb2984d4d_default Removed 

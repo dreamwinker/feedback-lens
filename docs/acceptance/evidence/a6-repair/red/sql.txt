@@ -1,0 +1,87 @@
+FFFFFFFFFFFFF                                                            [100%]
+================================== FAILURES ===================================
+__________________________ test_rating_writes[False] __________________________
+tests\test_a6_repair.py:46: in test_rating_writes
+    assert all(r['passed'] for r in rows),[r['q'] for r in rows if not r['passed']]
+E   AssertionError: ['只看两星', '只看两星差评', '只看3分', '只看5颗星', '只看五星以下', '只看一星以上的评论', ...]
+E   assert False
+E    +  where False = all(<generator object test_rating_writes.<locals>.<genexpr> at 0x0000016C97136190>)
+__________________________ test_rating_writes[True] ___________________________
+tests\test_a6_repair.py:46: in test_rating_writes
+    assert all(r['passed'] for r in rows),[r['q'] for r in rows if not r['passed']]
+E   AssertionError: ['只看两星', '只看两星差评', '只看3分', '只看5颗星', '只看五星以下', '只看一星以上的评论', ...]
+E   assert False
+E    +  where False = all(<generator object test_rating_writes.<locals>.<genexpr> at 0x0000016C972713C0>)
+______________________________ test_repeat_quote ______________________________
+tests\test_a6_repair.py:57: in test_repeat_quote
+    with pytest.raises(ValueError):records.decide(c,key,sid,0,'1',[rid],[op],'上下文')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+______ test_joint[5-\u9ad8\u661f\u6295\u8bc9-\u8bfe\u7a0b-\u64ad\u653e] _______
+tests\test_a6_repair.py:75: in test_joint
+    assert d['count']==d['semantic']['C']==n
+E   assert 1 == 0
+______ test_joint[1-\u4f4e\u661f\u8868\u626c-\u64ad\u653e-\u8bfe\u7a0b] _______
+tests\test_a6_repair.py:75: in test_joint
+    assert d['count']==d['semantic']['C']==n
+E   assert 1 == 0
+_______ test_joint[-\u65e0\u661f\u6295\u8bc9-\u8bfe\u7a0b-\u64ad\u653e] _______
+tests\test_a6_repair.py:75: in test_joint
+    assert d['count']==d['semantic']['C']==n
+E   assert 1 == 0
+________________________________ test_unknown _________________________________
+tests\test_a6_repair.py:85: in test_unknown
+    assert read(c,s)['semantic']['D']==0
+E   assert 1 == 0
+_________________________________ test_again __________________________________
+tests\test_a6_repair.py:93: in test_again
+    assert quality.run(c,sid)==key
+E   AssertionError: assert '80be727f3477...7254d227b7d22' == '0cd52f83aff2...92b2afe4c8b2f'
+E     
+E     - 0cd52f83aff24a86b7b92b2afe4c8b2f
+E     + 80be727f347743ff9557254d227b7d22
+________________________________ test_manifest ________________________________
+tests\test_a6_repair.py:99: in test_manifest
+    with pytest.raises(ValueError):confirm(engine,f,source=dict(SOURCE,complete=False,sampled=True))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+__________________________________ test_time __________________________________
+tests\test_a6_repair.py:102: in test_time
+    with pytest.raises(ValueError):confirm(engine,data("课程"),source=dict(SOURCE,zone="UTC"))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+__________________________________ test_zero __________________________________
+tests\test_a6_repair.py:109: in test_zero
+    for sid in [0,-1,demo+1]:assert client.get(f'/analysis/{api}/{k}?sid={sid}').status_code in [400,422]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 200 in [400, 422]
+E    +  where 200 = <Response [200 OK]>.status_code
+E    +    where <Response [200 OK]> = get('/analysis/record/1a9adf1665fe4749902daa740f8becc0?sid=0')
+E    +      where get = <starlette.testclient.TestClient object at 0x0000016C972BC590>.get
+__________________________________ test_old ___________________________________
+tests\test_a6_repair.py:116: in test_old
+    assert [r['text'] for r in rows]==['以前']
+E   AssertionError: assert ['以前', '后来'] == ['以前']
+E     
+E     Left contains one more item: '后来'
+E     Use -v to get more diff
+_______________________________ test_projection _______________________________
+tests\test_a6_repair.py:125: in test_projection
+    assert len(col['excluded'])==hit and col['removed']==base and col['matched_removed']==hit
+E   assert (10 == 0)
+E    +  where 10 = len([510, 511, 512, 513, 514, 515, ...])
+=========================== short test summary info ===========================
+FAILED tests/test_a6_repair.py::test_rating_writes[False] - AssertionError: [...
+FAILED tests/test_a6_repair.py::test_rating_writes[True] - AssertionError: ['...
+FAILED tests/test_a6_repair.py::test_repeat_quote - Failed: DID NOT RAISE Val...
+FAILED tests/test_a6_repair.py::test_joint[5-\u9ad8\u661f\u6295\u8bc9-\u8bfe\u7a0b-\u64ad\u653e]
+FAILED tests/test_a6_repair.py::test_joint[1-\u4f4e\u661f\u8868\u626c-\u64ad\u653e-\u8bfe\u7a0b]
+FAILED tests/test_a6_repair.py::test_joint[-\u65e0\u661f\u6295\u8bc9-\u8bfe\u7a0b-\u64ad\u653e]
+FAILED tests/test_a6_repair.py::test_unknown - assert 1 == 0
+FAILED tests/test_a6_repair.py::test_again - AssertionError: assert '80be727f...
+FAILED tests/test_a6_repair.py::test_manifest - Failed: DID NOT RAISE ValueError
+FAILED tests/test_a6_repair.py::test_time - Failed: DID NOT RAISE ValueError
+FAILED tests/test_a6_repair.py::test_zero - AssertionError: assert 200 in [40...
+FAILED tests/test_a6_repair.py::test_old - AssertionError: assert ['以前', '...
+FAILED tests/test_a6_repair.py::test_projection - assert (10 == 0)
+13 failed in 30.20s

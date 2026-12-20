@@ -22,7 +22,7 @@ function setWaiting(waiting) {
 }
 function displayTurn(run) {
   lastTurn = run;
-  $("turnReport").hidden = !["completed","insufficient_data"].includes(run.status);
+  $("turnReport").hidden = run.plan?.metric !== "low_rating_rate" || !(run.metrics || run.reference) || !!run.kind || !["completed","insufficient_data"].includes(run.status);
   $("turnReport").textContent = run.reference ? "生成追问报告（沿用引用）" :
     run.evidence ? "生成本轮报告（含原话页）" : "生成本轮统计报告";
   $("answer").textContent = run.answer || "已取消本轮查询。";
@@ -65,6 +65,7 @@ function displayTurn(run) {
 }
 async function askQuestion(question, confirmed) {
   if (busy || !question.trim()) return;
+  lastTurn = null;
   $("turnReport").hidden = true;
   setWaiting(true);
   invalidate();
@@ -97,7 +98,11 @@ $("ask").onsubmit = event => {
 $("shortcuts").onclick = event => {
   if (event.target.dataset.q) askQuestion(event.target.dataset.q);
 };
-$("bindScope").onclick = () => askQuestion("确认当前筛选",manualScope());
+$("filters").addEventListener("input", () => {
+  lastTurn = null;
+  $("turnReport").hidden = true;
+});
+$("bindScope").onclick = () => askQuestion("按当前筛选查询低分率",manualScope());
 $("resetChat").onclick = () => {
   resetConversation();
   invalidate();
@@ -127,6 +132,7 @@ $("cancelRun").onclick = async () => {
 };
 $("turnReport").onclick = async () => {
   const run = lastTurn;
+  if (!run || $("turnReport").hidden) return;
   $("turnReport").disabled = true;
   try {
     const r = await post("/reports",JSON.stringify({run_id:run.run_id}),{"Content-Type":"application/json"});

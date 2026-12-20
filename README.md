@@ -1,6 +1,23 @@
 # Feedback Lens · 用户反馈与版本分析
 
-[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md) · [A3 反馈发现](docs/milestones/A3/README.md) · [A4 版本报告与本地工单](docs/milestones/A4/README.md) · [A5 评测与演示](docs/milestones/A5/README.md)
+[A0 数据基线](docs/milestones/A0/README.md) · [A1 统计工作台](docs/milestones/A1/README.md) · [A2 自然语言查询](docs/milestones/A2/README.md) · [A3 反馈发现](docs/milestones/A3/README.md) · [A4 版本报告与本地工单](docs/milestones/A4/README.md) · [A5 评测与演示](docs/milestones/A5/README.md) · [A6 评论分析与复核](docs/milestones/A6/README.md)
+
+## A6 评论分析与复核 · 2026-12-20 通过本地合成数据独立终验
+
+**[最终复跑指南](docs/A6-R1-tail-reproduce.md)** · [第 23 号定向返修报告](docs/acceptance/A6-R1-tail.md) · [开发复跑汇总](docs/acceptance/evidence/a6-r1-tail/final/summary.json) · [原始交付清单](docs/acceptance/evidence/a6-r1-tail/manifest.json)
+
+[第 22 号 R1 收尾报告](docs/acceptance/A6-R1-closeout.md) · [第 22 号复跑指南](docs/A6-R1-reproduce.md)
+
+[R1–R5 返修报告](docs/acceptance/A6-repair-2026-12-20.md) · [返修复跑指南](docs/A6-repair-reproduce.md)
+
+[阶段报告](docs/acceptance/A6-2026-12-20.md) · [设计](docs/A6-design.md) · [启动与复跑](docs/A6-reproduce.md) · [学习笔记](docs/learning/A6.md)
+
+本地服务迁移后，从顶部“评论分析与复核”进入全星级统计。语义任务需要另开 Worker，默认规则候选，人工确认后发布。按原始、暂排疑似和人工确认三列核对影响。疑似刷屏仅作人工复核线索。旧低分报告只接受符合原口径的已完成查询，其他星级查询不生成旧报告。
+
+- 独立终验在 SQLite 和 Docker PostgreSQL 16.4 各通过 255 项，每库 CSV 对 HTTP 84/84，真实 Chrome 各 18 轮。交付矩阵 192 轮。独立补测另计 228 轮，其中 168 轮未知条件均澄清，212 轮应拒绝的报告请求共 424 次均返回 400，六表无新增。16 轮合法首页低分查询均可生成报告和入队。
+- “只看新版好评”可查 3.2 版四、五星 157/300。“新版有哪些好评”“什么类型的差评最多了？”仍需澄清。A5 原题回归规则 58/60，M05、X04 未通过。本地 Qwen 系统 57/60，另有 X02 未通过。模型原始动作命中 38/59，部分问题在调用前已拦截，与 A5 的 39/63 分母不同。
+- 预登记的公开文件受站点验证阻碍。真实评论试点、双人盲标、真实误报率、生产容量和全新安装均未验证。合成样本成绩不能推算真实用户效果。
+- 原始清单按验收包字节记录。归档后根 README 已更新，另增里程碑副本。Git 会将部分文本的 CRLF 规范化为 LF，逐字节复核请使用原始交付包。旧错轮重试还需复跑指南指定的前版 ZIP。
 
 ## A5 评测与演示 · 2026-12-19 通过本地合成场景独立验收
 

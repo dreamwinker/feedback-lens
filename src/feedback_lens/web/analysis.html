@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>评论分析 · Feedback Lens</title>
+<style>
+body{background:#f3f6fa;color:#172d46;margin:auto;max-width:1250px;padding:22px;font:15px/1.65 system-ui}
+section,details{background:white;border:1px solid #dae3ed;border-radius:12px;margin:14px 0;padding:16px;overflow:auto}
+h1,h2{margin:0 0 10px}h2{font-size:18px}a{color:#076968}label{display:inline-grid;margin:3px}button,select,input{border:1px solid #acbfce;background:white;color:inherit;border-radius:6px;padding:8px;font:inherit;max-width:300px}
+button{background:#0a6564;color:white;cursor:pointer;margin:3px}button:disabled{opacity:.5}th,td{text-align:left;padding:8px;border-bottom:1px solid #e4e9f1}table{width:100%;border-collapse:collapse}pre{white-space:pre-wrap;overflow-wrap:anywhere}#msg{color:#9c3617}#summary{font-weight:600}
+</style>
+<a href="/">← 版本对比与导入</a><h1>评论分析与复核</h1>
+<section id="filters"><label>数据快照<select id="snap"></select></label><label>范围<select id="mode"><option value="all">全部版本</option><option value="single">单版</option><option value="pair">双版比较</option></select></label>
+<label>版本<select id="base"></select></label><label>对比版<select id="target"></select></label><label>平台<select id="platform"></select></label>
+<label>开始<input type="date" id="start"></label><label>结束（含）<input type="date" id="end"></label>
+<label>星级<select id="stars"><option value="">全部（含无星）</option><option value="1,2">低分</option><option value="4,5">高分</option><option value="0">无评分</option></select></label>
+<button id="backScope" hidden>返回双版比较</button><button id="go">查阅</button></section>
+<div id="msg" role="status"></div><section><input id="q" aria-label="评分问题" placeholder="只看五星"><button id="ask">按当前范围提问</button><div id="answer"></div></section>
+<section><h2>评论理解 · 全快照</h2>
+<label>方法<select id="model"><option value="rules">本地规则</option><option value="qwen">Qwen 0.5B · 需模型服务</option></select></label>
+<button id="startJob">开始分析</button><label>任务<select id="job"></select></label><button id="refresh">刷新历史</button>
+<button id="cancel">取消</button><button id="retry">重试失败或已取消项</button>
+<p id="progress" role="status"></p>
+<label><input type="checkbox" id="partial">允许部分发布</label>
+<label><input type="checkbox" id="candidates">明确纳入未经人工核实的候选</label>
+<button id="publish">确认发布</button>
+<div id="semanticFilters">
+<label>语义版本<select id="release"></select></label>
+<label>视图<select id="view"><option value="merged">发布合并</option><option value="prediction">原始预测</option><option value="human">仅人工</option></select></label>
+<label>意图<select id="intent"><option value="">全部</option><option>投诉</option><option>表扬</option><option>建议</option><option>无体验</option></select></label>
+<label>主题<select id="topic"><option value="">全部</option></select></label>
+<label>特殊评论<select id="flag"><option value="">全部</option></select></label>
+</div><p>候选仅供复核。默认只发布人工判断。高星投诉、低星表扬、无星投诉要求同一意见同时匹配主题与意图。情绪、引流等标记针对整条修订。无筛选时覆盖摘要按当前投诉计算。</p>
+<details><summary>语义审核与失败记录</summary><pre id="jobHistory"></pre></details></section>
+<section><h2>质量复核 · 先检测完整快照，再按范围查看</h2><button id="detect">检测异常组</button>
+<label>批次<select id="quality"></select></label><button id="compare">查看三种口径</button><button id="freeze">冻结只读记录</button>
+<label>历史<select id="frozen"></select></label><button id="openRecord">打开并复算</button><a id="export" hidden>下载已核验聚合 JSON</a>
+<div id="comparison"></div><div id="groups"></div><details><summary>决定历史与冻结结果</summary><pre id="log"></pre></details></section>
+<section><h2>评分分布</h2><div id="summary"></div><div id="stats"></div><div id="breakdown"></div><div id="coverage"></div></section>
+<section><h2 id="count">修订明细</h2><div id="rows"></div><button id="prev">上一页</button><button id="next">下一页</button></section>
+<details id="detail"><summary>来源与分析详情</summary><p id="quote"></p><div id="facets"></div><details><summary>修订历史、原始字段和处理依据</summary><pre id="body"></pre></details><p>逐条复核，替换整条意见。引用须逐字来自当前修订。</p><div><label>主题<select id="editTopic"></select></label><label>意图<select id="editIntent"></select></label><label>证据片段<input id="editQuote"></label><button id="replaceOpinion">替换为本条</button><button id="appendOpinion">追加意见</button></div><textarea id="opinions" rows="6" style="width:95%" aria-label="意见 JSON"></textarea><br><button id="review">提交语义更正</button><button id="undo">撤销语义更正</button></details>
+<script id="data" type="application/json">{{catalog|tojson}}</script>
+<script src="/static/analysis.js"></script></html>

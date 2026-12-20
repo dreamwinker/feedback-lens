@@ -1,0 +1,67 @@
+{
+ "id": "B05",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "model_ms": 0,
+    "proposal": {
+     "action": "compare",
+     "platform": "keep"
+    },
+    "action": "compare",
+    "choices": [
+     {
+      "id": 1,
+      "app": "learn",
+      "channel": "spring",
+      "label": "fixed-v1",
+      "versions": [
+       "4.7",
+       "4.8"
+      ],
+      "platforms": [
+       "Android",
+       "iOS"
+      ],
+      "ordered": false,
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "cutoff": "2026-12-19 23:22:38"
+     }
+    ],
+    "status": "needs_input",
+    "answer": "请明确指定要保留的平台。",
+    "sql_templates": [
+     "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform"
+    ],
+    "run_id": "cd47830bb4964b87bdbc3c39fbf73184",
+    "session_id": "2eb656bd8dd74910b628df42a32e4edc",
+    "parent_id": null,
+    "question": "去掉苹果之后差评有多少",
+    "tools": [
+     {
+      "name": "resolve_scope",
+      "elapsed_ms": 0,
+      "summary": {
+       "clarification": "请明确指定要保留的平台。"
+      }
+     }
+    ]
+   },
+   "ms": 62.63
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/2eb656bd8dd74910b628df42a32e4edc/runs",
+   200
+  ]
+ ],
+ "ms": 65.58,
+ "tickets": {},
+ "receipts": []
+}

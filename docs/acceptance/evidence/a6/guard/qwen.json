@@ -1,0 +1,1019 @@
+[
+ [
+  "只看好评",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "43bf6c46c99e40f0b00226f7c13f352a",
+   "session_id": "8784f5f6b12a4a6084247247c19e4032",
+   "parent_id": null,
+   "question": "只看好评",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "比较两版的好评数",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "3583a984d7eb4573a33a1b323966d253",
+   "session_id": "39d59984ad404698b24e7e96629801eb",
+   "parent_id": null,
+   "question": "比较两版的好评数",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "只看中评",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "9f9391e56b4043489f767ffce3f0692a",
+   "session_id": "2694a290ac4f466da8c50e8da07f23bb",
+   "parent_id": null,
+   "question": "只看中评",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "只看五星",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "aa764442da8c4912b4a9c17bd913ae27",
+   "session_id": "c0b1c71154c34762b4c298e1cba1d8d7",
+   "parent_id": null,
+   "question": "只看五星",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "只看一星差评",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "9cf0c2c97112474c80380a3da4705e97",
+   "session_id": "1d5ed6c27edd40a7b6f1bc31cb0eb01d",
+   "parent_id": null,
+   "question": "只看一星差评",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "查看星级分布",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "88d6415dd6c545a7bf0633144dca7934",
+   "session_id": "ee0eec870b9d48c19713a1fa231199ac",
+   "parent_id": null,
+   "question": "查看星级分布",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "给我几条好评原文",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 0,
+   "budget": 8,
+   "status": "needs_input",
+   "answer": "星级筛选暂未开放，不能用低分代替。",
+   "sql_templates": [],
+   "run_id": "96425120039d49569467561b9e1bfac9",
+   "session_id": "3f83e5ac41214b53bab7d730aca71fb6",
+   "parent_id": null,
+   "question": "给我几条好评原文",
+   "tools": []
+  },
+  [
+   400,
+   400
+  ]
+ ],
+ [
+  "差评有哪些类别",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 975,
+   "proposal": {
+    "action": "explain",
+    "platform": "keep"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-02",
+    "end_exclusive": "2026-11-09",
+    "filters": {
+     "channel": "demo",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "1c5a432dbb3a",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 200,
+      "low": 20,
+      "missing": 0,
+      "rate": 10.0
+     },
+     {
+      "version": "3.2",
+      "rated": 300,
+      "low": 54,
+      "missing": 0,
+      "rate": 18.0
+     }
+    ],
+    "delta": 8.0,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       6,
+       30
+      ],
+      "shares": [
+       3.0,
+       10.0
+      ],
+      "delta": 7.0
+     },
+     {
+      "issue": "未分类",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       0.5,
+       1.0
+      ],
+      "delta": 0.5
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       1.0,
+       1.33
+      ],
+      "delta": 0.33
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       5,
+       8
+      ],
+      "shares": [
+       2.5,
+       2.67
+      ],
+      "delta": 0.17
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       4,
+       6
+      ],
+      "shares": [
+       2.0,
+       2.0
+      ],
+      "delta": 0.0
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       2,
+       3
+      ],
+      "shares": [
+       1.0,
+       1.0
+      ],
+      "delta": 0.0
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.0,
+     "rest": 1.0
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       6.8,
+       15.48
+      ],
+      "rated": [
+       103,
+       155
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       13.4,
+       20.69
+      ],
+      "rated": [
+       97,
+       145
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。低分主问题：播放卡顿 36 条、未分类 4 条、课程退款 6 条、登录 13 条、离线下载 10 条、通知 5 条",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": "",
+    "end_exclusive": "2026-11-09"
+   },
+   "run_id": "3eed33c2950f4a67b8b0de8fc3cf3e68",
+   "session_id": "34775251e3694d6ab649721f5ac44d94",
+   "parent_id": null,
+   "question": "差评有哪些类别",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-02",
+      "end_exclusive": "2026-11-09",
+      "filters": {
+       "channel": "demo",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 15,
+     "summary": {
+      "query_id": "1c5a432dbb3a",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 200,
+        "low": 20,
+        "missing": 0,
+        "rate": 10.0
+       },
+       {
+        "version": "3.2",
+        "rated": 300,
+        "low": 54,
+        "missing": 0,
+        "rate": 18.0
+       }
+      ],
+      "delta": 8.0
+     }
+    }
+   ]
+  },
+  [
+   200,
+   202
+  ]
+ ],
+ [
+  "低分率是多少",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 748,
+   "proposal": {
+    "action": "explain",
+    "platform": "keep"
+   },
+   "correction": "按用户明确的查数或筛选要求使用版本对比",
+   "action": "compare",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-02",
+    "end_exclusive": "2026-11-09",
+    "filters": {
+     "channel": "demo",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "1c5a432dbb3a",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 200,
+      "low": 20,
+      "missing": 0,
+      "rate": 10.0
+     },
+     {
+      "version": "3.2",
+      "rated": 300,
+      "low": 54,
+      "missing": 0,
+      "rate": 18.0
+     }
+    ],
+    "delta": 8.0,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       6,
+       30
+      ],
+      "shares": [
+       3.0,
+       10.0
+      ],
+      "delta": 7.0
+     },
+     {
+      "issue": "未分类",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       0.5,
+       1.0
+      ],
+      "delta": 0.5
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       1.0,
+       1.33
+      ],
+      "delta": 0.33
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       5,
+       8
+      ],
+      "shares": [
+       2.5,
+       2.67
+      ],
+      "delta": 0.17
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       4,
+       6
+      ],
+      "shares": [
+       2.0,
+       2.0
+      ],
+      "delta": 0.0
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       2,
+       3
+      ],
+      "shares": [
+       1.0,
+       1.0
+      ],
+      "delta": 0.0
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.0,
+     "rest": 1.0
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       6.8,
+       15.48
+      ],
+      "rated": [
+       103,
+       155
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       13.4,
+       20.69
+      ],
+      "rated": [
+       97,
+       145
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": "",
+    "end_exclusive": "2026-11-09"
+   },
+   "run_id": "7d49bebbe329466ead651bb8b04ecd57",
+   "session_id": "0018b4f572d442b391e625e3e732b06a",
+   "parent_id": null,
+   "question": "低分率是多少",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-02",
+      "end_exclusive": "2026-11-09",
+      "filters": {
+       "channel": "demo",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 5,
+     "summary": {
+      "query_id": "1c5a432dbb3a",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 200,
+        "low": 20,
+        "missing": 0,
+        "rate": 10.0
+       },
+       {
+        "version": "3.2",
+        "rated": 300,
+        "low": 54,
+        "missing": 0,
+        "rate": 18.0
+       }
+      ],
+      "delta": 8.0
+     }
+    }
+   ]
+  },
+  [
+   200,
+   202
+  ]
+ ],
+ [
+  "只看 3.2 的卡顿原文",
+  {
+   "model": "qwen2.5-0.5b-instruct-q5_k_m",
+   "model_requests": 1,
+   "budget": 8,
+   "model_ms": 854,
+   "proposal": {
+    "action": "evidence",
+    "platform": "keep"
+   },
+   "action": "evidence",
+   "plan": {
+    "snapshot_id": 1,
+    "app_id": "learn",
+    "versions": [
+     "3.1",
+     "3.2"
+    ],
+    "start": "2026-11-02",
+    "end_exclusive": "2026-11-09",
+    "filters": {
+     "channel": "demo",
+     "platform": ""
+    },
+    "metric": "low_rating_rate",
+    "group_by": [
+     "version"
+    ]
+   },
+   "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+   },
+   "metrics": {
+    "query_id": "1c5a432dbb3a",
+    "groups": [
+     {
+      "version": "3.1",
+      "rated": 200,
+      "low": 20,
+      "missing": 0,
+      "rate": 10.0
+     },
+     {
+      "version": "3.2",
+      "rated": 300,
+      "low": 54,
+      "missing": 0,
+      "rate": 18.0
+     }
+    ],
+    "delta": 8.0,
+    "issues": [
+     {
+      "issue": "播放卡顿",
+      "counts": [
+       6,
+       30
+      ],
+      "shares": [
+       3.0,
+       10.0
+      ],
+      "delta": 7.0
+     },
+     {
+      "issue": "未分类",
+      "counts": [
+       1,
+       3
+      ],
+      "shares": [
+       0.5,
+       1.0
+      ],
+      "delta": 0.5
+     },
+     {
+      "issue": "课程退款",
+      "counts": [
+       2,
+       4
+      ],
+      "shares": [
+       1.0,
+       1.33
+      ],
+      "delta": 0.33
+     },
+     {
+      "issue": "登录",
+      "counts": [
+       5,
+       8
+      ],
+      "shares": [
+       2.5,
+       2.67
+      ],
+      "delta": 0.17
+     },
+     {
+      "issue": "离线下载",
+      "counts": [
+       4,
+       6
+      ],
+      "shares": [
+       2.0,
+       2.0
+      ],
+      "delta": 0.0
+     },
+     {
+      "issue": "通知",
+      "counts": [
+       2,
+       3
+      ],
+      "shares": [
+       1.0,
+       1.0
+      ],
+      "delta": 0.0
+     }
+    ],
+    "summary": {
+     "issue": "播放卡顿",
+     "change": 7.0,
+     "rest": 1.0
+    },
+    "unknown": 0,
+    "warnings": [],
+    "platforms": [
+     {
+      "platform": "Android",
+      "rates": [
+       6.8,
+       15.48
+      ],
+      "rated": [
+       103,
+       155
+      ]
+     },
+     {
+      "platform": "iOS",
+      "rates": [
+       13.4,
+       20.69
+      ],
+      "rated": [
+       97,
+       145
+      ]
+     }
+    ],
+    "complete_week": true,
+    "checked": true
+   },
+   "status": "completed",
+   "answer": "全部平台 · 3.2 · 播放卡顿，共 30 条低分原文。",
+   "evidence": {
+    "total": 30,
+    "page": 1,
+    "evidence_filter_id": "d2764f658e41198468ff",
+    "filter": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "3.2",
+     "issue": "播放卡顿"
+    },
+    "rows": [
+     {
+      "id": 331,
+      "external_id": "3aa128b4ada6cd855be9",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 2,
+      "posted_at": "2026-11-08T21:58:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 78,
+      "external_id": "3dc211c3d02649367cf8",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T21:18:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 225,
+      "external_id": "c68b16d1a639171eb275",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T17:31:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 297,
+      "external_id": "ec9a522bfe26b21505f3",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 2,
+      "posted_at": "2026-11-08T09:32:00",
+      "text": "不是网络慢，换了 Wi-Fi 还是一直缓冲。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 201,
+      "external_id": "d354170688478c3c9d48",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T09:31:00",
+      "text": "讲得挺好，可是播放两分钟就卡住。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 466,
+      "external_id": "48a45d8108b030082a58",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-08T06:19:00",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 455,
+      "external_id": "436fd67dac9f8c217ca8",
+      "version": "3.2",
+      "platform": "Android",
+      "rating": 1,
+      "posted_at": "2026-11-08T06:02:00",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 446,
+      "external_id": "bd76a1fd479687925443",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-07T15:01:00",
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "main_issue": "播放卡顿",
+      "tags": "视频|课堂"
+     },
+     {
+      "id": 348,
+      "external_id": "3c7b66044d1b0df25c14",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-07T09:36:00",
+      "text": "画面一顿一顿的，声音还在走。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     },
+     {
+      "id": 91,
+      "external_id": "b497ca16a76cbb3a3afa",
+      "version": "3.2",
+      "platform": "iOS",
+      "rating": 1,
+      "posted_at": "2026-11-07T07:09:00",
+      "text": "视频老是转圈，听课总被打断。",
+      "main_issue": "播放卡顿",
+      "tags": ""
+     }
+    ],
+    "query_id": "1c5a432dbb3a"
+   },
+   "sql_templates": [
+    "SELECT review_revisions.version, review_revisions.platform, min(review_revisions.posted_at) AS min_1, max(review_revisions.posted_at) AS max_1 FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? GROUP BY review_revisions.version, review_revisions.platform",
+    "SELECT DISTINCT review_revisions.version FROM review_revisions JOIN snapshot_items ON review_revisions.id = snapshot_items.revision_id WHERE snapshot_items.snapshot_id = ? AND review_revisions.version IS NOT NULL",
+    "SELECT anon_1.version, anon_1.platform, anon_1.main_issue, count(*) AS total, count(anon_1.rating) AS rated, sum(CASE WHEN (anon_1.rating IN (?, ?)) THEN ? ELSE ? END) AS low FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 GROUP BY anon_1.version, anon_1.platform, anon_1.main_issue",
+    "SELECT count(*) AS count_1 FROM (SELECT anon_2.id AS id, anon_2.external_id AS external_id, anon_2.version AS version, anon_2.platform AS platform, anon_2.rating AS rating, anon_2.posted_at AS posted_at, anon_2.text AS text, anon_2.main_issue AS main_issue, anon_2.tags AS tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_2 WHERE anon_2.version IN (?, ?) AND anon_2.rating IN (?, ?) AND anon_2.version = ? AND anon_2.main_issue = ?) AS anon_1",
+    "SELECT anon_1.id, anon_1.external_id, anon_1.version, anon_1.platform, anon_1.rating, anon_1.posted_at, anon_1.text, anon_1.main_issue, anon_1.tags FROM (SELECT review_revisions.id AS id, review_revisions.batch_id AS batch_id, review_revisions.external_id AS external_id, review_revisions.fingerprint AS fingerprint, review_revisions.version AS version, review_revisions.posted_at AS posted_at, review_revisions.platform AS platform, review_revisions.rating AS rating, review_revisions.language AS language, review_revisions.text AS text, assignments.main_issue AS main_issue, assignments.tags AS tags FROM review_revisions JOIN snapshot_items ON snapshot_items.revision_id = review_revisions.id LEFT OUTER JOIN assignments ON assignments.revision_id = review_revisions.id AND assignments.label_version = ? WHERE snapshot_items.snapshot_id = ? AND review_revisions.posted_at >= ? AND review_revisions.posted_at < ? AND (review_revisions.version IN (?, ?) OR review_revisions.version IS NULL)) AS anon_1 WHERE anon_1.version IN (?, ?) AND anon_1.rating IN (?, ?) AND anon_1.version = ? AND anon_1.main_issue = ? ORDER BY anon_1.posted_at DESC, anon_1.id DESC LIMIT ? OFFSET ?"
+   ],
+   "sql_parameters": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": "",
+    "end_exclusive": "2026-11-09",
+    "evidence": {
+     "snapshot_id": 1,
+     "label_version": "fixed-v1",
+     "version": "3.2",
+     "issue": "播放卡顿"
+    }
+   },
+   "run_id": "0c9796c0adc44eb8b6c5fcdaa4af7ebd",
+   "session_id": "1669102242a546659166f75d7a8dbca1",
+   "parent_id": null,
+   "question": "只看 3.2 的卡顿原文",
+   "tools": [
+    {
+     "name": "resolve_scope",
+     "elapsed_ms": 0,
+     "summary": {
+      "snapshot_id": 1,
+      "app_id": "learn",
+      "versions": [
+       "3.1",
+       "3.2"
+      ],
+      "start": "2026-11-02",
+      "end_exclusive": "2026-11-09",
+      "filters": {
+       "channel": "demo",
+       "platform": ""
+      },
+      "metric": "low_rating_rate",
+      "group_by": [
+       "version"
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "elapsed_ms": 6,
+     "summary": {
+      "query_id": "1c5a432dbb3a",
+      "groups": [
+       {
+        "version": "3.1",
+        "rated": 200,
+        "low": 20,
+        "missing": 0,
+        "rate": 10.0
+       },
+       {
+        "version": "3.2",
+        "rated": 300,
+        "low": 54,
+        "missing": 0,
+        "rate": 18.0
+       }
+      ],
+      "delta": 8.0
+     }
+    },
+    {
+     "name": "find_evidence",
+     "elapsed_ms": 11,
+     "summary": {
+      "total": 30,
+      "filter": {
+       "snapshot_id": 1,
+       "label_version": "fixed-v1",
+       "version": "3.2",
+       "issue": "播放卡顿"
+      },
+      "evidence_filter_id": "d2764f658e41198468ff",
+      "revision_ids": [
+       331,
+       78,
+       225,
+       297,
+       201,
+       466,
+       455,
+       446,
+       348,
+       91
+      ]
+     }
+    }
+   ]
+  },
+  [
+   200,
+   202
+  ]
+ ]
+]

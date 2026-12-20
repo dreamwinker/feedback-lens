@@ -1,0 +1,31 @@
+{
+ "id": "N03",
+ "turns": [
+  {
+   "run": {
+    "model": "offline-rules",
+    "model_requests": 0,
+    "budget": 8,
+    "status": "needs_input",
+    "answer": "请分开查询有评分与无评分评论。",
+    "sql_templates": [],
+    "run_id": "3e4709f2174d4b49a51038d78fa59203",
+    "session_id": "3a07d90c32664004ad53f6d10ea4f669",
+    "parent_id": null,
+    "question": "苹果缺星的留言剔除后，两版各有几条差评和有效评分",
+    "tools": []
+   },
+   "ms": 39.67
+  }
+ ],
+ "requests": [
+  [
+   "POST",
+   "/sessions/3a07d90c32664004ad53f6d10ea4f669/runs",
+   200
+  ]
+ ],
+ "ms": 40.8,
+ "tickets": {},
+ "receipts": []
+}

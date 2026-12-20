@@ -1,0 +1,20 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+___________________________ test_filter_boundaries ____________________________
+tests\test_a6_repair.py:287: in test_filter_boundaries
+    assert score_filter("剔除未评分的记录后，低分率多少") is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\feedback_lens\agent\plan.py:490: in score_filter
+    raise Clarify("请分开查询有评分与无评分评论。")
+E   feedback_lens.agent.plan.Clarify: 请分开查询有评分与无评分评论。
+___________________________ test_previous_misroute ____________________________
+tests\test_a6_repair.py:305: in test_previous_misroute
+    assert client.post("/reports"+suffix,json={"run_id":rid}).status_code==400
+E   AssertionError: assert 200 == 400
+E    +  where 200 = <Response [200 OK]>.status_code
+E    +    where <Response [200 OK]> = post(('/reports' + ''), json={'run_id': '173d7dc9171d4297abfa29a74ac8105c'})
+E    +      where post = <starlette.testclient.TestClient object at 0x00000205E9FA0560>.post
+=========================== short test summary info ===========================
+FAILED tests/test_a6_repair.py::test_filter_boundaries - feedback_lens.agent....
+FAILED tests/test_a6_repair.py::test_previous_misroute - AssertionError: asse...
+2 failed, 17 deselected in 2.34s

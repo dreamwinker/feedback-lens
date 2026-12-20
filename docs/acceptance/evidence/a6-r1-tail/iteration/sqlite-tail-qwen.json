@@ -1,0 +1,1460 @@
+[
+ {
+  "mode": "confirmed",
+  "q": "只看差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "查看差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "查一下差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "只看有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "查看有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "只看差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "查看差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "只看满分评价",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [
+   64,
+   85
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "查看满分评价",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [
+   64,
+   85
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "低分率是多少",
+  "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+  "status": "completed",
+  "calls": 1,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   200,
+   202
+  ],
+  "before": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "盘点有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "梳理一下差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "confirmed",
+  "q": "帮忙汇总差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "只看差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "查看差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "查一下差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "只看有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "查看有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "只看差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "查看差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "只看满分评价",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [
+   64,
+   85
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "查看满分评价",
+  "answer": "3.1：1–5 星 [9, 11, 60, 56, 64]，缺评 0，均分 3.77，星级 [5]（0 表示无评分）64/200 32.0%。3.2：1–5 星 [33, 21, 89, 72, 85]，缺评 0，均分 3.52，星级 [5]（0 表示无评分）85/300 28.33%。占比变化 -3.67 个百分点",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [
+   64,
+   85
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "低分率是多少",
+  "answer": "低分率从 3.1 版 20/200（10.0%） 到 3.2 版 54/300（18.0%），变化 +8 个百分点。",
+  "status": "completed",
+  "calls": 1,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   200,
+   202
+  ],
+  "before": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "盘点有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "梳理一下差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "follow",
+  "q": "帮忙汇总差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": 1,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "只看差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "查看差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "查一下差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "只看有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "查看有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "只看差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "查看差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "只看满分评价",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [5]（0 表示无评分）149/500 29.8%",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [
+   149
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "查看满分评价",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [5]（0 表示无评分）149/500 29.8%",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [
+   149
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "低分率是多少",
+  "answer": "全部：1–5 星 [42, 32, 149, 128, 149]，缺评 0，均分 3.62，星级 [1, 2]（0 表示无评分）74/500 14.8%",
+  "status": "completed",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [
+   74
+  ],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "盘点有广告的差评",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "梳理一下差评和热门反馈",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "mode": "analysis",
+  "q": "帮忙汇总差评率和点赞数",
+  "answer": "存在未识别的筛选条件，请确认平台、日期和统计指标后分开查询。",
+  "status": "needs_input",
+  "calls": 0,
+  "prior_calls": null,
+  "hits": [],
+  "codes": [
+   400,
+   400
+  ],
+  "before": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "after": [
+   4,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "ok": true
+ }
+]
