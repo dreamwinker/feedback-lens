@@ -74,6 +74,124 @@ class LocalPlanner:
         except (KeyError, IndexError, TypeError) as exc:
             raise ValueError("本地模型响应格式无效") from exc
 
+    def propose_tools(self, question, scope, timeout):
+        from .structured_plan import ToolProposal
+
+        instructions = (
+            "为中文评论分析提议JSON计划，输出用户所需全部operations及明确的筛选。"
+            "ratings是评分统计，compare比较版本，rank按低分主问题排名，opinions统计正文表扬或投诉，"
+            "quotes查看原文，quality是暂排疑似对照，cause是归因证据。"
+            "metrics只列明问的指标：均分mean、分布distribution、占比share、数量count，无则[]。"
+            "星级好评是high，差评是low，五星five，无评分missing。"
+            "新版new，旧版old，两版pair。未改条件用same。"
+            "排序count数量，increase增加条数，rise上升贡献，fall下降贡献，impact绝对贡献。"
+            "整体版本评价需要compare、rank、quotes，优先impact。"
+            "明确评分筛选时加ratings，正文意见用opinions。含无法支持的条件时只选clarify，不要漏掉条件。不要自己计算数字或执行操作。"
+        )
+        examples = [
+            (
+                "旧版一星占多少",
+                {"operations": ["ratings"], "version": "old", "stars": "one", "metrics": ["share"]},
+            ),
+            (
+                "比较两版均分，并给原文",
+                {
+                    "operations": ["compare", "ratings", "quotes"],
+                    "version": "pair",
+                    "metrics": ["mean"],
+                },
+            ),
+            (
+                "界面有没有正文表扬",
+                {"operations": ["opinions"], "opinion": "表扬", "topic": "界面"},
+            ),
+            ("把低分按收藏数排一下", {"operations": ["clarify"]}),
+        ]
+        schema = ToolProposal.model_json_schema()
+        schema["required"] = list(schema["properties"])
+        messages = [
+            {
+                "role": "system",
+                "content": instructions
+                + "必填全部字段。没有明确表达的order、opinion、topic用null，其他筛选用same。",
+            }
+        ]
+        for text, example in examples:
+            defaults = ToolProposal.model_validate(example).model_dump()
+            messages.extend(
+                [
+                    {"role": "user", "content": json.dumps({"question": text}, ensure_ascii=False)},
+                    {"role": "assistant", "content": json.dumps(defaults, ensure_ascii=False)},
+                ]
+            )
+        messages.append(
+            {
+                "role": "user",
+                "content": json.dumps({"question": question, "scope": scope}, ensure_ascii=False),
+            }
+        )
+        return self._structured_request(messages, schema, timeout)
+
+    def propose_output(self, question, timeout):
+        from .structured_plan import OutputChoice
+
+        messages = [
+            {
+                "role": "system",
+                "content": "判断用户要求的输出类型。平均打几分选均分，各分数的人数选分布，摘录评论选原文。要求两项就组合。无法支持的条件或排序选澄清。",
+            },
+            {"role": "user", "content": "低星中每档多少人？"},
+            {"role": "assistant", "content": '{"output":"分布"}'},
+            {"role": "user", "content": "我想读几条实际留言"},
+            {"role": "assistant", "content": '{"output":"原文"}'},
+            {"role": "user", "content": "总分除以打分人数"},
+            {"role": "assistant", "content": '{"output":"均分"}'},
+            {"role": "user", "content": "先列各分数的人数再摘录评论"},
+            {"role": "assistant", "content": '{"output":"分布和原文"}'},
+            {"role": "user", "content": "按转发量排"},
+            {"role": "assistant", "content": '{"output":"澄清"}'},
+            {"role": "user", "content": question},
+        ]
+        return self._structured_request(messages, OutputChoice.model_json_schema(), timeout)
+
+    def _structured_request(self, messages, schema, timeout):
+        body = {
+            "model": self.name,
+            "temperature": 0,
+            "seed": 20261216,
+            "max_tokens": 220,
+            "messages": messages,
+            "response_format": {
+                "type": "json_schema",
+                "json_schema": {
+                    "name": "tool_proposal",
+                    "strict": True,
+                    "schema": schema,
+                },
+            },
+        }
+        request = Request(
+            "http://127.0.0.1:18765/v1/chat/completions",
+            data=json.dumps(body).encode(),
+            headers={"Content-Type": "application/json"},
+        )
+        with build_opener(ProxyHandler({})).open(request, timeout=timeout) as response:
+            data = json.load(response)
+        return {
+            "raw": data["choices"][0]["message"]["content"],
+            "finish_reason": data["choices"][0].get("finish_reason"),
+            "usage": data.get("usage"),
+        }
+
 
 def configured_planner():
-    return LocalPlanner() if os.getenv("LENS_MODEL") == "local" else OfflinePlanner()
+    if arm := os.getenv("LENS_P22"):
+        from .semantic import Planner
+
+        return Planner(arm)
+    mode = os.getenv("LENS_MODEL", "hybrid")
+    if mode in {"hybrid", "qwen4b"}:
+        from .hybrid import Hybrid, Qwen
+
+        return Hybrid(Qwen() if mode == "qwen4b" else None)
+    return LocalPlanner() if mode == "local" else OfflinePlanner()

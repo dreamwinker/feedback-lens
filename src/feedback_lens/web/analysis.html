@@ -11,7 +11,8 @@ button{background:#0a6564;color:white;cursor:pointer;margin:3px}button:disabled{
 <label>开始<input type="date" id="start"></label><label>结束（含）<input type="date" id="end"></label>
 <label>星级<select id="stars"><option value="">全部（含无星）</option><option value="1,2">低分</option><option value="4,5">高分</option><option value="0">无评分</option></select></label>
 <button id="backScope" hidden>返回双版比较</button><button id="go">查阅</button></section>
-<div id="msg" role="status"></div><section><input id="q" aria-label="评分问题" placeholder="只看五星"><button id="ask">按当前范围提问</button><div id="answer"></div></section>
+{% include "dialogue.html" %}
+<div id="msg" role="status"></div><section><input id="q" aria-label="评分问题" placeholder="只看五星"><button id="ask">按当前范围提问</button><button id="askStructured">按范围结构化分析</button><div id="answer" role="status"></div><details id="structured" hidden><summary>查看结构化计划和证据</summary><pre id="structuredData"></pre></details></section>
 <section><h2>评论理解 · 全快照</h2>
 <label>方法<select id="model"><option value="rules">本地规则</option><option value="qwen">Qwen 0.5B · 需模型服务</option></select></label>
 <button id="startJob">开始分析</button><label>任务<select id="job"></select></label><button id="refresh">刷新历史</button>

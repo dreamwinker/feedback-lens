@@ -1,5 +1,5 @@
 "use strict";
-const {id,version} = document.currentScript.dataset;
+const {id,version,digest} = document.currentScript.dataset;
 const $ = key=>document.getElementById(key);
 const url = "/drafts/"+id;
 const review = $("decision").querySelector("fieldset");
@@ -51,7 +51,14 @@ $("decision").onsubmit=event=>{
   const decision=event.submitter.value;
   const ticket_id=$("target").value || null;
   if ((decision==="linked")!==Boolean(ticket_id)) return feedback("关联时请选择目标，其他操作请清空目标。");
-  request={decision,ticket_id,confirmed:true,operation_key:crypto.randomUUID(),version:Number(version)};
+  request={content_digest:digest||undefined,decision,ticket_id,confirmed:true,operation_key:crypto.randomUUID(),version:Number(version)};
   decide();
 };
-$("retry").onclick=decide;
+$("retry").onclick=async()=>{
+  try {
+    const r=await fetch(url+"/decisions/"+request.operation_key);
+    if(r.ok) return location.reload();
+    if(r.status===404) return decide();
+  } catch {}
+  feedback("未能核对原回执，请重新读取状态。");
+};

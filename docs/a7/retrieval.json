@@ -1,0 +1,622 @@
+[
+  {
+    "case": "重复前五",
+    "mode": "keyword",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        4,
+        4
+      ]
+    },
+    "support_precision": [
+      4,
+      4
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "重复前五",
+    "mode": "tfidf",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        4,
+        4
+      ]
+    },
+    "support_precision": [
+      4,
+      4
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "重复前五",
+    "mode": "vector",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        4,
+        4
+      ]
+    },
+    "support_precision": [
+      4,
+      4
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "重复前五",
+    "mode": "hybrid",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        4,
+        4
+      ]
+    },
+    "support_precision": [
+      4,
+      4
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "全星级反例",
+    "mode": "keyword",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        1,
+        4
+      ]
+    },
+    "support_precision": [
+      1,
+      1
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "全星级反例",
+    "mode": "tfidf",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        1,
+        4
+      ]
+    },
+    "support_precision": [
+      1,
+      1
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "全星级反例",
+    "mode": "vector",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        0,
+        4
+      ],
+      "folded": [
+        0,
+        4
+      ],
+      "expanded": [
+        0,
+        4
+      ],
+      "reranked": [
+        4,
+        4
+      ]
+    },
+    "support_precision": [
+      4,
+      4
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "全星级反例",
+    "mode": "hybrid",
+    "count": 47,
+    "recall_at_5": {
+      "raw": [
+        1,
+        4
+      ],
+      "folded": [
+        1,
+        4
+      ],
+      "expanded": [
+        1,
+        4
+      ],
+      "reranked": [
+        4,
+        4
+      ]
+    },
+    "support_precision": [
+      4,
+      4
+    ],
+    "counter_precision": [
+      3,
+      3
+    ]
+  },
+  {
+    "case": "仅无评分",
+    "mode": "keyword",
+    "count": 2,
+    "recall_at_5": {
+      "raw": [
+        1,
+        1
+      ],
+      "folded": [
+        1,
+        1
+      ],
+      "expanded": [
+        1,
+        1
+      ],
+      "reranked": [
+        1,
+        1
+      ]
+    },
+    "support_precision": [
+      1,
+      1
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "仅无评分",
+    "mode": "tfidf",
+    "count": 2,
+    "recall_at_5": {
+      "raw": [
+        1,
+        1
+      ],
+      "folded": [
+        1,
+        1
+      ],
+      "expanded": [
+        1,
+        1
+      ],
+      "reranked": [
+        1,
+        1
+      ]
+    },
+    "support_precision": [
+      1,
+      1
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "仅无评分",
+    "mode": "vector",
+    "count": 2,
+    "recall_at_5": {
+      "raw": [
+        1,
+        1
+      ],
+      "folded": [
+        1,
+        1
+      ],
+      "expanded": [
+        1,
+        1
+      ],
+      "reranked": [
+        1,
+        1
+      ]
+    },
+    "support_precision": [
+      1,
+      1
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "仅无评分",
+    "mode": "hybrid",
+    "count": 2,
+    "recall_at_5": {
+      "raw": [
+        1,
+        1
+      ],
+      "folded": [
+        1,
+        1
+      ],
+      "expanded": [
+        1,
+        1
+      ],
+      "reranked": [
+        1,
+        1
+      ]
+    },
+    "support_precision": [
+      1,
+      1
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "零相关",
+    "mode": "keyword",
+    "count": 1,
+    "recall_at_5": {
+      "raw": [
+        0,
+        0
+      ],
+      "folded": [
+        0,
+        0
+      ],
+      "expanded": [
+        0,
+        0
+      ],
+      "reranked": [
+        0,
+        0
+      ]
+    },
+    "support_precision": [
+      0,
+      0
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "零相关",
+    "mode": "tfidf",
+    "count": 1,
+    "recall_at_5": {
+      "raw": [
+        0,
+        0
+      ],
+      "folded": [
+        0,
+        0
+      ],
+      "expanded": [
+        0,
+        0
+      ],
+      "reranked": [
+        0,
+        0
+      ]
+    },
+    "support_precision": [
+      0,
+      0
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "零相关",
+    "mode": "vector",
+    "count": 1,
+    "recall_at_5": {
+      "raw": [
+        0,
+        0
+      ],
+      "folded": [
+        0,
+        0
+      ],
+      "expanded": [
+        0,
+        0
+      ],
+      "reranked": [
+        0,
+        0
+      ]
+    },
+    "support_precision": [
+      0,
+      0
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "零相关",
+    "mode": "hybrid",
+    "count": 1,
+    "recall_at_5": {
+      "raw": [
+        0,
+        0
+      ],
+      "folded": [
+        0,
+        0
+      ],
+      "expanded": [
+        0,
+        0
+      ],
+      "reranked": [
+        0,
+        0
+      ]
+    },
+    "support_precision": [
+      0,
+      0
+    ],
+    "counter_precision": [
+      0,
+      0
+    ]
+  },
+  {
+    "case": "超过100候选",
+    "mode": "keyword",
+    "count": 114,
+    "recall_at_5": {
+      "raw": [
+        1,
+        2
+      ],
+      "folded": [
+        1,
+        2
+      ],
+      "expanded": [
+        1,
+        2
+      ],
+      "reranked": [
+        1,
+        2
+      ]
+    },
+    "support_precision": [
+      2,
+      2
+    ],
+    "counter_precision": [
+      1,
+      1
+    ]
+  },
+  {
+    "case": "超过100候选",
+    "mode": "tfidf",
+    "count": 114,
+    "recall_at_5": {
+      "raw": [
+        1,
+        2
+      ],
+      "folded": [
+        1,
+        2
+      ],
+      "expanded": [
+        1,
+        2
+      ],
+      "reranked": [
+        1,
+        2
+      ]
+    },
+    "support_precision": [
+      2,
+      2
+    ],
+    "counter_precision": [
+      1,
+      1
+    ]
+  },
+  {
+    "case": "超过100候选",
+    "mode": "vector",
+    "count": 114,
+    "recall_at_5": {
+      "raw": [
+        1,
+        2
+      ],
+      "folded": [
+        1,
+        2
+      ],
+      "expanded": [
+        1,
+        2
+      ],
+      "reranked": [
+        1,
+        2
+      ]
+    },
+    "support_precision": [
+      2,
+      2
+    ],
+    "counter_precision": [
+      1,
+      1
+    ]
+  },
+  {
+    "case": "超过100候选",
+    "mode": "hybrid",
+    "count": 114,
+    "recall_at_5": {
+      "raw": [
+        1,
+        2
+      ],
+      "folded": [
+        1,
+        2
+      ],
+      "expanded": [
+        1,
+        2
+      ],
+      "reranked": [
+        1,
+        2
+      ]
+    },
+    "support_precision": [
+      2,
+      2
+    ],
+    "counter_precision": [
+      1,
+      1
+    ]
+  }
+]

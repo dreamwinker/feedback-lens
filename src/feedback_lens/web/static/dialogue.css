@@ -1,0 +1,22 @@
+#multi {padding:18px;margin:14px 0;border-top:3px solid #087967;overflow-wrap:anywhere}
+#multi .multiLine {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#multi h2 {font-size:18px;margin:0}
+#multiScope {flex:1;color:#466371;font-size:14px;min-width:150px}
+#multiForm {margin:10px 0}
+#multiQuestion {flex:1;min-width:180px;max-width:none;padding:9px}
+#multiStatus {line-height:1.8;white-space:pre-wrap}
+#multiResult {margin-top:12px}
+#multi [hidden] {display:none!important}
+#multiTable {overflow:auto}
+#multi table {width:100%;border-collapse:collapse;text-align:left;margin-bottom:10px}
+#multi td,#multi th {padding:8px;border-bottom:1px solid #dde7eb;white-space:nowrap}
+#multi meter {width:90px;accent-color:#007866}
+#multiPage,#multiGroups {max-height:320px;overflow:auto}
+#multiEvidence {margin:10px 0}
+#multi a {display:inline-block;color:#006556;margin:3px 12px 3px 0}
+#multi pre {max-height:320px;overflow:auto;white-space:pre-wrap}
+#multi summary {cursor:pointer}
+#multi details {margin:8px 0;padding:6px}
+#multi button {white-space:normal}
+#multi button.outline {background:white;border:1px solid #007866;color:#006556}
+#multi input[type=checkbox] {width:auto;height:auto}

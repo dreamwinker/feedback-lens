@@ -22,13 +22,42 @@ td,th{white-space:normal}
 <main>
 {% if not r %}
 <h1>报告历史</h1>
+{% if recoverable %}
+<section class="panel"><h2>可恢复的生成请求</h2>
+{% for item in recoverable %}
+<p>任务 {{item.task_id}} · {{item.error or '尚未取得同步生成结果'}}
+<button class="retryReport" data-task="{{item.task_id}}" data-session="{{item.session_id}}" data-run="{{item.run_id}}" data-key="{{item.operation_key}}">按冻结输入重试</button>
+<span role="status"></span></p>
+{% endfor %}</section>
+<script>
+for (const button of document.querySelectorAll(".retryReport")) {
+  button.onclick=async()=>{
+    const {session,task,key,run}=button.dataset;
+    button.disabled=true;
+    try {
+      const original=await fetch("/reports/requests/"+key+"?session_id="+session);
+      if(!original.ok) throw Error("无法核对原请求");
+      const row=await original.json();
+      if(row.task_id!==task || row.source_run_id!==run) throw Error("请求已变化");
+      if(row.status==="failed" || (row.mode==="sync" && row.status==="queued")) {
+        const response=await fetch("/reports/tasks/"+task+"/retry",{method:"POST",headers:{"Content-Type":"application/json","X-Lens-Confirm":"1"},
+          body:JSON.stringify({contract:"a7.4",session_id:session,run_id:run,operation_key:key})});
+        const data=await response.json();
+        if(!response.ok || data.error) throw Error(data.detail||data.error);
+      }
+      location.reload();
+    } catch(e){button.nextElementSibling.textContent=e.message;button.disabled=false;}
+  };
+}
+</script>
+{% endif %}
 {% if tasks %}
 <section class="panel">
 <h2>后台任务</h2>
 <p>排队中表示尚未领取。若长时间未开始，请确认已在同一数据库启动 python -m feedback_lens.worker。</p>
 {% for job in tasks %}
 <article id="job-{{job.task_id}}" data-job="{{job.task_id}}" data-state="{{job.status}}">
-<p>{{job.scope.base}} → {{job.scope.target}} · {{job.scope.platform or '全部平台'}} · {{job.scope.start}} 至 {{job.scope.end}} · 快照 #{{job.scope.snapshot_id}} · {{job.scope.label_version}}</p>
+<p>{{job.scope.versions|join(' → ') if job.scope.versions is defined else job.scope.base ~ ' → ' ~ job.scope.target}} · {{job.scope.platform or '全部平台'}} · {{job.scope.start}} 至 {{job.scope.end}} · 快照 #{{job.scope.snapshot_id}} · {{job.scope.label_version}}</p>
 <small>{{job.task_id}}</small>　<span role="status"></span> <a hidden>打开报告</a> <button class="outline" hidden>取消</button>
 </article>
 {% endfor %}
@@ -63,13 +92,28 @@ for (const row of document.querySelectorAll("[data-job]")) {
 {% endif %}
 {% for item in history %}
 <article class="panel">
-<a href="/reports/{{item.id}}/view">{{item.app}} / {{item.channel}}　{{item.scope.base}} → {{item.scope.target}} · {{item.scope.platform or '全部平台'}}</a>
+<a href="/reports/{{item.id}}/view">{{item.app}} / {{item.channel}}　{{item.scope.versions|join(' → ') if item.scope.versions is defined else item.scope.base ~ ' → ' ~ item.scope.target}} · {{item.scope.platform or '全部平台'}}</a>
 <p>{{item.scope.start}} 至 {{item.scope.end}} · 标签 {{item.scope.label_version}}</p>
 <small>{{item.created_at}} · {{item.id}}</small>
 </article>
 {% else %}<p>暂无报告。可从对话完成轮或反馈发现页生成。</p>{% endfor %}
 {% else %}
 {% set m=r.metrics %}{% set s=r.scope %}
+{% if r.template=="a7.4.md.v1" %}
+<div class="row"><h1>冻结报告</h1><a id="download" href="/reports/{{r.id}}/markdown">下载 Markdown</a>
+<button id="verify">按原口径复算</button></div>
+<div id="notice" role="status"></div>
+<section class="panel"><p>文件 SHA-256　<code>{{r.sha256}}</code></p>
+<pre style="white-space:pre-wrap;font:inherit;line-height:1.8">{{r.markdown}}</pre>
+{% for q in r.citations %}<a class="revision" href="/analysis/revision/{{s.snapshot_id}}/{{q.id}}">E{{loop.index}} · #{{q.id}}</a>　{% endfor %}
+</section>
+{% set eligible=r.citations|selectattr("role","equalto","support")|map(attribute="main_issue")|unique|list %}
+{% if eligible and not r.hypothetical %}
+<section class="panel"><h2>有支持证据的本地需求</h2>
+<form id="newDraft" class="row"><label>选择主题 <select required id="draftIssue"><option value="">请选择</option>{% for issue in eligible %}<option>{{issue}}</option>{% endfor %}</select></label>
+<button>创建需求草稿</button><span role="status" id="draftError"></span></form></section>
+{% else %}<p>暂排假设或缺少同主题支持证据，不能创建草稿。</p>{% endif %}
+{% else %}
 {% macro delta(n) %}{{'%+.2f 个百分点'|format(n) if n is not none else '不可计算'}}{% endmacro %}
 <div class="row"><h1>{{r.app}} · {{s.base}} 与 {{s.target}} 版本评审</h1><span class="fill"></span>
 <a id="download" href="/reports/{{r.id}}/markdown">下载 Markdown</a><button id="verify">按原口径复算</button></div>
@@ -112,6 +156,7 @@ for (const row of document.querySelectorAll("[data-job]")) {
 {% endfor %}
 {% else %}<p>本报告未检索或未选入原文，仅提供统计。</p>{% endfor %}
 </section>
+{% endif %}
 <script>
 document.getElementById("newDraft")?.addEventListener("submit", async e=>{
   e.preventDefault();

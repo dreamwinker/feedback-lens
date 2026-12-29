@@ -59,9 +59,16 @@ class Proposal(Strict):
 
 class Turn(Strict):
     analysis: AnalysisScope | None = None
+    contract: Literal["a6", "a7.2", "a7.3", "a7.4"] = "a6"
+    operation_key: str | None = Field(default=None, pattern=r"^[a-zA-Z0-9_-]{1,80}$")
+    generation: int | None = Field(default=None, ge=0, strict=True)
+    quality_run: str | None = Field(default=None, max_length=80)
+    quality_groups: list[int] = Field(default_factory=list, max_length=20)
 
     @model_validator(mode="after")
     def unique_scope(self):
+        if (self.quality_run or self.quality_groups) and self.contract == "a6":
+            raise ValueError("质量筛选需使用结构化分析")
         if self.analysis and self.confirmed:
             raise ValueError("范围冲突")
         return self

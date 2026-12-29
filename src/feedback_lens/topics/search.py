@@ -10,12 +10,12 @@ MODES = ("keyword", "tfidf", "vector", "hybrid")
 FLOORS = {"keyword": 0.14, "tfidf": 0.12, "vector": 0.87, "hybrid": 0.32}
 
 
-def rank(query, texts, mode: Mode, limit=5):
+def rank(query, texts, mode: Mode, limit=5, *, independent_vector=False):
     if not query.strip() or not texts:
         return []
     encoder = training()[2]
     lexical = encoder.encode(query)
-    if not lexical:
+    if not lexical and not (independent_vector and mode in ("vector", "hybrid")):
         return []
     semantic = vector(query) if mode in ("vector", "hybrid") else None
     matches = []

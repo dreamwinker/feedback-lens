@@ -16,7 +16,13 @@ def main():
     db = database()
     try:
         while True:
-            job = claim(db)
+            try:
+                job = claim(db)
+            except ValueError as exc:
+                print("claim failed", str(exc), flush=True)
+                if args.once:
+                    raise SystemExit(1) from None
+                continue
             if not job:
                 from .semantics import step
 

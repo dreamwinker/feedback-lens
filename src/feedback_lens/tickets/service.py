@@ -5,9 +5,9 @@ from fastapi import HTTPException
 from pydantic import BaseModel, ConfigDict, Field, PositiveInt
 from sqlalchemy import insert, select, update
 
-from feedback_lens.ingest.parse import require_no_contact
+from feedback_lens.ingest.parse import digest, require_no_contact
 from feedback_lens.reports.service import read, verify
-from feedback_lens.storage.schema import decisions, drafts, tickets
+from feedback_lens.storage.schema import decisions, drafts, ticket_targets, tickets
 from feedback_lens.topics.lexical import cosine, training
 
 
@@ -16,6 +16,7 @@ class Input(BaseModel):
 
 
 class NewDraft(Input):
+    revisions: list[PositiveInt] | None = Field(default=None, max_length=200)
     issue: str = Field(min_length=1, max_length=80)
 
 
@@ -48,7 +49,33 @@ def topic(report, issue):
 
 
 def quotes(report, issue):
-    return [q for q in report["citations"] if q["main_issue"] == issue]
+    return [
+        q
+        for q in report["citations"]
+        if q["main_issue"] == issue
+        and (
+            "input_digest" not in report
+            or (
+                q["role"] == "support"
+                and q["rating"] in (1, 2)
+                and q["snapshot_id"] == report["scope"]["snapshot_id"]
+                and q["opinion"]["quote"] == q["text"]
+            )
+        )
+    ]
+
+
+def content_key(row):
+    return digest([row.report_id, row.issue, row.version, row.content])
+
+
+def existing_target(conn, report, issue):
+    return conn.scalar(
+        select(ticket_targets.c.ticket_id).where(
+            ticket_targets.c.report_id == report["id"],
+            ticket_targets.c.topic_id == topic(report, issue)["topic_id"],
+        )
+    )
 
 
 def validate(report, issue, content):
@@ -57,6 +84,8 @@ def validate(report, issue, content):
         require_no_contact(content[field])
     available = {q["id"] for q in quotes(report, issue)}
     ids = content["revisions"]
+    if "input_digest" in report and (not ids or report["hypothetical"]):
+        raise ValueError("成单需要正式口径下同主题的支持证据，暂排假设不可成单")
     if len(set(ids)) != len(ids) or not set(ids) <= available:
         raise ValueError("引用必须是本报告同主题的修订，不得重复")
 
@@ -68,7 +97,7 @@ def default_fields(issue):
     }
 
 
-def create(conn, rid, issue):
+def create(conn, rid, issue, revisions=None):
     report = read(conn, rid)
     topic(report, issue)
     verify(conn, rid)
@@ -78,6 +107,12 @@ def create(conn, rid, issue):
         "steps": "按版本和平台复现，核对操作日志，再用同口径样本回归。",
         "revisions": list(dict.fromkeys(q["id"] for q in quotes(report, issue))),
     }
+    if revisions is not None:
+        if "input_digest" not in report:
+            raise ValueError("旧报告请在草稿中编辑引用")
+        content["revisions"] = revisions
+    if "input_digest" in report:
+        content["phenomenon"] = f"冻结范围内存在「{issue}」低分反馈，已选原文待人工核查。"
     validate(report, issue, content)
     did = uuid4().hex
     conn.execute(
@@ -168,6 +203,8 @@ def detail(conn, did):
         warnings.append("没有选入原话，仅有统计依据。")
     return {
         **row._mapping,
+        "content_digest": content_key(row) if "input_digest" in r else None,
+        "existing_target": existing_target(conn, r, row.issue) if "input_digest" in r else None,
         "app": r["app"],
         "channel": r["channel"],
         "scope": r["scope"],

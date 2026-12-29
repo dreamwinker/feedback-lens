@@ -27,12 +27,14 @@
     <label>平台<select id="platform"></select></label>
     <button>更新对比</button>
   </form>
+{% include "dialogue.html" %}
   <section id="chat" class="panel" aria-label="对话查数">
     <form id="ask">
       <label for="question">对话查数</label>
       <input id="question" placeholder="新版差评是不是更多了？" maxlength="500" autocomplete="off" required>
       <button id="send">发送</button>
       <button id="sendScoped" class="outline">按当前筛选提问</button>
+      <button id="sendStructured" class="outline">按筛选结构化分析</button>
       <button type="button" id="cancelRun" hidden class="outline">取消</button>
     </form>
     <div id="shortcuts">
@@ -50,6 +52,7 @@
       <button id="turnReport" type="button" hidden>生成本轮报告</button> <a href="/reports">报告历史</a> · <a href="/tickets">本地工单箱</a>
       <button id="bindScope" hidden>按当前筛选查询低分率</button>
       <span id="trace"></span>
+      <ul id="structuredEvidence" hidden aria-label="结构化证据明细"></ul>
       <details id="inspect" hidden><summary>查看 QueryPlan 与工具参数</summary><pre id="plan"></pre></details>
     </div>
   </section>

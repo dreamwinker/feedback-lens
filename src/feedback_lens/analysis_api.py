@@ -8,6 +8,7 @@ from . import quality, records, semantics
 from .analytics.ratings import AnalysisScope
 from .ingest.parse import require_no_contact
 from .storage.schema import artifacts, batches, items, reviews, tasks
+from .topics.evidence import EvidenceQuery, retrieve
 
 
 class Command(BaseModel):
@@ -26,6 +27,11 @@ class Command(BaseModel):
 
 def routes(db):
     router = APIRouter(prefix="/analysis")
+
+    @router.post("/evidence/search")
+    def search(p: EvidenceQuery):
+        with db.connect() as c:
+            return retrieve(c, p)
 
     @router.get("/history/{sid}")
     def history(sid: int):

@@ -28,7 +28,7 @@ async function post(url,body){
 }
 function clear(){
  $('base').disabled=val('mode')==='all';$('target').disabled=val('mode')!=='pair'
- $('export').hidden=true;epoch++;page=1;session=null;selected=null
+ $('export').hidden=true;$('structured').hidden=true;epoch++;page=1;session=null;selected=null
  for(const id of ['answer','stats','rows','body','summary','coverage','count','comparison','groups','log','breakdown','quote','facets'])if($(id))$(id).replaceChildren()
  $('opinions').value=$('editQuote').value=''
  $('detail').open=false
@@ -123,6 +123,21 @@ $('ask').onclick=()=>guard(async()=>{
   render(data)
  }
  $('answer').textContent=r.answer
+})
+$('askStructured').onclick=()=>guard(async()=>{
+ const n=++epoch
+ const sid=session||(await post('/sessions',{})).session_id
+ if(n!==epoch)return
+ session=sid
+ $('structured').hidden=true
+ $('answer').textContent='正在验证计划…'
+ const question=val('q')
+ const qualityRun=/暂排|异常对照|质量对照/.test(question)?val('quality')||undefined:undefined
+ const r=await post('/sessions/'+sid+'/runs',{analysis:scope(),question,contract:'a7.2',quality_run:qualityRun})
+ if(n!==epoch)return
+ $('answer').textContent=r.answer
+ $('structuredData').textContent=JSON.stringify({model:r.model_trace,plan:r.tool_plan,tools:r.tools,results:r.tool_results},null,2)
+ $('structured').hidden=false
 })
 for(let i=1;i<=5;i++)$('stars').add(new Option(i+' 星',i))
 const topics=['播放','课程','付费','下载','登录','通知','稳定性','界面','未知']

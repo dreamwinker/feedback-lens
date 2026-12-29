@@ -70,7 +70,7 @@ fieldset{padding:0;border:0;min-width:0}
 </fieldset></form></section>
 {% if pending %}
 <section class="panel">
-<h2>相似工单</h2><p>仅提示同一应用的相似内容，人工决定是否关联。</p>
+<h2>相似工单</h2>{% if d.existing_target %}<strong>本报告同主题已有工单 {{d.existing_target}}，请核对后选择关联。</strong>{% endif %}<p>仅提示同一应用的相似内容，人工决定是否关联。</p>
 {% for match in d.similar %}
 <p>{{match.title}} · {{'同主题' if match.same_issue else '跨主题文本相似'}}（{{match.issue}}）
 {% if match.score is none %} · 缺少可比较的自填文字{% else %} · 自填文本相似度 {{match.score}}{% endif %}
@@ -84,7 +84,7 @@ fieldset{padding:0;border:0;min-width:0}
 <p id="feedback" role="alert"></p>
 <button id="retry" hidden>按原决定重试</button> <a href="/drafts/{{d.id}}/view">重新读取状态</a>
 </section>
-<script src="/static/tickets.js" data-id="{{d.id}}" data-version="{{d.version}}"></script>
+<script src="/static/tickets.js" data-id="{{d.id}}" data-digest="{{d.content_digest or ''}}" data-version="{{d.version}}"></script>
 {% endif %}
 {% endif %}
 </main></body></html>

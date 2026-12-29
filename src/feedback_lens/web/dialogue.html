@@ -1,0 +1,22 @@
+<section class="panel" id="multi" aria-label="连续分析">
+  <div class="multiLine"><h2>连续分析</h2><span id="multiScope">首次提问请确认筛选，后续可直接追问。</span>
+    <button type="button" class="outline" id="multiReset">重置分析</button></div>
+  <form class="multiLine" id="multiForm">
+    <input type="text" aria-label="连续分析问题" maxlength="500" id="multiQuestion" placeholder="什么类型的差评最多了？">
+    <button id="multiSend">追问</button><button id="multiConfirm">确认筛选并查询</button>
+    <button id="multiCancel" type="button" class="outline" hidden>取消本轮</button>
+  </form>
+  <div id="multiStatus" role="status"></div>
+  <div id="multiResult" hidden>
+    <div id="multiTable"></div><div id="multiMembers" class="multiLine"></div>
+    <div id="multiPage"></div><div id="multiEvidence"></div><div id="multiGroups"></div>
+    <button type="button" class="outline" id="multiSource">核对报告来源</button>
+    <button type="button" id="multiGenerate">生成 Markdown 报告</button>
+    <button type="button" class="outline" id="multiQueue">后台生成</button>
+    <a href="/reports">报告与任务</a>
+    <div id="multiReceipt" role="status"></div>
+    <details><summary>查看本轮范围、工具和证据</summary><pre id="multiTrace"></pre></details>
+  </div>
+</section>
+<link rel="stylesheet" href="/static/dialogue.css">
+<script src="/static/dialogue.js" defer></script>

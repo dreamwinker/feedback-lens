@@ -247,3 +247,26 @@ actions = Table(
     Column("created", DateTime, nullable=False),
     UniqueConstraint("owner", "key"),
 )
+
+report_requests = Table(
+    "report_requests",
+    metadata,
+    Column("operation_key", String(80), primary_key=True),
+    Column("task_id", ForeignKey("report_tasks.id"), nullable=False, unique=True),
+    Column("run_id", ForeignKey("runs.id"), nullable=False, unique=True),
+    Column("session_id", ForeignKey("sessions.id"), nullable=False),
+    Column("summary", String(64), nullable=False),
+    Column("mode", String(8), nullable=False),
+    Column("state", String(16), nullable=False),
+    Column("error", Text),
+    CheckConstraint("mode IN ('sync','async')"),
+    CheckConstraint("state IN ('queued','failed','completed','cancelled')"),
+)
+
+ticket_targets = Table(
+    "ticket_targets",
+    metadata,
+    Column("report_id", ForeignKey("reports.id"), primary_key=True),
+    Column("topic_id", String(64), primary_key=True),
+    Column("ticket_id", ForeignKey("tickets.id"), nullable=False),
+)

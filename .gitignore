@@ -10,3 +10,9 @@ var/
 *.db*
 build/
 dist/
+
+**/learning/
+**/learn*.md
+**/*-learning.md
+**/*.gguf
+**/*.onnx

@@ -15,7 +15,7 @@ function resetConversation() {
 }
 function setWaiting(waiting) {
   busy = waiting;
-  for (const el of document.querySelectorAll("#shortcuts button,#send,#sendScoped,#resetChat,#bindScope,#filters input,#filters select,#filters button")) el.disabled = waiting;
+  for (const el of document.querySelectorAll("#shortcuts button,#send,#sendScoped,#sendStructured,#resetChat,#bindScope,#filters input,#filters select,#filters button")) el.disabled = waiting;
   $("platform").disabled = waiting || !current?.platforms.length;
   $("cancelRun").hidden = !waiting;
   $("cancelRun").disabled = false;
@@ -26,7 +26,7 @@ function displayTurn(run) {
   $("turnReport").textContent = run.reference ? "生成追问报告（沿用引用）" :
     run.evidence ? "生成本轮报告（含原话页）" : "生成本轮统计报告";
   $("answer").textContent = run.answer || "已取消本轮查询。";
-  $("bindScope").hidden = run.status !== "needs_input";
+  $("bindScope").hidden = run.status !== "needs_input" || run.kind === "a7.2";
   const lines = (run.tools || []).map(t => t.name+" "+t.elapsed_ms+" ms");
   if (run.model_requests) lines.unshift("模型 "+run.model_ms+" ms");
   if (run.correction) lines.push(run.correction);
@@ -35,10 +35,24 @@ function displayTurn(run) {
   if (run.reference) {
     $("trace").textContent += "　依据修订 " + run.reference.revision_ids.map(id=>"#"+id).join("、");
   }
-  $("inspect").hidden = !run.tools?.length && !run.reference;
+  $("inspect").hidden = !run.tools?.length && !run.reference && run.kind !== "a7.2";
+  const refs = $("structuredEvidence");
+  refs.replaceChildren();
+  for (const bucket of run.tool_results?.retrieve_evidence || []) {
+    const rows = [...(bucket.rows || []), ...Object.values(bucket.evidence || {}).flat()];
+    for (const row of rows) {
+      const link = node("a", "#" + row.id + " " + (row.span?.quote || row.text));
+      link.href = "/analysis/revision/" + bucket.scope.snapshot_id + "/" + row.id;
+      const item = node("li", (row.role || bucket.role) + " · ");
+      item.append(link);
+      refs.append(item);
+    }
+  }
+  refs.hidden = !refs.childElementCount;
   $("plan").textContent = JSON.stringify({
     run_id:run.run_id, proposal:run.proposal, action:run.action,
-    pending:run.pending, plan:run.plan, tools:run.tools, reference:run.reference, status:run.status
+    pending:run.pending, plan:run.tool_plan || run.plan, tools:run.tools, reference:run.reference,
+    model_trace:run.model_trace, bindings:run.bindings, tool_results:run.tool_results, status:run.status
   },null,2);
   if (run.pending?.platform && current?.platforms.includes(run.pending.platform)) {
     $("platform").value = run.pending.platform;
@@ -63,7 +77,7 @@ function displayTurn(run) {
   }
   loadQuotes();
 }
-async function askQuestion(question, confirmed) {
+async function askQuestion(question, confirmed, contract) {
   if (busy || !question.trim()) return;
   lastTurn = null;
   $("turnReport").hidden = true;
@@ -73,6 +87,7 @@ async function askQuestion(question, confirmed) {
   $("conversation").hidden = false;
   $("inspect").hidden = $("bindScope").hidden = true;
   $("trace").textContent = "";
+  $("structuredEvidence").hidden = true;
   $("plan").textContent = "";
   $("answer").textContent = "正在核对范围与工具参数…";
   $("question").value = "";
@@ -81,7 +96,7 @@ async function askQuestion(question, confirmed) {
   while (past.children.length > 4) past.firstChild.remove();
   try {
     if (!sessionId) sessionId = (await post("/sessions")).session_id;
-    const run = await post("/sessions/"+sessionId+"/runs",JSON.stringify({question,confirmed}),{"Content-Type":"application/json"});
+    const run = await post("/sessions/"+sessionId+"/runs",JSON.stringify({question,confirmed,contract}),{"Content-Type":"application/json"});
     displayTurn(run);
   } catch (error) {
     $("answer").textContent = error.message;
@@ -91,9 +106,10 @@ async function askQuestion(question, confirmed) {
 }
 $("ask").onsubmit = event => {
   event.preventDefault();
-  const scoped = event.submitter === $("sendScoped");
+  const structured = event.submitter === $("sendStructured");
+  const scoped = structured || event.submitter === $("sendScoped");
   if (scoped && !$("filters").reportValidity()) return;
-  askQuestion($("question").value, scoped ? manualScope() : undefined);
+  askQuestion($("question").value, scoped ? manualScope() : undefined, structured ? "a7.2" : undefined);
 };
 $("shortcuts").onclick = event => {
   if (event.target.dataset.q) askQuestion(event.target.dataset.q);

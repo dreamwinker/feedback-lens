@@ -68,7 +68,7 @@ def annotate(t, op, start, reason=""):
         "object": "其他" if "其他应用" in f else "本应用",
         "speaker": "他人" if "他人" in f else "本人",
         "time": "过去"
-        if re.search("以前|之前|原来|过去", op.quote) and "现在" not in op.quote
+        if re.search(r"(?<!比)(?:以前|之前|原来|过去)", op.quote) and "现在" not in op.quote
         else "当前",
         "negated": bool(re.search("不|没|未", op.quote)),
         "sentiment": {"投诉": "负向", "表扬": "正向"}.get(i, "不确定" if i == "不确定" else "中性"),

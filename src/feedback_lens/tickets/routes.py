@@ -15,7 +15,7 @@ def routes(db, templates):
     @router.post("/reports/{rid}/drafts")
     def start(rid: str, body: NewDraft):
         with db.begin() as conn:
-            return create(conn, rid, body.issue)
+            return create(conn, rid, body.issue, body.revisions)
 
     @router.get("/drafts/{did}")
     def get(did: str):
@@ -30,6 +30,20 @@ def routes(db, templates):
     @router.post("/drafts/{did}/decision")
     def submit(did: str, body: Decision, x_lens_confirm: Literal["1"] = Header()):
         return decide(db, did, body)
+
+    @router.get("/drafts/{did}/decisions/{key}")
+    def receipt(did: str, key: str):
+        from fastapi import HTTPException
+
+        with db.connect() as conn:
+            saved = conn.scalar(
+                select(decisions.c.receipt).where(
+                    decisions.c.draft_id == did, decisions.c.operation_key == key
+                )
+            )
+            if not saved:
+                raise HTTPException(404, "未找到该草稿的决定回执")
+            return saved
 
     @router.get("/drafts/{did}/view")
     def view(request: Request, did: str):

@@ -97,6 +97,10 @@ def cause_answer(conn, call, plan, parent_id, parent, version, issue, result):
 
 
 def run_tools(conn, turn, session, planner, result, trace, active):
+    if turn.contract == "a7.2":
+        from .structured import run_structured
+
+        return run_structured(conn, turn, planner, result, trace, active)
     # 只在会话里保存已确认的子筛选。公开的 QueryPlan 仍描述两版统计分母。
     state = dict(session.plan or {})
     saved = state.pop("evidence_filter", None)
@@ -305,11 +309,22 @@ def check_lineage(conn, parent_id, session_id):
 
 
 def execute(db, sid, turn, planner, rid=None):
+    if turn.contract != "a7.4" and hasattr(planner, "arm"):
+        # Legacy contracts use the original, deterministic single-action interface.
+        from .plan import OfflinePlanner
+
+        planner = OfflinePlanner()
+    if turn.contract in {"a7.3", "a7.4"}:
+        from .conversation import execute_dialogue
+
+        return execute_dialogue(db, sid, turn, planner)
     rid = rid or uuid4().hex
     with db.begin() as c:
         row = c.execute(select(sessions).where(sessions.c.id == sid)).one_or_none()
         if not row:
             raise HTTPException(404, "会话不存在，请新建对话")
+        if (row.plan or {}).get("kind") == "a7.3":
+            raise HTTPException(409, "请使用多轮入口或新建会话")
         # 对比最后一轮 ID，阻止同时到达的请求互相覆盖。
         claimed = c.execute(
             update(sessions)

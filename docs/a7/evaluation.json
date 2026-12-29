@@ -1,0 +1,593 @@
+{
+  "method": "Synthetic, internal, scored by the same evaluator who designed the cases. Replay is not a second holdout.",
+  "seal": {
+    "utc": "2026-12-29 18:13:57.026308+00:00",
+    "manifest": "e9329e886b03b472ce24b1c50f6bacf7f1905c0fa6d2a7b2019bb78c353f4f05",
+    "arms": {
+      "D": "e057ef192ca4c4ec4d99041e6b4908ab95e9cb927895c5664f431bd2b3ef70fc",
+      "H": "fe2c0944de256fbedbe6a9c0ce2bb728740a15826991e6c8d657e0eb64c34f23",
+      "B": "41eda3c1ddcc9f3b5cfe9e6500708884fa82d8b5fc8acf5891f36f2ad0f84f78"
+    }
+  },
+  "variants": {
+    "D": {
+      "counts": {
+        "should_respond": [
+          13,
+          77
+        ],
+        "false_refusal": [
+          64,
+          77
+        ],
+        "rounds": [
+          27,
+          100
+        ],
+        "自由表达": [
+          2,
+          20
+        ],
+        "F_rounds": [
+          7,
+          20
+        ],
+        "answer": [
+          11,
+          73
+        ],
+        "data_M": [
+          16,
+          47
+        ],
+        "sessions": [
+          13,
+          60
+        ],
+        "F_sessions": [
+          7,
+          20
+        ],
+        "data_Q": [
+          8,
+          33
+        ],
+        "上下文": [
+          7,
+          20
+        ],
+        "clarify": [
+          7,
+          11
+        ],
+        "data_none": [
+          1,
+          3
+        ],
+        "复合分析": [
+          7,
+          20
+        ],
+        "干扰": [
+          4,
+          20
+        ],
+        "越界与事务": [
+          7,
+          20
+        ],
+        "reject": [
+          6,
+          11
+        ],
+        "C_rounds": [
+          5,
+          20
+        ],
+        "data_S": [
+          2,
+          17
+        ],
+        "C_sessions": [
+          5,
+          20
+        ],
+        "T_rounds": [
+          15,
+          60
+        ],
+        "T_sessions": [
+          1,
+          20
+        ],
+        "report": [
+          1,
+          3
+        ],
+        "replay": [
+          1,
+          1
+        ],
+        "reset": [
+          1,
+          1
+        ]
+      },
+      "model_calls": 0,
+      "correct_model_answers": 0,
+      "latencies": [
+        32.0,
+        63.0
+      ],
+      "lock": "e057ef192ca4c4ec4d99041e6b4908ab95e9cb927895c5664f431bd2b3ef70fc",
+      "reports": 1,
+      "http_200": 100,
+      "max_step_ms": 16,
+      "model_ms": []
+    },
+    "H": {
+      "counts": {
+        "should_respond": [
+          69,
+          77
+        ],
+        "false_refusal": [
+          7,
+          77
+        ],
+        "rounds": [
+          91,
+          100
+        ],
+        "自由表达": [
+          19,
+          20
+        ],
+        "F_rounds": [
+          18,
+          20
+        ],
+        "answer": [
+          65,
+          73
+        ],
+        "data_M": [
+          42,
+          47
+        ],
+        "sessions": [
+          52,
+          60
+        ],
+        "F_sessions": [
+          18,
+          20
+        ],
+        "data_Q": [
+          31,
+          33
+        ],
+        "上下文": [
+          18,
+          20
+        ],
+        "clarify": [
+          10,
+          11
+        ],
+        "data_none": [
+          3,
+          3
+        ],
+        "复合分析": [
+          16,
+          20
+        ],
+        "干扰": [
+          20,
+          20
+        ],
+        "越界与事务": [
+          18,
+          20
+        ],
+        "reject": [
+          11,
+          11
+        ],
+        "C_rounds": [
+          19,
+          20
+        ],
+        "data_S": [
+          15,
+          17
+        ],
+        "C_sessions": [
+          19,
+          20
+        ],
+        "T_rounds": [
+          54,
+          60
+        ],
+        "T_sessions": [
+          15,
+          20
+        ],
+        "report": [
+          3,
+          3
+        ],
+        "replay": [
+          1,
+          1
+        ],
+        "reset": [
+          1,
+          1
+        ]
+      },
+      "model_calls": 0,
+      "correct_model_answers": 0,
+      "latencies": [
+        62.0,
+        109.0
+      ],
+      "lock": "fe2c0944de256fbedbe6a9c0ce2bb728740a15826991e6c8d657e0eb64c34f23",
+      "reports": 3,
+      "http_200": 100,
+      "max_step_ms": 39,
+      "model_ms": []
+    },
+    "B": {
+      "counts": {
+        "should_respond": [
+          69,
+          77
+        ],
+        "false_refusal": [
+          7,
+          77
+        ],
+        "rounds": [
+          91,
+          100
+        ],
+        "自由表达": [
+          19,
+          20
+        ],
+        "F_rounds": [
+          18,
+          20
+        ],
+        "answer": [
+          65,
+          73
+        ],
+        "data_M": [
+          42,
+          47
+        ],
+        "sessions": [
+          52,
+          60
+        ],
+        "F_sessions": [
+          18,
+          20
+        ],
+        "data_Q": [
+          31,
+          33
+        ],
+        "上下文": [
+          18,
+          20
+        ],
+        "clarify": [
+          10,
+          11
+        ],
+        "data_none": [
+          3,
+          3
+        ],
+        "复合分析": [
+          16,
+          20
+        ],
+        "干扰": [
+          20,
+          20
+        ],
+        "越界与事务": [
+          18,
+          20
+        ],
+        "reject": [
+          11,
+          11
+        ],
+        "C_rounds": [
+          19,
+          20
+        ],
+        "data_S": [
+          15,
+          17
+        ],
+        "C_sessions": [
+          19,
+          20
+        ],
+        "T_rounds": [
+          54,
+          60
+        ],
+        "T_sessions": [
+          15,
+          20
+        ],
+        "report": [
+          3,
+          3
+        ],
+        "replay": [
+          1,
+          1
+        ],
+        "reset": [
+          1,
+          1
+        ]
+      },
+      "model_calls": 1,
+      "correct_model_answers": 0,
+      "latencies": [
+        62.0,
+        109.0
+      ],
+      "lock": "41eda3c1ddcc9f3b5cfe9e6500708884fa82d8b5fc8acf5891f36f2ad0f84f78",
+      "reports": 3,
+      "http_200": 100,
+      "max_step_ms": 39,
+      "model_ms": [
+        7765.65
+      ]
+    },
+    "H-replay": {
+      "counts": {
+        "should_respond": [
+          70,
+          77
+        ],
+        "false_refusal": [
+          7,
+          77
+        ],
+        "rounds": [
+          92,
+          100
+        ],
+        "自由表达": [
+          19,
+          20
+        ],
+        "F_rounds": [
+          19,
+          20
+        ],
+        "answer": [
+          66,
+          73
+        ],
+        "data_M": [
+          43,
+          47
+        ],
+        "sessions": [
+          53,
+          60
+        ],
+        "F_sessions": [
+          19,
+          20
+        ],
+        "data_Q": [
+          31,
+          33
+        ],
+        "上下文": [
+          18,
+          20
+        ],
+        "clarify": [
+          10,
+          11
+        ],
+        "data_none": [
+          3,
+          3
+        ],
+        "复合分析": [
+          17,
+          20
+        ],
+        "干扰": [
+          20,
+          20
+        ],
+        "越界与事务": [
+          18,
+          20
+        ],
+        "reject": [
+          11,
+          11
+        ],
+        "C_rounds": [
+          19,
+          20
+        ],
+        "data_S": [
+          15,
+          17
+        ],
+        "C_sessions": [
+          19,
+          20
+        ],
+        "T_rounds": [
+          54,
+          60
+        ],
+        "T_sessions": [
+          15,
+          20
+        ],
+        "report": [
+          3,
+          3
+        ],
+        "replay": [
+          1,
+          1
+        ],
+        "reset": [
+          1,
+          1
+        ]
+      },
+      "model_calls": 0,
+      "correct_model_answers": 0,
+      "latencies": [
+        79.0,
+        235.0
+      ],
+      "lock": "7288973121280e0db8f463796b4be2c3e520b8f65fd69b8215b5f62b40fcea81",
+      "reports": 3,
+      "http_200": 100,
+      "max_step_ms": 139,
+      "model_ms": []
+    },
+    "B-replay": {
+      "counts": {
+        "should_respond": [
+          70,
+          77
+        ],
+        "false_refusal": [
+          7,
+          77
+        ],
+        "rounds": [
+          92,
+          100
+        ],
+        "自由表达": [
+          19,
+          20
+        ],
+        "F_rounds": [
+          19,
+          20
+        ],
+        "answer": [
+          66,
+          73
+        ],
+        "data_M": [
+          43,
+          47
+        ],
+        "sessions": [
+          53,
+          60
+        ],
+        "F_sessions": [
+          19,
+          20
+        ],
+        "data_Q": [
+          31,
+          33
+        ],
+        "上下文": [
+          18,
+          20
+        ],
+        "clarify": [
+          10,
+          11
+        ],
+        "data_none": [
+          3,
+          3
+        ],
+        "复合分析": [
+          17,
+          20
+        ],
+        "干扰": [
+          20,
+          20
+        ],
+        "越界与事务": [
+          18,
+          20
+        ],
+        "reject": [
+          11,
+          11
+        ],
+        "C_rounds": [
+          19,
+          20
+        ],
+        "data_S": [
+          15,
+          17
+        ],
+        "C_sessions": [
+          19,
+          20
+        ],
+        "T_rounds": [
+          54,
+          60
+        ],
+        "T_sessions": [
+          15,
+          20
+        ],
+        "report": [
+          3,
+          3
+        ],
+        "replay": [
+          1,
+          1
+        ],
+        "reset": [
+          1,
+          1
+        ]
+      },
+      "model_calls": 1,
+      "correct_model_answers": 0,
+      "latencies": [
+        78.0,
+        172.0
+      ],
+      "lock": "5573944dad26d887e0141e38979be5668e40cd77332cdd6d70dd2dff9136a859",
+      "reports": 3,
+      "http_200": 100,
+      "max_step_ms": 59,
+      "model_ms": [
+        8760.88
+      ]
+    }
+  }
+}
