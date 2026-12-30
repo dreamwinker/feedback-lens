@@ -1,0 +1,118 @@
+{
+  "doi": "10.24432/C57604",
+  "subset": "amazon_cells",
+  "question": "电池耐用吗？找找续航方面的不同使用体验",
+  "metadata": "Amazon is the corpus name. No versions, platforms or ratings.",
+  "intent": "explore",
+  "query": "电池续航使用体验",
+  "version": null,
+  "platform": null,
+  "stars": null,
+  "paired": false,
+  "judgments": [
+    {
+      "index": 405,
+      "model_role": "正面",
+      "role": "正面",
+      "cited": true
+    },
+    {
+      "index": 49,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": true
+    },
+    {
+      "index": 265,
+      "model_role": "正面",
+      "role": "正面",
+      "cited": false
+    },
+    {
+      "index": 812,
+      "model_role": "正面",
+      "role": "正面",
+      "cited": false
+    },
+    {
+      "index": 230,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": false
+    },
+    {
+      "index": 693,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": false
+    }
+  ],
+  "pair_review": {
+    "indices": [
+      405,
+      49
+    ],
+    "same": true
+  },
+  "total": 1000,
+  "rated": 0,
+  "mean": null,
+  "breakdown": {
+    "全部所选版本": {
+      "total": 1000,
+      "rated": 0,
+      "mean": null
+    }
+  },
+  "hits": [
+    405,
+    49,
+    265,
+    812,
+    230,
+    693
+  ],
+  "claims": [
+    {
+      "indices": [
+        405
+      ],
+      "text": "I especially love the long battery life.",
+      "source": "extract",
+      "role": "正面"
+    },
+    {
+      "indices": [
+        49
+      ],
+      "text": "Disappointed with battery.",
+      "source": "extract",
+      "role": "负面"
+    }
+  ],
+  "evidence": [
+    {
+      "text": "I especially love the long battery life.",
+      "version": "Amazon",
+      "platform": null,
+      "rating": null,
+      "index": 405
+    },
+    {
+      "text": "Disappointed with battery.",
+      "version": "Amazon",
+      "platform": null,
+      "rating": null,
+      "index": 49
+    }
+  ],
+  "retrieval": "hybrid",
+  "model_seconds": [
+    28.223,
+    20.835,
+    6.957
+  ],
+  "seconds": 75.701,
+  "needs_review": true,
+  "answer": "检索主题 · 电池续航使用体验\n全部所选版本 · 筛选范围 1000 条，0 条有效评分，均分 暂无\n以上是范围统计，不能当作主题频次。\n模型标出正反两种体验，请核对是否涉及同一功能与场景。\n〔Amazon · 406〕（模型初判正面）I especially love the long battery life.\n〔Amazon · 50〕（模型初判负面）Disappointed with battery.\n个例不代表整体，不能据此判断因果或发帖者身份。"
+}

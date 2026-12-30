@@ -11,12 +11,12 @@ from .semantic import Planner
 class Qwen:
     name = "qwen3-4b-instruct-2507-q4_k_m"
 
-    def _structured_request(self, messages, schema, timeout):
+    def _structured_request(self, messages, schema, timeout, *, max_tokens=512):
         body = {
             "model": self.name,
             "temperature": 0,
             "seed": 20261216,
-            "max_tokens": 512,
+            "max_tokens": max_tokens,
             "messages": messages,
             "stream": False,
             "response_format": {

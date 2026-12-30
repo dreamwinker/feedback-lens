@@ -1,0 +1,129 @@
+{
+  "intent": "explore",
+  "query": "视频播放转圈",
+  "version": "3.2",
+  "platform": null,
+  "stars": null,
+  "paired": false,
+  "judgments": [
+    {
+      "index": 12,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": true
+    },
+    {
+      "index": 9,
+      "model_role": "正面",
+      "role": "正面",
+      "cited": true
+    },
+    {
+      "index": 4,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": false
+    },
+    {
+      "index": 383,
+      "model_role": "无关",
+      "role": "无关",
+      "cited": false
+    },
+    {
+      "index": 77,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": false
+    },
+    {
+      "index": 191,
+      "model_role": "负面",
+      "role": "负面",
+      "cited": false
+    }
+  ],
+  "pair_review": {
+    "indices": [
+      12,
+      9
+    ],
+    "same": true
+  },
+  "total": 300,
+  "rated": 300,
+  "mean": 3.52,
+  "breakdown": {
+    "3.2": {
+      "total": 300,
+      "rated": 300,
+      "mean": 3.52
+    }
+  },
+  "hits": [
+    12,
+    9,
+    4,
+    383,
+    77,
+    191
+  ],
+  "claims": [
+    {
+      "indices": [
+        12
+      ],
+      "text": "视频老是转圈，听课总被打断。",
+      "source": "extract",
+      "role": "负面"
+    },
+    {
+      "indices": [
+        9
+      ],
+      "text": "这次播放不卡了，复习很方便。",
+      "source": "extract",
+      "role": "正面"
+    }
+  ],
+  "evidence": [
+    {
+      "id": 13,
+      "text": "视频老是转圈，听课总被打断。",
+      "version": "3.2",
+      "rating": 2,
+      "platform": "Android",
+      "main_issue": "播放卡顿",
+      "index": 12
+    },
+    {
+      "id": 10,
+      "text": "这次播放不卡了，复习很方便。",
+      "version": "3.2",
+      "rating": 3,
+      "platform": "Android",
+      "main_issue": null,
+      "index": 9
+    }
+  ],
+  "retrieval": "hybrid",
+  "model_seconds": [
+    5.121,
+    3.972,
+    0.894
+  ],
+  "seconds": 11.523,
+  "needs_review": true,
+  "answer": "检索主题 · 视频播放转圈\n3.2 · 筛选范围 300 条，300 条有效评分，均分 3.52\n以上是范围统计，不能当作主题频次。\n模型标出正反两种体验，请核对是否涉及同一功能与场景。\n〔3.2 · 13〕（模型初判负面）视频老是转圈，听课总被打断。\n〔3.2 · 10〕（模型初判正面）这次播放不卡了，复习很方便。\n个例不代表整体，不能据此判断因果或发帖者身份。",
+  "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+  },
+  "label": "fixed-v1",
+  "mode": "full",
+  "pool": 500
+}

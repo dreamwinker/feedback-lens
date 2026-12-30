@@ -33,6 +33,9 @@ def create_app(engine=None, planner=None):
     )
     planner = planner or configured_planner()
     from .analysis_api import routes as analysis_routes
+    from .insights.routes import routes as research_routes
+
+    app.include_router(research_routes(db))
 
     app.include_router(analysis_routes(db))
     app.include_router(routes(db, planner))

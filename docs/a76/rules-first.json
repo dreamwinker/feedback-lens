@@ -1,0 +1,78 @@
+{
+  "intent": "explore",
+  "query": "视频播放时老是转圈   描述 有相反体验吗",
+  "version": "3.2",
+  "platform": null,
+  "stars": null,
+  "paired": false,
+  "total": 300,
+  "rated": 300,
+  "mean": 3.52,
+  "breakdown": {
+    "3.2": {
+      "total": 300,
+      "rated": 300,
+      "mean": 3.52
+    }
+  },
+  "hits": [
+    12,
+    4,
+    9,
+    383,
+    77,
+    0
+  ],
+  "claims": [
+    {
+      "indices": [
+        12
+      ],
+      "text": "视频老是转圈，听课总被打断。",
+      "source": "extract"
+    },
+    {
+      "indices": [
+        4
+      ],
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "source": "extract"
+    }
+  ],
+  "evidence": [
+    {
+      "id": 13,
+      "text": "视频老是转圈，听课总被打断。",
+      "version": "3.2",
+      "rating": 2,
+      "platform": "Android",
+      "main_issue": "播放卡顿",
+      "index": 12
+    },
+    {
+      "id": 5,
+      "text": "倍速播放时画面停住了，得重新进课。",
+      "version": "3.2",
+      "rating": 1,
+      "platform": "iOS",
+      "main_issue": "播放卡顿",
+      "index": 4
+    }
+  ],
+  "retrieval": "bm25",
+  "model_seconds": [],
+  "seconds": 0.009,
+  "needs_review": true,
+  "answer": "检索主题 · 视频播放时老是转圈   描述 有相反体验吗\n3.2 · 筛选范围 300 条，300 条有效评分，均分 3.52\n以上是范围统计，不能当作主题频次。\n以下是排序候选，尚未核对主题相关性。\n〔3.2 · 13〕视频老是转圈，听课总被打断。\n〔3.2 · 5〕倍速播放时画面停住了，得重新进课。\n个例不代表整体，不能据此判断因果或发帖者身份。",
+  "scope": {
+    "snapshot_id": 1,
+    "base": "3.1",
+    "target": "3.2",
+    "start": "2026-11-02",
+    "end": "2026-11-08",
+    "platform": ""
+  },
+  "label": "fixed-v1",
+  "mode": "rules",
+  "pool": 500
+}

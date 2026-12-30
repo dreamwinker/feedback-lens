@@ -1,0 +1,12 @@
+#research {padding:16px 18px;overflow-wrap:anywhere;margin:14px 0}
+#research>summary {color:var(--teal);font-weight:650}
+#research .multiLine {display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-bottom:10px}
+#researchQuestion {min-width:180px;flex:1;max-width:none}
+#research article {border-top:1px solid var(--line);padding:12px 0}
+#research h3 {font-size:16px;margin:6px 0}
+#research a {display:block;color:#006556;margin:2px 0 10px}
+#research pre {max-height:300px;overflow:auto;white-space:pre-wrap}
+#research .researchAnswer {white-space:pre-wrap;line-height:1.8;padding:10px 14px;background:#eff8f6;margin:10px 0}
+#research .outline {background:white;color:#006556;border:1px solid #007866}
+#research .outline:disabled {opacity:.6}
+#research small,#researchStatus {font-size:14px;color:var(--sub)}

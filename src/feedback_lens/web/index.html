@@ -8,6 +8,7 @@
 <script src="/static/app.js" defer></script>
 <script src="/static/chat.js" defer></script>
 <link rel="stylesheet" href="/static/chat.css">
+<link rel="stylesheet" href="/static/research.css">
 </head>
 <body>
 <header><nav>
@@ -27,6 +28,7 @@
     <label>平台<select id="platform"></select></label>
     <button>更新对比</button>
   </form>
+{% include "research.html" %}
 {% include "dialogue.html" %}
   <section id="chat" class="panel" aria-label="对话查数">
     <form id="ask">

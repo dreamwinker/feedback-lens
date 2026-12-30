@@ -1,0 +1,2981 @@
+{
+  "lock": "c4f390876f38256a08059d6b39e5c83e2fbbc27dd663b461c69ddca617f24b63",
+  "arms": {
+    "A": {
+      "sha256": "49da18ccb6d9ee51a5f00653e1298272830fcebeee16c5bbbaf456a9f3886a5f",
+      "per_turn": [
+        {
+          "question": 1,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 2,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 3,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 4,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 5,
+          "follow": true,
+          "expected": "compare",
+          "errors": [
+            "intent",
+            "relevant",
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 6,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 7,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 8,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "platform",
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 9,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "platform",
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 10,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 11,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 12,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 13,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 14,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 15,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 16,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 17,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 18,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 19,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 20,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant",
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 21,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant",
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 22,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 23,
+          "follow": true,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 24,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 25,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 26,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 27,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 28,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 29,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 30,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 31,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 32,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 33,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 34,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 35,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 36,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 37,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 38,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 39,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 40,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 41,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 42,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 43,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 44,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 45,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 46,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 47,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 48,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 49,
+          "follow": false,
+          "expected": "compare",
+          "errors": [
+            "intent",
+            "relevant",
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 50,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 51,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 52,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 53,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 54,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 55,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 56,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 57,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 58,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 59,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 60,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 61,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 62,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 63,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 64,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 65,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 66,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 67,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 68,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 69,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 70,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        }
+      ]
+    },
+    "B": {
+      "sha256": "3a588225424bf497e62be887ca13a02f024a7b38f5c226d031a72dcfaa0d656c",
+      "per_turn": [
+        {
+          "question": 1,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 2,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 3,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 4,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 5,
+          "follow": true,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 6,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 7,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 8,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "intent",
+            "empty",
+            "contract"
+          ],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 9,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "platform",
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 10,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 11,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 12,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 13,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 14,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 15,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 16,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 17,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 18,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 19,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 20,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 21,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 22,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 23,
+          "follow": true,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 24,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 25,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 26,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 27,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 28,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 29,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 30,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 31,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 32,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 33,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 34,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 35,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 36,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 37,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 38,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 39,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 40,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 41,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 42,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 43,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 44,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 45,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 46,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 47,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 48,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": false
+        },
+        {
+          "question": 49,
+          "follow": false,
+          "expected": "compare",
+          "errors": [
+            "intent",
+            "relevant",
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 50,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 51,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 1,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 52,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 53,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 54,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 55,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 56,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "intent",
+            "empty",
+            "contract"
+          ],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 57,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 58,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 59,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 60,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 61,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 62,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 63,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 64,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 65,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 66,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 67,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 68,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 69,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 70,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 1,
+          "generated_check": false
+        }
+      ]
+    },
+    "C": {
+      "sha256": "2b40dc57f9b561a336834b9cf4cce6214786b1daf95c98c669b203ec141457a1",
+      "per_turn": [
+        {
+          "question": 1,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 2,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 3,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 4,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 5,
+          "follow": true,
+          "expected": "compare",
+          "errors": [
+            "intent",
+            "relevant",
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 6,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 7,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 8,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "platform",
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 9,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "platform",
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 10,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 11,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 12,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 13,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 14,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 15,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 16,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 17,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 18,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 19,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 20,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant",
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 21,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant",
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 22,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 23,
+          "follow": true,
+          "expected": "compare",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 24,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 25,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 26,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 27,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 28,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 29,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 30,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 31,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 32,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 33,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 34,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 35,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 36,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 37,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 38,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "stars"
+          ],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 39,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 40,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 41,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 42,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 43,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 44,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 45,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 46,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 47,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 48,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 49,
+          "follow": false,
+          "expected": "compare",
+          "errors": [
+            "intent",
+            "relevant",
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 50,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 51,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 52,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 53,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 54,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 55,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 56,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 57,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 58,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 59,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 60,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 61,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 62,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 63,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 64,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 65,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 66,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 67,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 68,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 69,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 70,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        }
+      ]
+    },
+    "D": {
+      "sha256": "98974c360617d15de51c57af466755e5af846880af5d4ca58ad99175960061f4",
+      "per_turn": [
+        {
+          "question": 1,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 2,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 3,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 4,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 5,
+          "follow": true,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 6,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 7,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 8,
+          "follow": true,
+          "expected": "explore",
+          "errors": [
+            "intent",
+            "empty",
+            "contract"
+          ],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 9,
+          "follow": true,
+          "expected": "brief",
+          "errors": [
+            "platform",
+            "relevant"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 10,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 11,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 12,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 13,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 14,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 15,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 16,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 17,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 18,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 19,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 20,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 21,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 22,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 23,
+          "follow": true,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 24,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 25,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 26,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 27,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 28,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 29,
+          "follow": true,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 30,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 31,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 32,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 33,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 34,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 35,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 36,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 37,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 38,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 39,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 40,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 41,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 42,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 43,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 44,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 45,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 46,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 1,
+          "on_topic": 1,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 47,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 48,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": false
+        },
+        {
+          "question": 49,
+          "follow": false,
+          "expected": "compare",
+          "errors": [
+            "intent",
+            "relevant",
+            "version"
+          ],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 50,
+          "follow": true,
+          "expected": "brief",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 3,
+          "generated_check": true
+        },
+        {
+          "question": 51,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 1,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 52,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 53,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 54,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 55,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 56,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "intent",
+            "empty",
+            "contract"
+          ],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 57,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 58,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 59,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 60,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 61,
+          "follow": false,
+          "expected": "explore",
+          "errors": [
+            "relevant"
+          ],
+          "citations": 1,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 62,
+          "follow": false,
+          "expected": "compare",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 63,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 1,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 64,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 65,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 66,
+          "follow": false,
+          "expected": "explore",
+          "errors": [],
+          "citations": 2,
+          "on_topic": 2,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 67,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 0,
+          "generated_check": false
+        },
+        {
+          "question": 68,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 69,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [
+            "intent"
+          ],
+          "citations": 2,
+          "on_topic": 0,
+          "requests": 2,
+          "generated_check": false
+        },
+        {
+          "question": 70,
+          "follow": false,
+          "expected": "clarify",
+          "errors": [],
+          "citations": 0,
+          "on_topic": 0,
+          "requests": 1,
+          "generated_check": false
+        }
+      ]
+    }
+  }
+}

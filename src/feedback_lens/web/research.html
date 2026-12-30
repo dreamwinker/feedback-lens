@@ -1,0 +1,25 @@
+<details class="panel" id="research">
+  <summary>原文研究 · 自然语言追问、星文复核与主题发现</summary>
+  <p>按上方快照、两个版本、日期和平台查阅。对比版视为新版。只生成待审核草稿，不写入标签或工单。</p>
+  <form id="researchForm" class="multiLine">
+    <label>研究模式
+      <select id="researchMode">
+        <option value="full">本机 Qwen 4B + 混合检索</option>
+        <option value="lexical-model">本机 Qwen 4B + BM25</option>
+        <option value="vectors">规则 + 混合检索</option>
+        <option value="rules">规则 + BM25</option>
+      </select>
+    </label>
+    <input type="text" id="researchQuestion" aria-label="研究问题" maxlength="240" required placeholder="新版上课时画面不动，具体有哪些体验？">
+    <button>检索并分析</button>
+    <button type="button" class="outline" id="researchReset">清空上文</button>
+  </form>
+  <div class="multiLine">
+    <button type="button" id="researchDraft" class="outline" disabled>根据上轮拟工单草稿</button>
+    <button type="button" id="researchInspect" class="outline">逐条复核星级与正文</button>
+    <button type="button" id="researchDiscover" class="outline">发现未分类主题</button>
+  </div>
+  <p id="researchStatus" role="status"></p>
+  <div id="researchResults"></div>
+</details>
+<script defer src="/static/research.js"></script>
